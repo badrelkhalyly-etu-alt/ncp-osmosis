@@ -9,11 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 md, code = nbf.v4.new_markdown_cell, nbf.v4.new_code_cell
 
 SETUP = '''import os, sys, subprocess, json, glob, math
-REPO_URL = os.environ.get("NCP_REPO_URL", "https://github.com/<OWNER>/ncp-osmosis.git")  # set to the public repository URL
+REPO_URL = os.environ.get("NCP_REPO_URL", "https://github.com/badrelkhalyly-etu-alt/ncp-osmosis.git")
 REPO_DIR = os.environ.get("NCP_REPO_DIR", "ncp-osmosis")
 if not os.path.isdir(os.path.join(REPO_DIR, "scripts")):
-    if "<OWNER>" in REPO_URL:
-        raise SystemExit("Set REPO_URL to the public repository, or set NCP_REPO_DIR to a local copy of it.")
     subprocess.run(["git", "clone", "--depth", "1", REPO_URL, REPO_DIR], check=True)
 os.chdir(REPO_DIR)
 sys.path.insert(0, os.getcwd())
