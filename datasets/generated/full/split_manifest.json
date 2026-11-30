@@ -1,0 +1,3871 @@
+{
+ "simulator_version": "pws-0.2.0",
+ "profile": "full",
+ "splits": {
+  "train": 16,
+  "val": 4,
+  "calib": 4,
+  "test_id": 6,
+  "test_ood": 6
+ },
+ "regimes": {
+  "A": "known equations and parameters (true = nominal)",
+  "B": "known equations, uncertain parameters (true ~ nominal x U[1-r, 1+r])",
+  "C": "true = nominal, sparse + noisy + missing + delayed observations",
+  "D": "uncertain parameters + slow parameter drift + unmodeled OU disturbance"
+ },
+ "generated_utc": "2026-11-29T12:08:18Z",
+ "wall_seconds": 799.175678730011,
+ "files": {
+  "dc_motor/A/metadata.json": {
+   "sha256": "2ecb585534af6c1a4a32d5cc827e24de6229687d46fb7fa177a72690075123f5",
+   "bytes": 86498
+  },
+  "dc_motor/A/trajectories.csv.gz": {
+   "sha256": "ceefebaf3bdcd2283aed399f8b0a013875df5533e76ce1a01ca772535c7196e3",
+   "bytes": 1293181
+  },
+  "dc_motor/A/trajectories.parquet": {
+   "sha256": "0125f148d693761ede948c5bab4975dc8a2ef352443a2a51c277864bee86bbfe",
+   "bytes": 982586
+  },
+  "dc_motor/A/window_index.parquet": {
+   "sha256": "55dc55fb1a0f5d5c525ca993976e6793b492b3dd334780b52b575a79da308ed0",
+   "bytes": 30781
+  },
+  "dc_motor/A/windows.csv.gz": {
+   "sha256": "9ab19e53f0e2d7af7b1ad466281daefc04e0782910597029781bae9af7b7135b",
+   "bytes": 13329553
+  },
+  "dc_motor/A/windows.parquet": {
+   "sha256": "7d1c148927209db6c24066d4b77b55f76c7509b258ac451f9906f1225a1f1718",
+   "bytes": 12687162
+  },
+  "dc_motor/B/metadata.json": {
+   "sha256": "5aa2f5e4b11f6ec2ea3fa48a8f82d1ac6a57c30b6c7af41c3021cd6d22ffa137",
+   "bytes": 89822
+  },
+  "dc_motor/B/trajectories.csv.gz": {
+   "sha256": "a01cea79654b3f4b4a5aadc73a03de55393bdcee408d62858f5bc48ec3cc4e1c",
+   "bytes": 1304385
+  },
+  "dc_motor/B/trajectories.parquet": {
+   "sha256": "678bc6296c08a1edfebcb69e58974875faae649f6abf486478d6bc1ae80b1838",
+   "bytes": 972454
+  },
+  "dc_motor/B/window_index.parquet": {
+   "sha256": "1903d3aeffbdc89c6c793423390b9946e20ee91b91be29108bec3040829531f7",
+   "bytes": 30704
+  },
+  "dc_motor/B/windows.csv.gz": {
+   "sha256": "1c2617c516d8104faeccf0c897f01cb098c2204583ac4a3aebbb1a8db7853304",
+   "bytes": 13285064
+  },
+  "dc_motor/B/windows.parquet": {
+   "sha256": "c7e8cb7b5cc37297ab3475f3764e406487099b257852ad1c38861f801888a08c",
+   "bytes": 12673422
+  },
+  "dc_motor/C/metadata.json": {
+   "sha256": "a5ea370d623b9be9727b7591e91ed83a2591a8509e53839ac92a1338b2e0b1be",
+   "bytes": 86234
+  },
+  "dc_motor/C/trajectories.csv.gz": {
+   "sha256": "d9ba5688c5bd340555d7c641eb9c807bbbdedac9be4a85c6afed57e659213cdc",
+   "bytes": 1131092
+  },
+  "dc_motor/C/trajectories.parquet": {
+   "sha256": "bb06c1819cc6d370dcd4fc0009e4131a8866b505ee68488f1c403d0ecfb9d71a",
+   "bytes": 926179
+  },
+  "dc_motor/C/window_index.parquet": {
+   "sha256": "081a712be9c60b175158e59dfcad720858993b58b9048f14bd599892b6dbe41d",
+   "bytes": 30568
+  },
+  "dc_motor/C/windows.csv.gz": {
+   "sha256": "1f7379d6cfa2d5ff3173ba18752bca97cdcd2b23c5861aa13972cdd572acef0b",
+   "bytes": 12017325
+  },
+  "dc_motor/C/windows.parquet": {
+   "sha256": "db2e2f8f43269094a16bf05c90684dbb2910e09f84e56641b9058f9f015e96c0",
+   "bytes": 11576442
+  },
+  "dc_motor/D/metadata.json": {
+   "sha256": "16bd14d9ab7a4eb35c3ede0c22eea1125ae407d8b9c8e0845d750a2914b299f6",
+   "bytes": 88344
+  },
+  "dc_motor/D/trajectories.csv.gz": {
+   "sha256": "c1a69afab88467293d898422b36c02b3c245f00f2e9039f8ccbcb99243b57dd3",
+   "bytes": 1426054
+  },
+  "dc_motor/D/trajectories.parquet": {
+   "sha256": "99d70a87054b8191a9d9c02ecdbff96be7ac70281bed7864d75ceb33d4f60a92",
+   "bytes": 1047361
+  },
+  "dc_motor/D/window_index.parquet": {
+   "sha256": "4cd14f1626eacd9a9f2c22db353f67c5d1f8625f6465a87538989ff1864e8147",
+   "bytes": 30762
+  },
+  "dc_motor/D/windows.csv.gz": {
+   "sha256": "29eb2651dbdd97a2f6a32786e65dcb19e9ac004e5f7382f35d19242879adadb7",
+   "bytes": 13570334
+  },
+  "dc_motor/D/windows.parquet": {
+   "sha256": "5a2a2ab52164f8a9934c2d2c3480e455bdb6c09c3d86e8b2ad81973d162b5147",
+   "bytes": 12690244
+  },
+  "hvac/A/metadata.json": {
+   "sha256": "22a70d111e071947af4630eac86e0b3380df0a04a7682dc532ab67389a82feb0",
+   "bytes": 87172
+  },
+  "hvac/A/trajectories.csv.gz": {
+   "sha256": "6bf67d14fd0d14350a378788aac447882ab691c85765f509fa03fdea34ce5609",
+   "bytes": 1550122
+  },
+  "hvac/A/trajectories.parquet": {
+   "sha256": "fb9b57baf4528d8c899d8dd545b2f1fafd6cf06ddf7adacc04e4a1fcd6700e02",
+   "bytes": 1132788
+  },
+  "hvac/A/window_index.parquet": {
+   "sha256": "60506634f873099f8371e0756d80213dfd693a09539e64bf59e9e82df191f4dc",
+   "bytes": 47897
+  },
+  "hvac/A/windows.csv.gz": {
+   "sha256": "60836daf63c769b8a646f530e39fdd342a7a88954917b5d4cf5c2780cf57778d",
+   "bytes": 8404560
+  },
+  "hvac/A/windows.parquet": {
+   "sha256": "0dcc1bf45c7813ef9e6c96e9f14220ad087086227fe326f69f52c72ab6a142fd",
+   "bytes": 8668340
+  },
+  "hvac/B/metadata.json": {
+   "sha256": "99aca47a4e275a239b490787f5780f6b1a8a74b20dcf0454330ac126f4b82dcc",
+   "bytes": 94184
+  },
+  "hvac/B/trajectories.csv.gz": {
+   "sha256": "80d294e0a4e99cb6ef94f327669394caa029085f7e6f673fed7e927107daa9d3",
+   "bytes": 1566211
+  },
+  "hvac/B/trajectories.parquet": {
+   "sha256": "30430a6543f1609f8cacc4bf737a76dd28cc19cae58e7483b5bee44156455b64",
+   "bytes": 1121859
+  },
+  "hvac/B/window_index.parquet": {
+   "sha256": "6e7785b400a2ca127c83eb756da873bce75ed0b81fb0fb86ab58c0a97a27a933",
+   "bytes": 47633
+  },
+  "hvac/B/windows.csv.gz": {
+   "sha256": "b7e73383255b97e160b785d4b69a49ad500df38a2767e1274de8e62969569b3f",
+   "bytes": 8369252
+  },
+  "hvac/B/windows.parquet": {
+   "sha256": "ef1b13a7dc7f34320e8a4602bae7ad7aca7650138a54d61a607031973f29a1c8",
+   "bytes": 8646570
+  },
+  "hvac/C/metadata.json": {
+   "sha256": "ff76fae18c714a4f06f860e893223a99949d16692c110b9293508c829130a2d1",
+   "bytes": 89253
+  },
+  "hvac/C/trajectories.csv.gz": {
+   "sha256": "298cb38df4e655023364cc1fb7b98ad4530b874a984338c31797dcb878352e16",
+   "bytes": 1451401
+  },
+  "hvac/C/trajectories.parquet": {
+   "sha256": "136b076d4e3769ddf29d802a80e1a413dcef3c58a3401f87ac8e34b097f97e26",
+   "bytes": 1100776
+  },
+  "hvac/C/window_index.parquet": {
+   "sha256": "adab00d2d35159df2d3362add4499b9b41ff1b9c8c130acf1d711a3d570c904a",
+   "bytes": 47610
+  },
+  "hvac/C/windows.csv.gz": {
+   "sha256": "6193b417f0538546001d645b8fe33a2bbf949c32aa847dfa64faf5f16fd48758",
+   "bytes": 7868490
+  },
+  "hvac/C/windows.parquet": {
+   "sha256": "1c669b726ac1f9d3c0dfa44ec75c2df6c3e3c07366f4649ec0e607c33289f084",
+   "bytes": 8119664
+  },
+  "hvac/D/metadata.json": {
+   "sha256": "c86cda9d6cba0c8d6e29d2748db9ada7a711a00f75972b8427f6561e67a77a17",
+   "bytes": 95205
+  },
+  "hvac/D/trajectories.csv.gz": {
+   "sha256": "104c185352c586cb820d3b9a239861446506407a8a621c587caddc20d5506051",
+   "bytes": 1693562
+  },
+  "hvac/D/trajectories.parquet": {
+   "sha256": "bde11a712cd56aa07c13a24653eb54c8f99c2513a51c857c8e373f222e229f73",
+   "bytes": 1321625
+  },
+  "hvac/D/window_index.parquet": {
+   "sha256": "7874a3bca8d82ea1b61129eef92ed56b3cf6a194eb8b00765cde589c34b4c3a0",
+   "bytes": 47591
+  },
+  "hvac/D/windows.csv.gz": {
+   "sha256": "1cd15406b82bda35cf489027b824d6ccada630188b7726f3c203ec74172e6442",
+   "bytes": 8349621
+  },
+  "hvac/D/windows.parquet": {
+   "sha256": "db7603c0646117396e213efb76ad193e1952f6258271fd160a67e4493a5b69b0",
+   "bytes": 8618610
+  },
+  "thermal_process/A/metadata.json": {
+   "sha256": "1b6c8540aedbedfb3fb2dff9655b4cd52531aec1deb9539e93d00c9e0695f2fa",
+   "bytes": 75911
+  },
+  "thermal_process/A/trajectories.csv.gz": {
+   "sha256": "b7f67e8ecadc36e07c327253db0738b2f170c003b1c274386fc727e205c5d2b1",
+   "bytes": 2012871
+  },
+  "thermal_process/A/trajectories.parquet": {
+   "sha256": "edad3ae1071ef9237f8aeac4e39699ba45b56fcf9e3b1ef09d8e1d4eefc2731f",
+   "bytes": 1628111
+  },
+  "thermal_process/A/window_index.parquet": {
+   "sha256": "10b562a020164ca5b1c987f3c288331fa5c6f88182f8fdd7fee3c7a3a5c0c2f7",
+   "bytes": 52901
+  },
+  "thermal_process/A/windows.csv.gz": {
+   "sha256": "fb17b26063fd0888833164d8e858d7a89ffc4b7a8f2e2eb06802903f14249899",
+   "bytes": 20976654
+  },
+  "thermal_process/A/windows.parquet": {
+   "sha256": "08e4c003d8471bc90257cd0122cba48fb6b1ad26579dccc4b5ab3e7f5a4984c6",
+   "bytes": 18837624
+  },
+  "thermal_process/B/metadata.json": {
+   "sha256": "373d96f291df5806ea04877bb70ef52a92ca9207942ee55a85bf320c838b56b6",
+   "bytes": 80100
+  },
+  "thermal_process/B/trajectories.csv.gz": {
+   "sha256": "cb152a71473ab26c3b500edabca0efca3f0d5d774f3b9b89a00e10fac65c2a90",
+   "bytes": 2033934
+  },
+  "thermal_process/B/trajectories.parquet": {
+   "sha256": "14362028d619e9af4ef5c482661c8db3fe93419282848f3341fe73f6705a86ca",
+   "bytes": 1628216
+  },
+  "thermal_process/B/window_index.parquet": {
+   "sha256": "268eaa1548892ad4e8a96a1c4fbe8fec2c567d5a57859765cb0d28708b84927f",
+   "bytes": 52604
+  },
+  "thermal_process/B/windows.csv.gz": {
+   "sha256": "f6111033f9dae4198eaa7d4ff7e9a8e3aae02f4dd907e71b03b91bccf29eb413",
+   "bytes": 20960526
+  },
+  "thermal_process/B/windows.parquet": {
+   "sha256": "0d71e9f87db2454a748706ddd5fe0159197156b9d34fd55c1a226f3380d12d91",
+   "bytes": 18824867
+  },
+  "thermal_process/C/metadata.json": {
+   "sha256": "b18adade09dbc60f90bf53bbe007805c98e7a085dc8e6aa72993207774d7cc4a",
+   "bytes": 78147
+  },
+  "thermal_process/C/trajectories.csv.gz": {
+   "sha256": "2737175e76a2a07ae743da6a0e06ee6af0099208d3ab7ce989612693563ff76d",
+   "bytes": 1839561
+  },
+  "thermal_process/C/trajectories.parquet": {
+   "sha256": "e01eb3f5852b739e326804c1ada2d719c6d10dfb1a9f40e2e7305d2375b12b31",
+   "bytes": 1567410
+  },
+  "thermal_process/C/window_index.parquet": {
+   "sha256": "c7ab034e221c2cd47d4e3dd07715a46f01c23bc48b697946ab2dafc931a402e4",
+   "bytes": 52743
+  },
+  "thermal_process/C/windows.csv.gz": {
+   "sha256": "95f1c33959c24f1d9f980cf2e299d66b8f1ca8431779ffb5451da6898c348147",
+   "bytes": 19548873
+  },
+  "thermal_process/C/windows.parquet": {
+   "sha256": "02273c927b486b006f4bd81f845d54623b70fd88a8fdc4dff02de462852df27e",
+   "bytes": 17498419
+  },
+  "thermal_process/D/metadata.json": {
+   "sha256": "6f8516492a3617449ca1dca78dbcb253b0a46608cf555d88d4dadf834cd727c4",
+   "bytes": 79348
+  },
+  "thermal_process/D/trajectories.csv.gz": {
+   "sha256": "ab24961b276e0e54deeb6d20320e0862de55e9ccde0b3e41790d95810a7989d0",
+   "bytes": 2204658
+  },
+  "thermal_process/D/trajectories.parquet": {
+   "sha256": "9052952f3a11102c40d3601f3a9238d09e0cf2d8f7ec52ec875e4195d39a25e9",
+   "bytes": 1757372
+  },
+  "thermal_process/D/window_index.parquet": {
+   "sha256": "360f3657079f2dd41ce1c81c04f1ef356d1f902a4e998ce4ff6c1bcc01b9c9d2",
+   "bytes": 52830
+  },
+  "thermal_process/D/windows.csv.gz": {
+   "sha256": "ac9769354eed8372e3bc432fd059cf1a5b25720bcdb17abe4bcc3031e03e53b9",
+   "bytes": 21017072
+  },
+  "thermal_process/D/windows.parquet": {
+   "sha256": "3e301db0ae4f716937a6ec7651b7ce2333152eaea90a9d3502966b506ca4a35e",
+   "bytes": 18861439
+  },
+  "water_tank/A/metadata.json": {
+   "sha256": "74ec114c00ccb810ad8bb0f86299f26084a6cdda9f57c1a726c815c9bd00f28f",
+   "bytes": 75657
+  },
+  "water_tank/A/trajectories.csv.gz": {
+   "sha256": "45fd8e8d805bf9ffa2e71a6bdbf9b8255d6b82d5f9f50d7c4938f16e552a0fcc",
+   "bytes": 1207480
+  },
+  "water_tank/A/trajectories.parquet": {
+   "sha256": "a4cae702cf80475159bd222dc530182b27a069c56569604fa544952a34069eea",
+   "bytes": 937320
+  },
+  "water_tank/A/window_index.parquet": {
+   "sha256": "870173ffad1e425cbbe0d7c24661372aef97d76fa646f02a64b21bce6c55e5a2",
+   "bytes": 45357
+  },
+  "water_tank/A/windows.csv.gz": {
+   "sha256": "b8c443f788990468cc0ca8b117eb312030066dd57b1ed1536489aec81bab3ec5",
+   "bytes": 10639572
+  },
+  "water_tank/A/windows.parquet": {
+   "sha256": "a446e90bc574b917a947e576cce6e359cc75237944b931bb472ad22f8b98b60a",
+   "bytes": 9010880
+  },
+  "water_tank/B/metadata.json": {
+   "sha256": "6df93ad38d4a793f913294548eb0c75fea5bd46b96ed28841655c3ed087c24c8",
+   "bytes": 78159
+  },
+  "water_tank/B/trajectories.csv.gz": {
+   "sha256": "4c31292aa119bc8e7ef2a199734e3752fc3f283fb2043eec8b85b8ab5cfb509a",
+   "bytes": 1233050
+  },
+  "water_tank/B/trajectories.parquet": {
+   "sha256": "dd8832ac9ef10f4928ec80173c1f4731b71c54d170d9657d486c0a5028f415d6",
+   "bytes": 946191
+  },
+  "water_tank/B/window_index.parquet": {
+   "sha256": "21085306ffbe118a59694f7c0299626fbf952fdc2c510b8dee825bec3b101fb2",
+   "bytes": 45186
+  },
+  "water_tank/B/windows.csv.gz": {
+   "sha256": "58b7983635ffd57f316f9bfed27b99557eba3e9211587051885ebb94629a087c",
+   "bytes": 10605921
+  },
+  "water_tank/B/windows.parquet": {
+   "sha256": "ae2715f2084c7724b83c186f5a3d8d07ee11a76fa94f703da6bec20c31f7e797",
+   "bytes": 9041050
+  },
+  "water_tank/C/metadata.json": {
+   "sha256": "1128366b87d47a42d300b1df0e6aea06c8361ec247da5177f42e9543d027662f",
+   "bytes": 77927
+  },
+  "water_tank/C/trajectories.csv.gz": {
+   "sha256": "2daa59594248dcba2d2cc14ee5ea48d4debbdc20ab5e50e14d056f35a2a1e6bd",
+   "bytes": 1108841
+  },
+  "water_tank/C/trajectories.parquet": {
+   "sha256": "e9b545069b5a53e3cab172ba30721c13e262be873e2f94fdaa20ca7a778ac256",
+   "bytes": 907992
+  },
+  "water_tank/C/window_index.parquet": {
+   "sha256": "208447639eb6a01edaa3177aaa42659e730d68332d7b8efec9bdaeaa22e24c18",
+   "bytes": 45170
+  },
+  "water_tank/C/windows.csv.gz": {
+   "sha256": "bdd3082b0073a45ae13bb767db3e995b74ba0eb572201c875220b63f9c717e72",
+   "bytes": 10098843
+  },
+  "water_tank/C/windows.parquet": {
+   "sha256": "83265ab402ec654342cd523ffa59691173e9de163bec61b66064e08a66476cbb",
+   "bytes": 8528521
+  },
+  "water_tank/D/metadata.json": {
+   "sha256": "2118998236472fa0e10f4f05bcf1ad75ea4ac71a324576ec554424f25d3316f7",
+   "bytes": 79607
+  },
+  "water_tank/D/trajectories.csv.gz": {
+   "sha256": "8f2b1b3730cc4d669f0be45df37338c2b89cb8b0451e5800992a2eda8f34d5ec",
+   "bytes": 1378723
+  },
+  "water_tank/D/trajectories.parquet": {
+   "sha256": "e6b0b58351fa9d8a60b3a034ddd1feddb729fc8e00cf620ca856dd92bd8e0ec8",
+   "bytes": 1055773
+  },
+  "water_tank/D/window_index.parquet": {
+   "sha256": "f03e04240efdbd9618147a5d9c4245ae030f04749d4d4992126581e041a07aa7",
+   "bytes": 44854
+  },
+  "water_tank/D/windows.csv.gz": {
+   "sha256": "b46b87f22a856a83b6e2a24166a3f46678c12e92f723e72e60ddab38a2e7bf78",
+   "bytes": 10486678
+  },
+  "water_tank/D/windows.parquet": {
+   "sha256": "5505bfeb616af10a31b7dbcdfb9ae7f0bdd7788ef2b02566acfe4bf0baa897f7",
+   "bytes": 8901347
+  }
+ },
+ "trajectories": {
+  "dc_motor-A-train-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 3978016704
+  },
+  "dc_motor-A-train-1": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 2230788721
+  },
+  "dc_motor-A-train-2": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 42175269
+  },
+  "dc_motor-A-train-3": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 2235516472
+  },
+  "dc_motor-A-train-4": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 412149575
+  },
+  "dc_motor-A-train-5": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 724036311
+  },
+  "dc_motor-A-train-6": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 3366102534
+  },
+  "dc_motor-A-train-7": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 1487142451
+  },
+  "dc_motor-A-train-8": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 137980261
+  },
+  "dc_motor-A-train-9": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 1396852133
+  },
+  "dc_motor-A-train-10": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 3169402473
+  },
+  "dc_motor-A-train-11": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 609100697
+  },
+  "dc_motor-A-train-12": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 3421287259
+  },
+  "dc_motor-A-train-13": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 2712370372
+  },
+  "dc_motor-A-train-14": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 19032132
+  },
+  "dc_motor-A-train-15": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 1825766181
+  },
+  "dc_motor-A-val-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "val",
+   "seed": 832812508
+  },
+  "dc_motor-A-val-1": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "val",
+   "seed": 2252113115
+  },
+  "dc_motor-A-val-2": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "val",
+   "seed": 3909865615
+  },
+  "dc_motor-A-val-3": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "val",
+   "seed": 4134940218
+  },
+  "dc_motor-A-calib-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "calib",
+   "seed": 2111538847
+  },
+  "dc_motor-A-calib-1": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "calib",
+   "seed": 2278754035
+  },
+  "dc_motor-A-calib-2": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "calib",
+   "seed": 4111768649
+  },
+  "dc_motor-A-calib-3": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3426598390
+  },
+  "dc_motor-A-test_id-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2224988314
+  },
+  "dc_motor-A-test_id-1": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 186071459
+  },
+  "dc_motor-A-test_id-2": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 1601320261
+  },
+  "dc_motor-A-test_id-3": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 1269164199
+  },
+  "dc_motor-A-test_id-4": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2263621639
+  },
+  "dc_motor-A-test_id-5": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2025696919
+  },
+  "dc_motor-A-test_ood-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 2150669919
+  },
+  "dc_motor-A-test_ood-1": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 2379109549
+  },
+  "dc_motor-A-test_ood-2": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 158299374
+  },
+  "dc_motor-A-test_ood-3": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 3197834432
+  },
+  "dc_motor-A-test_ood-4": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 1426789865
+  },
+  "dc_motor-A-test_ood-5": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 3700682709
+  },
+  "dc_motor-B-train-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 1132772421
+  },
+  "dc_motor-B-train-1": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 1190685845
+  },
+  "dc_motor-B-train-2": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 2243865109
+  },
+  "dc_motor-B-train-3": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 2065647412
+  },
+  "dc_motor-B-train-4": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 2460444962
+  },
+  "dc_motor-B-train-5": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 2493896206
+  },
+  "dc_motor-B-train-6": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 3186775240
+  },
+  "dc_motor-B-train-7": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 1039839623
+  },
+  "dc_motor-B-train-8": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 3524476585
+  },
+  "dc_motor-B-train-9": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 4285887560
+  },
+  "dc_motor-B-train-10": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 941553837
+  },
+  "dc_motor-B-train-11": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 3130901252
+  },
+  "dc_motor-B-train-12": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 53984696
+  },
+  "dc_motor-B-train-13": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 2855062280
+  },
+  "dc_motor-B-train-14": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 1872749041
+  },
+  "dc_motor-B-train-15": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 3602936474
+  },
+  "dc_motor-B-val-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "val",
+   "seed": 2654105547
+  },
+  "dc_motor-B-val-1": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "val",
+   "seed": 1186522609
+  },
+  "dc_motor-B-val-2": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "val",
+   "seed": 2157235906
+  },
+  "dc_motor-B-val-3": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "val",
+   "seed": 1407923387
+  },
+  "dc_motor-B-calib-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "calib",
+   "seed": 1137726636
+  },
+  "dc_motor-B-calib-1": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "calib",
+   "seed": 2723500249
+  },
+  "dc_motor-B-calib-2": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "calib",
+   "seed": 818046876
+  },
+  "dc_motor-B-calib-3": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "calib",
+   "seed": 2158765492
+  },
+  "dc_motor-B-test_id-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 2251389179
+  },
+  "dc_motor-B-test_id-1": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1456495952
+  },
+  "dc_motor-B-test_id-2": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 2608770587
+  },
+  "dc_motor-B-test_id-3": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 463871467
+  },
+  "dc_motor-B-test_id-4": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 2391831107
+  },
+  "dc_motor-B-test_id-5": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1955002574
+  },
+  "dc_motor-B-test_ood-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1263047464
+  },
+  "dc_motor-B-test_ood-1": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 3289214046
+  },
+  "dc_motor-B-test_ood-2": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 3787447322
+  },
+  "dc_motor-B-test_ood-3": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1645129747
+  },
+  "dc_motor-B-test_ood-4": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 2590232098
+  },
+  "dc_motor-B-test_ood-5": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 3842991015
+  },
+  "dc_motor-C-train-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1636178236
+  },
+  "dc_motor-C-train-1": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1757743399
+  },
+  "dc_motor-C-train-2": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1436170824
+  },
+  "dc_motor-C-train-3": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 155901325
+  },
+  "dc_motor-C-train-4": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 768517853
+  },
+  "dc_motor-C-train-5": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 2513987237
+  },
+  "dc_motor-C-train-6": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 46930382
+  },
+  "dc_motor-C-train-7": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 2948457273
+  },
+  "dc_motor-C-train-8": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 3748338206
+  },
+  "dc_motor-C-train-9": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1890754499
+  },
+  "dc_motor-C-train-10": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 2692238391
+  },
+  "dc_motor-C-train-11": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 785982073
+  },
+  "dc_motor-C-train-12": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 2643454500
+  },
+  "dc_motor-C-train-13": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1950473304
+  },
+  "dc_motor-C-train-14": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1340049566
+  },
+  "dc_motor-C-train-15": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1660370697
+  },
+  "dc_motor-C-val-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "val",
+   "seed": 3016305713
+  },
+  "dc_motor-C-val-1": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "val",
+   "seed": 3008033069
+  },
+  "dc_motor-C-val-2": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "val",
+   "seed": 2580273820
+  },
+  "dc_motor-C-val-3": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "val",
+   "seed": 3809761955
+  },
+  "dc_motor-C-calib-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "calib",
+   "seed": 467863953
+  },
+  "dc_motor-C-calib-1": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "calib",
+   "seed": 3545609285
+  },
+  "dc_motor-C-calib-2": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "calib",
+   "seed": 2400250851
+  },
+  "dc_motor-C-calib-3": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "calib",
+   "seed": 2085752241
+  },
+  "dc_motor-C-test_id-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 4265123980
+  },
+  "dc_motor-C-test_id-1": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 606578021
+  },
+  "dc_motor-C-test_id-2": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 2114296887
+  },
+  "dc_motor-C-test_id-3": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 3913218017
+  },
+  "dc_motor-C-test_id-4": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 1263127917
+  },
+  "dc_motor-C-test_id-5": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 1042997987
+  },
+  "dc_motor-C-test_ood-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 1563789800
+  },
+  "dc_motor-C-test_ood-1": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 4130110689
+  },
+  "dc_motor-C-test_ood-2": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 2690753593
+  },
+  "dc_motor-C-test_ood-3": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 3349905085
+  },
+  "dc_motor-C-test_ood-4": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 421225897
+  },
+  "dc_motor-C-test_ood-5": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 4266873675
+  },
+  "dc_motor-D-train-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 4257742661
+  },
+  "dc_motor-D-train-1": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 3770199880
+  },
+  "dc_motor-D-train-2": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 2842363381
+  },
+  "dc_motor-D-train-3": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 2001301812
+  },
+  "dc_motor-D-train-4": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 1204322255
+  },
+  "dc_motor-D-train-5": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 528977408
+  },
+  "dc_motor-D-train-6": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 3803676110
+  },
+  "dc_motor-D-train-7": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 1851168480
+  },
+  "dc_motor-D-train-8": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 233615007
+  },
+  "dc_motor-D-train-9": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 1662720639
+  },
+  "dc_motor-D-train-10": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 1664493093
+  },
+  "dc_motor-D-train-11": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 2696013817
+  },
+  "dc_motor-D-train-12": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 2939545048
+  },
+  "dc_motor-D-train-13": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 3171047862
+  },
+  "dc_motor-D-train-14": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 76100075
+  },
+  "dc_motor-D-train-15": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 1093388566
+  },
+  "dc_motor-D-val-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "val",
+   "seed": 1766942776
+  },
+  "dc_motor-D-val-1": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "val",
+   "seed": 489770702
+  },
+  "dc_motor-D-val-2": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "val",
+   "seed": 962927926
+  },
+  "dc_motor-D-val-3": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "val",
+   "seed": 46359399
+  },
+  "dc_motor-D-calib-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "calib",
+   "seed": 2334142897
+  },
+  "dc_motor-D-calib-1": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "calib",
+   "seed": 1148709093
+  },
+  "dc_motor-D-calib-2": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "calib",
+   "seed": 3517117114
+  },
+  "dc_motor-D-calib-3": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "calib",
+   "seed": 3663912615
+  },
+  "dc_motor-D-test_id-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 2303458720
+  },
+  "dc_motor-D-test_id-1": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 1302168284
+  },
+  "dc_motor-D-test_id-2": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 1334182478
+  },
+  "dc_motor-D-test_id-3": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 708312898
+  },
+  "dc_motor-D-test_id-4": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 2504566026
+  },
+  "dc_motor-D-test_id-5": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 2225526070
+  },
+  "dc_motor-D-test_ood-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 2525743864
+  },
+  "dc_motor-D-test_ood-1": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 2776198241
+  },
+  "dc_motor-D-test_ood-2": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 4090453782
+  },
+  "dc_motor-D-test_ood-3": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 1802922840
+  },
+  "dc_motor-D-test_ood-4": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 3392371213
+  },
+  "dc_motor-D-test_ood-5": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 2551388661
+  },
+  "hvac-A-train-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 640511176
+  },
+  "hvac-A-train-1": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 3096935291
+  },
+  "hvac-A-train-2": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 890600588
+  },
+  "hvac-A-train-3": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 9592110
+  },
+  "hvac-A-train-4": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 3878131056
+  },
+  "hvac-A-train-5": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 3399284437
+  },
+  "hvac-A-train-6": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 2070631713
+  },
+  "hvac-A-train-7": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 265330643
+  },
+  "hvac-A-train-8": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 2116828882
+  },
+  "hvac-A-train-9": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 2692801494
+  },
+  "hvac-A-train-10": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 1674492787
+  },
+  "hvac-A-train-11": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 2496582850
+  },
+  "hvac-A-train-12": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 2549177792
+  },
+  "hvac-A-train-13": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 2408523959
+  },
+  "hvac-A-train-14": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 2368884861
+  },
+  "hvac-A-train-15": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 2175122091
+  },
+  "hvac-A-val-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "val",
+   "seed": 4242492324
+  },
+  "hvac-A-val-1": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "val",
+   "seed": 2120153938
+  },
+  "hvac-A-val-2": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "val",
+   "seed": 1184618821
+  },
+  "hvac-A-val-3": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "val",
+   "seed": 2355776241
+  },
+  "hvac-A-calib-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3271378441
+  },
+  "hvac-A-calib-1": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "calib",
+   "seed": 601617307
+  },
+  "hvac-A-calib-2": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "calib",
+   "seed": 2042130175
+  },
+  "hvac-A-calib-3": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3034299126
+  },
+  "hvac-A-test_id-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 1703244445
+  },
+  "hvac-A-test_id-1": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2407922037
+  },
+  "hvac-A-test_id-2": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 3472464189
+  },
+  "hvac-A-test_id-3": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 3399217440
+  },
+  "hvac-A-test_id-4": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 1759208535
+  },
+  "hvac-A-test_id-5": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 3246965307
+  },
+  "hvac-A-test_ood-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 2796458902
+  },
+  "hvac-A-test_ood-1": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 372123463
+  },
+  "hvac-A-test_ood-2": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 258393868
+  },
+  "hvac-A-test_ood-3": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 557976207
+  },
+  "hvac-A-test_ood-4": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 4199076558
+  },
+  "hvac-A-test_ood-5": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 90301223
+  },
+  "hvac-B-train-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 1623508070
+  },
+  "hvac-B-train-1": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 2884095220
+  },
+  "hvac-B-train-2": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 1170032523
+  },
+  "hvac-B-train-3": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 4027564959
+  },
+  "hvac-B-train-4": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 24708988
+  },
+  "hvac-B-train-5": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 2963322271
+  },
+  "hvac-B-train-6": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 1120519497
+  },
+  "hvac-B-train-7": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 920063889
+  },
+  "hvac-B-train-8": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 1027642330
+  },
+  "hvac-B-train-9": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 3827330075
+  },
+  "hvac-B-train-10": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 2722830418
+  },
+  "hvac-B-train-11": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 592895457
+  },
+  "hvac-B-train-12": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 2435248780
+  },
+  "hvac-B-train-13": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 562541618
+  },
+  "hvac-B-train-14": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 3210144293
+  },
+  "hvac-B-train-15": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 2979820668
+  },
+  "hvac-B-val-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "val",
+   "seed": 2175672416
+  },
+  "hvac-B-val-1": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "val",
+   "seed": 2332435414
+  },
+  "hvac-B-val-2": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "val",
+   "seed": 1969816869
+  },
+  "hvac-B-val-3": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "val",
+   "seed": 2910781310
+  },
+  "hvac-B-calib-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "calib",
+   "seed": 3900083529
+  },
+  "hvac-B-calib-1": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "calib",
+   "seed": 3464251007
+  },
+  "hvac-B-calib-2": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "calib",
+   "seed": 3516703778
+  },
+  "hvac-B-calib-3": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "calib",
+   "seed": 3152508435
+  },
+  "hvac-B-test_id-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1066227894
+  },
+  "hvac-B-test_id-1": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 4164363190
+  },
+  "hvac-B-test_id-2": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 715612437
+  },
+  "hvac-B-test_id-3": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 945230958
+  },
+  "hvac-B-test_id-4": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 891525357
+  },
+  "hvac-B-test_id-5": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1312259894
+  },
+  "hvac-B-test_ood-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 2594625753
+  },
+  "hvac-B-test_ood-1": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1651865546
+  },
+  "hvac-B-test_ood-2": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 2066502505
+  },
+  "hvac-B-test_ood-3": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1417832796
+  },
+  "hvac-B-test_ood-4": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 4081930653
+  },
+  "hvac-B-test_ood-5": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1716368211
+  },
+  "hvac-C-train-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 3465610072
+  },
+  "hvac-C-train-1": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 777311533
+  },
+  "hvac-C-train-2": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 1543673431
+  },
+  "hvac-C-train-3": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 2420973147
+  },
+  "hvac-C-train-4": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 179496668
+  },
+  "hvac-C-train-5": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 586484509
+  },
+  "hvac-C-train-6": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 2653022825
+  },
+  "hvac-C-train-7": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 606005633
+  },
+  "hvac-C-train-8": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 1200005301
+  },
+  "hvac-C-train-9": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 3331472490
+  },
+  "hvac-C-train-10": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 2604107597
+  },
+  "hvac-C-train-11": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 969339707
+  },
+  "hvac-C-train-12": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 1861497678
+  },
+  "hvac-C-train-13": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 3297553214
+  },
+  "hvac-C-train-14": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 4197632894
+  },
+  "hvac-C-train-15": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 3086954105
+  },
+  "hvac-C-val-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "val",
+   "seed": 2699356495
+  },
+  "hvac-C-val-1": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "val",
+   "seed": 1566548420
+  },
+  "hvac-C-val-2": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "val",
+   "seed": 908231457
+  },
+  "hvac-C-val-3": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "val",
+   "seed": 2890946872
+  },
+  "hvac-C-calib-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "calib",
+   "seed": 2771907600
+  },
+  "hvac-C-calib-1": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "calib",
+   "seed": 1787124810
+  },
+  "hvac-C-calib-2": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "calib",
+   "seed": 3198233179
+  },
+  "hvac-C-calib-3": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "calib",
+   "seed": 3374292316
+  },
+  "hvac-C-test_id-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 980915888
+  },
+  "hvac-C-test_id-1": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 730191715
+  },
+  "hvac-C-test_id-2": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 2776440777
+  },
+  "hvac-C-test_id-3": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 4183905153
+  },
+  "hvac-C-test_id-4": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 3307125309
+  },
+  "hvac-C-test_id-5": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 4215434518
+  },
+  "hvac-C-test_ood-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 3782366202
+  },
+  "hvac-C-test_ood-1": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 29815940
+  },
+  "hvac-C-test_ood-2": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 1803092743
+  },
+  "hvac-C-test_ood-3": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 2482410541
+  },
+  "hvac-C-test_ood-4": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 63658802
+  },
+  "hvac-C-test_ood-5": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 2915133752
+  },
+  "hvac-D-train-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 1263097082
+  },
+  "hvac-D-train-1": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 418989323
+  },
+  "hvac-D-train-2": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 301269727
+  },
+  "hvac-D-train-3": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 1544518724
+  },
+  "hvac-D-train-4": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 1363161070
+  },
+  "hvac-D-train-5": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 1939708817
+  },
+  "hvac-D-train-6": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 1295613933
+  },
+  "hvac-D-train-7": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 4255536474
+  },
+  "hvac-D-train-8": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 2041140575
+  },
+  "hvac-D-train-9": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 4222154216
+  },
+  "hvac-D-train-10": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 2522071986
+  },
+  "hvac-D-train-11": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 1284578581
+  },
+  "hvac-D-train-12": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 2281421957
+  },
+  "hvac-D-train-13": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 3694278538
+  },
+  "hvac-D-train-14": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 188776347
+  },
+  "hvac-D-train-15": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 3475690286
+  },
+  "hvac-D-val-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "val",
+   "seed": 3400285754
+  },
+  "hvac-D-val-1": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "val",
+   "seed": 1941842646
+  },
+  "hvac-D-val-2": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "val",
+   "seed": 984209733
+  },
+  "hvac-D-val-3": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "val",
+   "seed": 3436950510
+  },
+  "hvac-D-calib-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "calib",
+   "seed": 260131829
+  },
+  "hvac-D-calib-1": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "calib",
+   "seed": 762140024
+  },
+  "hvac-D-calib-2": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "calib",
+   "seed": 1000766009
+  },
+  "hvac-D-calib-3": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "calib",
+   "seed": 1100592801
+  },
+  "hvac-D-test_id-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 394384949
+  },
+  "hvac-D-test_id-1": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 1745945768
+  },
+  "hvac-D-test_id-2": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 1049449530
+  },
+  "hvac-D-test_id-3": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 2777981896
+  },
+  "hvac-D-test_id-4": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 3365449460
+  },
+  "hvac-D-test_id-5": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 3209074958
+  },
+  "hvac-D-test_ood-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 186750157
+  },
+  "hvac-D-test_ood-1": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 1254294028
+  },
+  "hvac-D-test_ood-2": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 2194165393
+  },
+  "hvac-D-test_ood-3": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 3789394707
+  },
+  "hvac-D-test_ood-4": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 4003159434
+  },
+  "hvac-D-test_ood-5": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 574112547
+  },
+  "thermal_process-A-train-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3840222825
+  },
+  "thermal_process-A-train-1": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3718409958
+  },
+  "thermal_process-A-train-2": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 876579856
+  },
+  "thermal_process-A-train-3": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 371598933
+  },
+  "thermal_process-A-train-4": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3030481926
+  },
+  "thermal_process-A-train-5": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 1795929647
+  },
+  "thermal_process-A-train-6": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 1050362736
+  },
+  "thermal_process-A-train-7": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3746330361
+  },
+  "thermal_process-A-train-8": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3370667939
+  },
+  "thermal_process-A-train-9": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 1794851977
+  },
+  "thermal_process-A-train-10": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 1704886481
+  },
+  "thermal_process-A-train-11": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 4084680997
+  },
+  "thermal_process-A-train-12": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 1484088074
+  },
+  "thermal_process-A-train-13": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 853900097
+  },
+  "thermal_process-A-train-14": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3208866564
+  },
+  "thermal_process-A-train-15": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3474774875
+  },
+  "thermal_process-A-val-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "val",
+   "seed": 1767794758
+  },
+  "thermal_process-A-val-1": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "val",
+   "seed": 246897117
+  },
+  "thermal_process-A-val-2": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "val",
+   "seed": 1027219879
+  },
+  "thermal_process-A-val-3": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "val",
+   "seed": 266204533
+  },
+  "thermal_process-A-calib-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3121400043
+  },
+  "thermal_process-A-calib-1": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "calib",
+   "seed": 2496019702
+  },
+  "thermal_process-A-calib-2": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "calib",
+   "seed": 976835990
+  },
+  "thermal_process-A-calib-3": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "calib",
+   "seed": 1682807251
+  },
+  "thermal_process-A-test_id-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2657420800
+  },
+  "thermal_process-A-test_id-1": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2280296954
+  },
+  "thermal_process-A-test_id-2": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 3266699359
+  },
+  "thermal_process-A-test_id-3": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 4258296053
+  },
+  "thermal_process-A-test_id-4": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 3560023760
+  },
+  "thermal_process-A-test_id-5": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 1308701433
+  },
+  "thermal_process-A-test_ood-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 576080644
+  },
+  "thermal_process-A-test_ood-1": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 1480868057
+  },
+  "thermal_process-A-test_ood-2": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 1212453739
+  },
+  "thermal_process-A-test_ood-3": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 83990002
+  },
+  "thermal_process-A-test_ood-4": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 1785709690
+  },
+  "thermal_process-A-test_ood-5": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 261848340
+  },
+  "thermal_process-B-train-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 2347893359
+  },
+  "thermal_process-B-train-1": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 1102461144
+  },
+  "thermal_process-B-train-2": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 3120122171
+  },
+  "thermal_process-B-train-3": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 3863767053
+  },
+  "thermal_process-B-train-4": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 3326265199
+  },
+  "thermal_process-B-train-5": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 3299333200
+  },
+  "thermal_process-B-train-6": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 3566917106
+  },
+  "thermal_process-B-train-7": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 2585889588
+  },
+  "thermal_process-B-train-8": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 955426460
+  },
+  "thermal_process-B-train-9": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 1555502501
+  },
+  "thermal_process-B-train-10": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 29120107
+  },
+  "thermal_process-B-train-11": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 173879129
+  },
+  "thermal_process-B-train-12": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 821416523
+  },
+  "thermal_process-B-train-13": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 3504843991
+  },
+  "thermal_process-B-train-14": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 687536936
+  },
+  "thermal_process-B-train-15": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 585398902
+  },
+  "thermal_process-B-val-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "val",
+   "seed": 3841082124
+  },
+  "thermal_process-B-val-1": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "val",
+   "seed": 1063450132
+  },
+  "thermal_process-B-val-2": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "val",
+   "seed": 1128641480
+  },
+  "thermal_process-B-val-3": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "val",
+   "seed": 919886355
+  },
+  "thermal_process-B-calib-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "calib",
+   "seed": 3824386445
+  },
+  "thermal_process-B-calib-1": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "calib",
+   "seed": 4294960580
+  },
+  "thermal_process-B-calib-2": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "calib",
+   "seed": 1492736163
+  },
+  "thermal_process-B-calib-3": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "calib",
+   "seed": 322576369
+  },
+  "thermal_process-B-test_id-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 61403173
+  },
+  "thermal_process-B-test_id-1": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 3793008937
+  },
+  "thermal_process-B-test_id-2": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1171449240
+  },
+  "thermal_process-B-test_id-3": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1173183695
+  },
+  "thermal_process-B-test_id-4": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 2414311357
+  },
+  "thermal_process-B-test_id-5": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 2540075491
+  },
+  "thermal_process-B-test_ood-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1365839606
+  },
+  "thermal_process-B-test_ood-1": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1544152842
+  },
+  "thermal_process-B-test_ood-2": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1439022534
+  },
+  "thermal_process-B-test_ood-3": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1516120330
+  },
+  "thermal_process-B-test_ood-4": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1201576787
+  },
+  "thermal_process-B-test_ood-5": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 3600247024
+  },
+  "thermal_process-C-train-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 3520387348
+  },
+  "thermal_process-C-train-1": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 2918184079
+  },
+  "thermal_process-C-train-2": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 715222472
+  },
+  "thermal_process-C-train-3": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 49152440
+  },
+  "thermal_process-C-train-4": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 278332076
+  },
+  "thermal_process-C-train-5": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 11009091
+  },
+  "thermal_process-C-train-6": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 2044355062
+  },
+  "thermal_process-C-train-7": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 1885381786
+  },
+  "thermal_process-C-train-8": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 647896782
+  },
+  "thermal_process-C-train-9": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 2652019944
+  },
+  "thermal_process-C-train-10": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 2117921055
+  },
+  "thermal_process-C-train-11": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 86168721
+  },
+  "thermal_process-C-train-12": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 708100121
+  },
+  "thermal_process-C-train-13": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 1455793708
+  },
+  "thermal_process-C-train-14": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 2726388127
+  },
+  "thermal_process-C-train-15": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 583183186
+  },
+  "thermal_process-C-val-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "val",
+   "seed": 4200797871
+  },
+  "thermal_process-C-val-1": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "val",
+   "seed": 2423605220
+  },
+  "thermal_process-C-val-2": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "val",
+   "seed": 453741204
+  },
+  "thermal_process-C-val-3": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "val",
+   "seed": 2214404512
+  },
+  "thermal_process-C-calib-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "calib",
+   "seed": 2268190433
+  },
+  "thermal_process-C-calib-1": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "calib",
+   "seed": 597813498
+  },
+  "thermal_process-C-calib-2": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "calib",
+   "seed": 2387753603
+  },
+  "thermal_process-C-calib-3": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "calib",
+   "seed": 1564029839
+  },
+  "thermal_process-C-test_id-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 1929673200
+  },
+  "thermal_process-C-test_id-1": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 1632235307
+  },
+  "thermal_process-C-test_id-2": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 784394076
+  },
+  "thermal_process-C-test_id-3": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 3589369336
+  },
+  "thermal_process-C-test_id-4": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 698988056
+  },
+  "thermal_process-C-test_id-5": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 1911702891
+  },
+  "thermal_process-C-test_ood-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 3906002607
+  },
+  "thermal_process-C-test_ood-1": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 1632830736
+  },
+  "thermal_process-C-test_ood-2": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 2937570581
+  },
+  "thermal_process-C-test_ood-3": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 2796990184
+  },
+  "thermal_process-C-test_ood-4": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 1381015257
+  },
+  "thermal_process-C-test_ood-5": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 1994119993
+  },
+  "thermal_process-D-train-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 2086873738
+  },
+  "thermal_process-D-train-1": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 1346796506
+  },
+  "thermal_process-D-train-2": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 2719254189
+  },
+  "thermal_process-D-train-3": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 3285175804
+  },
+  "thermal_process-D-train-4": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 4272293030
+  },
+  "thermal_process-D-train-5": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 1978801110
+  },
+  "thermal_process-D-train-6": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 2457540842
+  },
+  "thermal_process-D-train-7": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 1161473416
+  },
+  "thermal_process-D-train-8": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 2375674842
+  },
+  "thermal_process-D-train-9": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 2189341633
+  },
+  "thermal_process-D-train-10": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 2553572585
+  },
+  "thermal_process-D-train-11": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 1427825589
+  },
+  "thermal_process-D-train-12": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 3654046553
+  },
+  "thermal_process-D-train-13": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 1975921509
+  },
+  "thermal_process-D-train-14": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 3537097078
+  },
+  "thermal_process-D-train-15": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 3838333193
+  },
+  "thermal_process-D-val-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "val",
+   "seed": 2721710553
+  },
+  "thermal_process-D-val-1": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "val",
+   "seed": 2882034553
+  },
+  "thermal_process-D-val-2": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "val",
+   "seed": 1664796571
+  },
+  "thermal_process-D-val-3": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "val",
+   "seed": 3995497891
+  },
+  "thermal_process-D-calib-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "calib",
+   "seed": 134853902
+  },
+  "thermal_process-D-calib-1": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "calib",
+   "seed": 1225501970
+  },
+  "thermal_process-D-calib-2": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "calib",
+   "seed": 2991261657
+  },
+  "thermal_process-D-calib-3": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "calib",
+   "seed": 4013373724
+  },
+  "thermal_process-D-test_id-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 2495274022
+  },
+  "thermal_process-D-test_id-1": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 4115636237
+  },
+  "thermal_process-D-test_id-2": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 3619115774
+  },
+  "thermal_process-D-test_id-3": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 1545069846
+  },
+  "thermal_process-D-test_id-4": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 3942269274
+  },
+  "thermal_process-D-test_id-5": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 3061751889
+  },
+  "thermal_process-D-test_ood-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 1448882474
+  },
+  "thermal_process-D-test_ood-1": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 83373467
+  },
+  "thermal_process-D-test_ood-2": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 2190101665
+  },
+  "thermal_process-D-test_ood-3": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 2620530137
+  },
+  "thermal_process-D-test_ood-4": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 1982223030
+  },
+  "thermal_process-D-test_ood-5": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 233986711
+  },
+  "water_tank-A-train-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 1750861401
+  },
+  "water_tank-A-train-1": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 2772763524
+  },
+  "water_tank-A-train-2": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 2053251749
+  },
+  "water_tank-A-train-3": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 283101680
+  },
+  "water_tank-A-train-4": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 2490678601
+  },
+  "water_tank-A-train-5": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 2616233000
+  },
+  "water_tank-A-train-6": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 4251226433
+  },
+  "water_tank-A-train-7": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 3445457137
+  },
+  "water_tank-A-train-8": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 3636981951
+  },
+  "water_tank-A-train-9": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 691435838
+  },
+  "water_tank-A-train-10": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 1739626996
+  },
+  "water_tank-A-train-11": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 1595463213
+  },
+  "water_tank-A-train-12": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 2692267004
+  },
+  "water_tank-A-train-13": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 566998463
+  },
+  "water_tank-A-train-14": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 2965217533
+  },
+  "water_tank-A-train-15": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 2882011044
+  },
+  "water_tank-A-val-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "val",
+   "seed": 752242586
+  },
+  "water_tank-A-val-1": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "val",
+   "seed": 2720137898
+  },
+  "water_tank-A-val-2": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "val",
+   "seed": 152165086
+  },
+  "water_tank-A-val-3": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "val",
+   "seed": 492586975
+  },
+  "water_tank-A-calib-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3778368445
+  },
+  "water_tank-A-calib-1": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3890883477
+  },
+  "water_tank-A-calib-2": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3801578554
+  },
+  "water_tank-A-calib-3": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "calib",
+   "seed": 2245696392
+  },
+  "water_tank-A-test_id-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2698832470
+  },
+  "water_tank-A-test_id-1": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 1086138563
+  },
+  "water_tank-A-test_id-2": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2400214480
+  },
+  "water_tank-A-test_id-3": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 1749450032
+  },
+  "water_tank-A-test_id-4": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 803380025
+  },
+  "water_tank-A-test_id-5": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 3288637085
+  },
+  "water_tank-A-test_ood-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 3638027086
+  },
+  "water_tank-A-test_ood-1": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 3648006407
+  },
+  "water_tank-A-test_ood-2": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 4200394994
+  },
+  "water_tank-A-test_ood-3": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 1565127956
+  },
+  "water_tank-A-test_ood-4": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 1370333741
+  },
+  "water_tank-A-test_ood-5": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 3230422405
+  },
+  "water_tank-B-train-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 130934091
+  },
+  "water_tank-B-train-1": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 2221719629
+  },
+  "water_tank-B-train-2": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 502301821
+  },
+  "water_tank-B-train-3": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 3086244630
+  },
+  "water_tank-B-train-4": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 1063989980
+  },
+  "water_tank-B-train-5": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 2984862495
+  },
+  "water_tank-B-train-6": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 2717521374
+  },
+  "water_tank-B-train-7": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 538740114
+  },
+  "water_tank-B-train-8": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 3902639356
+  },
+  "water_tank-B-train-9": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 1740683560
+  },
+  "water_tank-B-train-10": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 2764200380
+  },
+  "water_tank-B-train-11": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 1656868213
+  },
+  "water_tank-B-train-12": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 520932145
+  },
+  "water_tank-B-train-13": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 2225327795
+  },
+  "water_tank-B-train-14": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 1106267196
+  },
+  "water_tank-B-train-15": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 3959702219
+  },
+  "water_tank-B-val-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "val",
+   "seed": 2399061426
+  },
+  "water_tank-B-val-1": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "val",
+   "seed": 3538873492
+  },
+  "water_tank-B-val-2": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "val",
+   "seed": 1653220175
+  },
+  "water_tank-B-val-3": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "val",
+   "seed": 970968196
+  },
+  "water_tank-B-calib-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "calib",
+   "seed": 234051676
+  },
+  "water_tank-B-calib-1": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "calib",
+   "seed": 2714372504
+  },
+  "water_tank-B-calib-2": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "calib",
+   "seed": 4087863821
+  },
+  "water_tank-B-calib-3": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "calib",
+   "seed": 2276581342
+  },
+  "water_tank-B-test_id-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 2746319157
+  },
+  "water_tank-B-test_id-1": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 3538919272
+  },
+  "water_tank-B-test_id-2": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1237730450
+  },
+  "water_tank-B-test_id-3": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 3651880800
+  },
+  "water_tank-B-test_id-4": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 4171920477
+  },
+  "water_tank-B-test_id-5": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1430970221
+  },
+  "water_tank-B-test_ood-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 3684620088
+  },
+  "water_tank-B-test_ood-1": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1394615704
+  },
+  "water_tank-B-test_ood-2": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 2348727964
+  },
+  "water_tank-B-test_ood-3": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 3057188656
+  },
+  "water_tank-B-test_ood-4": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1960657933
+  },
+  "water_tank-B-test_ood-5": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 4251966713
+  },
+  "water_tank-C-train-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 790041492
+  },
+  "water_tank-C-train-1": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 3863385129
+  },
+  "water_tank-C-train-2": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 1915159338
+  },
+  "water_tank-C-train-3": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 1864060598
+  },
+  "water_tank-C-train-4": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 1028995453
+  },
+  "water_tank-C-train-5": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 1158631518
+  },
+  "water_tank-C-train-6": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 926496184
+  },
+  "water_tank-C-train-7": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 968615997
+  },
+  "water_tank-C-train-8": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 557254257
+  },
+  "water_tank-C-train-9": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 1728764594
+  },
+  "water_tank-C-train-10": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 269732901
+  },
+  "water_tank-C-train-11": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 2428064176
+  },
+  "water_tank-C-train-12": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 2560168139
+  },
+  "water_tank-C-train-13": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 116831562
+  },
+  "water_tank-C-train-14": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 1978289154
+  },
+  "water_tank-C-train-15": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 3190498871
+  },
+  "water_tank-C-val-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "val",
+   "seed": 2555039908
+  },
+  "water_tank-C-val-1": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "val",
+   "seed": 756733100
+  },
+  "water_tank-C-val-2": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "val",
+   "seed": 772559890
+  },
+  "water_tank-C-val-3": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "val",
+   "seed": 1000884333
+  },
+  "water_tank-C-calib-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "calib",
+   "seed": 3553702789
+  },
+  "water_tank-C-calib-1": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "calib",
+   "seed": 981551459
+  },
+  "water_tank-C-calib-2": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "calib",
+   "seed": 992993867
+  },
+  "water_tank-C-calib-3": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "calib",
+   "seed": 2560721587
+  },
+  "water_tank-C-test_id-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 3844563209
+  },
+  "water_tank-C-test_id-1": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 606469202
+  },
+  "water_tank-C-test_id-2": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 3151280627
+  },
+  "water_tank-C-test_id-3": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 2347797839
+  },
+  "water_tank-C-test_id-4": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 3781206111
+  },
+  "water_tank-C-test_id-5": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 3438366017
+  },
+  "water_tank-C-test_ood-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 2080769904
+  },
+  "water_tank-C-test_ood-1": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 934923842
+  },
+  "water_tank-C-test_ood-2": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 483939668
+  },
+  "water_tank-C-test_ood-3": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 3017213177
+  },
+  "water_tank-C-test_ood-4": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 3218379304
+  },
+  "water_tank-C-test_ood-5": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 275389032
+  },
+  "water_tank-D-train-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 3820306891
+  },
+  "water_tank-D-train-1": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 337950267
+  },
+  "water_tank-D-train-2": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 3189659602
+  },
+  "water_tank-D-train-3": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 2144081908
+  },
+  "water_tank-D-train-4": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 900994629
+  },
+  "water_tank-D-train-5": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 932029213
+  },
+  "water_tank-D-train-6": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 3801003841
+  },
+  "water_tank-D-train-7": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 3736621712
+  },
+  "water_tank-D-train-8": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 2796298884
+  },
+  "water_tank-D-train-9": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 183647901
+  },
+  "water_tank-D-train-10": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 682892817
+  },
+  "water_tank-D-train-11": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 930893294
+  },
+  "water_tank-D-train-12": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 1351695347
+  },
+  "water_tank-D-train-13": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 1492290543
+  },
+  "water_tank-D-train-14": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 806830263
+  },
+  "water_tank-D-train-15": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 2371473929
+  },
+  "water_tank-D-val-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "val",
+   "seed": 481592155
+  },
+  "water_tank-D-val-1": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "val",
+   "seed": 1407472411
+  },
+  "water_tank-D-val-2": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "val",
+   "seed": 4125397156
+  },
+  "water_tank-D-val-3": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "val",
+   "seed": 657732453
+  },
+  "water_tank-D-calib-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "calib",
+   "seed": 1962580218
+  },
+  "water_tank-D-calib-1": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "calib",
+   "seed": 3460168141
+  },
+  "water_tank-D-calib-2": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "calib",
+   "seed": 1927997778
+  },
+  "water_tank-D-calib-3": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "calib",
+   "seed": 2592061832
+  },
+  "water_tank-D-test_id-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 4133625279
+  },
+  "water_tank-D-test_id-1": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 4079660103
+  },
+  "water_tank-D-test_id-2": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 4062614336
+  },
+  "water_tank-D-test_id-3": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 1129301763
+  },
+  "water_tank-D-test_id-4": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 1280122160
+  },
+  "water_tank-D-test_id-5": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 1564766383
+  },
+  "water_tank-D-test_ood-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 824690087
+  },
+  "water_tank-D-test_ood-1": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 2469045119
+  },
+  "water_tank-D-test_ood-2": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 4017600789
+  },
+  "water_tank-D-test_ood-3": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 3261710564
+  },
+  "water_tank-D-test_ood-4": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 1674757556
+  },
+  "water_tank-D-test_ood-5": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 3870804722
+  }
+ },
+ "partial_regenerations": [
+  {
+   "systems": [
+    "dc_motor"
+   ],
+   "utc": "2026-11-29T12:08:18Z"
+  }
+ ]
+}

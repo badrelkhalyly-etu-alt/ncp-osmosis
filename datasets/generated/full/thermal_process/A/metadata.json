@@ -1,0 +1,3872 @@
+[
+ {
+  "trajectory_id": "thermal_process-A-train-0",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3840222825,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1876.4781347879718,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 14174.477320458387
+   },
+   {
+    "t": 4759.252936526897,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 2568.1502015501032,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 24418.532722270404
+   },
+   {
+    "t": 4188.498223396324,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 4.854187965393066
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-1",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3718409958,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 7487.720980376028,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 16914.304103340317
+   },
+   {
+    "t": 10543.94679570628,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6323.191843322692,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 21590.271383554886
+   },
+   {
+    "t": 8637.325277262964,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6361.615708196867,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.5742187620927732
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.366167068481445
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-2",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 876579856,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 3086.2936268742674,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18703.56831198706
+   },
+   {
+    "t": 4030.2334600774475,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 9129.824656167839,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 20951.840507906738
+   },
+   {
+    "t": 10076.359463987628,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 3312.1672691984104,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 11283.53887923047
+   },
+   {
+    "t": 4726.261877004958,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6763.269414686077,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.6091290127727822
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 4.863181114196777
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-3",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 371598933,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 3099.327124436617,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 24965.451176970986
+   },
+   {
+    "t": 4999.13833053487,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6479.024713158363,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 12576.904987308959
+   },
+   {
+    "t": 9403.697883461262,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.528388500213623
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-4",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3030481926,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 2770.7100720137832,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 21624.102842161665
+   },
+   {
+    "t": 4302.314484241063,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8123.480189427754,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 23285.456739481335
+   },
+   {
+    "t": 10292.190130948084,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6508.065739623862,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.3416241074716922
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.058595180511475
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-5",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1795929647,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 2350.8235613107263,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 16284.279070173512
+   },
+   {
+    "t": 4412.156922904065,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8878.735697751532,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 8951.214337248073
+   },
+   {
+    "t": 11641.780308741469,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6221.072470305018,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 13522.5795931959
+   },
+   {
+    "t": 8643.418172874903,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.162472724914551
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-6",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1050362736,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 7696.190304023286,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 17257.60978656683
+   },
+   {
+    "t": 8823.347644906911,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1841.7472352798966,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18081.865236253245
+   },
+   {
+    "t": 3044.0549565753736,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1684.372315056639,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 21154.839042081625
+   },
+   {
+    "t": 3048.249348452548,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8487.908583544862,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.6004592019545556
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.08842658996582
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-7",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3746330361,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 2788.354064714106,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22827.01547997974
+   },
+   {
+    "t": 5809.202536065435,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 2377.2962353767407,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 12509.35764356197
+   },
+   {
+    "t": 3553.422742749065,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 7978.552103128067,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 14696.830895039098
+   },
+   {
+    "t": 10731.995037772662,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6502.770788659244,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.5585258871042392
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.5215089321136475
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-8",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3370667939,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 2920.8903264285946,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 8582.539662051016
+   },
+   {
+    "t": 5462.910199212121,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 4084.7917372273537,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 21420.031642997466
+   },
+   {
+    "t": 6498.639398886351,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.64419960975647
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-9",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1794851977,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 2026.9108556541387,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 11805.63211756468
+   },
+   {
+    "t": 4084.698204494449,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5463.0497570867865,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22258.015218457575
+   },
+   {
+    "t": 6768.522388249268,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6191.284684021358,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 21852.987759068146
+   },
+   {
+    "t": 9318.86920461049,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.4053943157196045
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-10",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1704886481,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 7992.538019793168,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22775.228652430866
+   },
+   {
+    "t": 9171.641144295225,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 2554.7971633391817,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18858.387099801148
+   },
+   {
+    "t": 5240.856032603579,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5403.419050930725,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 16190.888476643331
+   },
+   {
+    "t": 8043.918762414929,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 7363.278083856081,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 14167.481905953442
+   },
+   {
+    "t": 10480.866619528522,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6509.53480845235,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.452630069654427
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.006544589996338
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-11",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 4084680997,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 4177.871867867708,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 17724.985526539684
+   },
+   {
+    "t": 6348.314771673801,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 3312.955682832156,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 9769.369736470882
+   },
+   {
+    "t": 5787.441086757102,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.807403326034546
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-12",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1484088074,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 6354.263480346265,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18484.189994528366
+   },
+   {
+    "t": 7796.330793215995,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8680.171197082467,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 13171.423256481714
+   },
+   {
+    "t": 9653.483844461616,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8417.000473314596,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 19733.613333266632
+   },
+   {
+    "t": 9804.684024453976,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5477.2347124115395,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 13159.934066737733
+   },
+   {
+    "t": 8365.690021670758,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.840877294540405
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-13",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 853900097,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 9045.313516643526,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 17926.724553256507
+   },
+   {
+    "t": 10637.877869168824,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 7537.968068291808,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 16683.438534311248
+   },
+   {
+    "t": 9463.816106666938,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8297.217824334717,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 16330.660617064854
+   },
+   {
+    "t": 11466.8057960932,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.2844767570495605
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-14",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3208866564,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 2028.6306031837826,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 12632.660560866661
+   },
+   {
+    "t": 3690.414109699039,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5206.234021266128,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18152.82365307005
+   },
+   {
+    "t": 6812.075855396653,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.758679389953613
+ },
+ {
+  "trajectory_id": "thermal_process-A-train-15",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "train",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3474774875,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 3045.4498228670855,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18504.786431968743
+   },
+   {
+    "t": 4732.14749445352,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 2721.8369110444237,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 10455.42874813888
+   },
+   {
+    "t": 4526.329306140957,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6786.159890895324,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18702.990133781437
+   },
+   {
+    "t": 8241.51291380083,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5793.389254808874,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 15488.7641771153
+   },
+   {
+    "t": 7236.099995504703,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.759373664855957
+ },
+ {
+  "trajectory_id": "thermal_process-A-val-0",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "val",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1767794758,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 5370.580543478425,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 23777.28477546195
+   },
+   {
+    "t": 7021.620740869545,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8092.202153355282,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 12114.207278447788
+   },
+   {
+    "t": 10627.417169265414,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 4678.97564399558,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 23027.112531825434
+   },
+   {
+    "t": 5803.203755470903,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 2343.760400663319,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 12852.135707163037
+   },
+   {
+    "t": 4241.067659405542,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.982793807983398
+ },
+ {
+  "trajectory_id": "thermal_process-A-val-1",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "val",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 246897117,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 2849.6638788005707,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 12633.994286169298
+   },
+   {
+    "t": 4229.079340472573,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6299.3051213730805,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22700.933333324807
+   },
+   {
+    "t": 8085.519644363356,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6635.587426697239,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 9056.804758760616
+   },
+   {
+    "t": 8656.930310709644,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8284.339375087919,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 23671.3765674607
+   },
+   {
+    "t": 9627.865011657697,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.697679042816162
+ },
+ {
+  "trajectory_id": "thermal_process-A-val-2",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "val",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1027219879,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 7484.840508620873,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 23966.686316068273
+   },
+   {
+    "t": 8889.21536601347,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6239.595095992392,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 20666.710025316235
+   },
+   {
+    "t": 7885.108223220476,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 4864.156312278437,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.4672304813546988
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.541874647140503
+ },
+ {
+  "trajectory_id": "thermal_process-A-val-3",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "val",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 266204533,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 9048.712333498626,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 11518.70588131247
+   },
+   {
+    "t": 11732.040949660932,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5272.762044425237,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 20172.92522799434
+   },
+   {
+    "t": 7821.800348041517,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5545.465699426874,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22185.881819791415
+   },
+   {
+    "t": 7216.347150472196,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6014.707162252625,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.5534950407549608
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.501968860626221
+ },
+ {
+  "trajectory_id": "thermal_process-A-calib-0",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "calib",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3121400043,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 5527.64411387336,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 13868.00377693303
+   },
+   {
+    "t": 8153.703160491454,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1714.9849810746723,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22770.63582230654
+   },
+   {
+    "t": 3122.338340159399,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 3145.1036622130546,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 12777.00221201231
+   },
+   {
+    "t": 4684.753649486063,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 7761.016928941447,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.414881471481343
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.954174518585205
+ },
+ {
+  "trajectory_id": "thermal_process-A-calib-1",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "calib",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 2496019702,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 4959.224591328,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22092.62104372164
+   },
+   {
+    "t": 7588.3764959274995,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 3607.8594407895876,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 10409.01757354753
+   },
+   {
+    "t": 6595.748121420054,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.978299617767334
+ },
+ {
+  "trajectory_id": "thermal_process-A-calib-2",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "calib",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 976835990,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 2098.0147236307316,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18814.363986647917
+   },
+   {
+    "t": 4195.011265411182,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8207.300526565541,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 21892.186855006927
+   },
+   {
+    "t": 9527.20953199711,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6904.838569551938,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 23605.235205622066
+   },
+   {
+    "t": 8780.868854896198,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.074727296829224
+ },
+ {
+  "trajectory_id": "thermal_process-A-calib-3",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "calib",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1682807251,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 7638.504777277949,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 8774.356439030795
+   },
+   {
+    "t": 10186.773007365138,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6349.286137958786,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 8392.231286527243
+   },
+   {
+    "t": 8883.62142814679,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5911.486926175208,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22655.56970109722
+   },
+   {
+    "t": 8819.89450379906,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 4061.0187664670375,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 16113.06927152379
+   },
+   {
+    "t": 5902.876773236272,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8176.676735332774,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.556416920643151
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.5807578563690186
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_id-0",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_id",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 2657420800,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 8019.719169543922,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 24793.042191695244
+   },
+   {
+    "t": 9920.167986933558,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8601.782167794558,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 13154.661295314256
+   },
+   {
+    "t": 10797.525542403335,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.615693807601929
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_id-1",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_id",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 2280296954,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 8334.670829229111,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 20908.86095889914
+   },
+   {
+    "t": 9331.479090843532,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1854.6286709690492,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 23710.13110918497
+   },
+   {
+    "t": 3422.917586878479,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.798202037811279
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_id-2",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_id",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3266699359,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 5820.248111681376,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 8507.073434811131
+   },
+   {
+    "t": 7521.688695504408,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8964.1684884456,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18476.842174277634
+   },
+   {
+    "t": 11311.41496272456,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8332.522098766221,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 17105.9535693407
+   },
+   {
+    "t": 10345.245080439912,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 4484.663030510783,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.3999617413524275
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.010195732116699
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_id-3",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_id",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 4258296053,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 8762.926154896946,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 16186.503443710271
+   },
+   {
+    "t": 10051.090373847252,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6465.225750646787,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 15965.037639370355
+   },
+   {
+    "t": 7841.832489501241,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1854.9075794695193,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 11724.448184526454
+   },
+   {
+    "t": 3196.568338702943,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.617813348770142
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_id-4",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_id",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 3560023760,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 4180.5464894346915,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 14291.358283001708
+   },
+   {
+    "t": 6094.914503721943,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1725.300581494362,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 21488.591685460287
+   },
+   {
+    "t": 2794.075608266373,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.591924667358398
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_id-5",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_id",
+  "scenario_id": "thermal_process/A/id",
+  "random_seed": 1308701433,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 6639.471604389575,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 14372.196986411947
+   },
+   {
+    "t": 9448.245577193524,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 7116.908316398764,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 18250.328481422504
+   },
+   {
+    "t": 9611.527155669579,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.457272291183472
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_ood-0",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_ood",
+  "scenario_id": "thermal_process/A/ood",
+  "random_seed": 576080644,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 2.0,
+   "ood_setpoints": true
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 5659.815837772358,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 42266.64900038911
+   },
+   {
+    "t": 7500.380997287866,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 6707.2866906285335,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 38320.08914498524
+   },
+   {
+    "t": 8145.30257811284,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 3424.0153670824893,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 46880.420918078176
+   },
+   {
+    "t": 5957.718753580473,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8436.353083367894,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 37070.58925574495
+   },
+   {
+    "t": 11124.573713705773,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.812946081161499
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_ood-1",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_ood",
+  "scenario_id": "thermal_process/A/ood",
+  "random_seed": 1480868057,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 2.0,
+   "ood_setpoints": true
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 8797.048957692052,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 20131.22418486531
+   },
+   {
+    "t": 11927.178497163748,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5602.134795147145,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22207.77938878767
+   },
+   {
+    "t": 7507.7302906245895,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1756.0699440301003,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 19060.411512946263
+   },
+   {
+    "t": 2956.6315186244697,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.840326547622681
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_ood-2",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_ood",
+  "scenario_id": "thermal_process/A/ood",
+  "random_seed": 1212453739,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 2.0,
+   "ood_setpoints": true
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 7020.560318322594,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 25857.771101255108
+   },
+   {
+    "t": 9294.518512132487,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 7828.698912940882,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 35191.15430340145
+   },
+   {
+    "t": 10961.127146576655,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8600.78879566654,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 36901.20127721465
+   },
+   {
+    "t": 9743.749644531585,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 7079.077416898394,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 16159.507069068022
+   },
+   {
+    "t": 8740.026940673504,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 8471.088620336941,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.5609517781789908
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 6.352190971374512
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_ood-3",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_ood",
+  "scenario_id": "thermal_process/A/ood",
+  "random_seed": 83990002,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 2.0,
+   "ood_setpoints": true
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 3584.4161345974935,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 27168.351999662722
+   },
+   {
+    "t": 6585.390218379622,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 2745.566177430101,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 26447.050028457328
+   },
+   {
+    "t": 4833.9973870214035,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 5474.124355452152,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 33695.33201141876
+   },
+   {
+    "t": 8150.128871120451,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.9821531772613525
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_ood-4",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_ood",
+  "scenario_id": "thermal_process/A/ood",
+  "random_seed": 1785709690,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 2.0,
+   "ood_setpoints": true
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 8186.8328806768095,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 22689.318409555643
+   },
+   {
+    "t": 11219.74159453228,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 7285.058720443096,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 33331.03926892457
+   },
+   {
+    "t": 9136.892473692922,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 4205.561568886685,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 26220.506319653934
+   },
+   {
+    "t": 6362.861332411614,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 2557.07761714324,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 25555.322792493804
+   },
+   {
+    "t": 4264.95745521493,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 4648.518562331622,
+    "kind": "actuator_fault",
+    "target": "u_c",
+    "value": 0.6364177730806555
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.6802473068237305
+ },
+ {
+  "trajectory_id": "thermal_process-A-test_ood-5",
+  "physical_system_id": "thermal_process",
+  "regime": "A",
+  "split": "test_ood",
+  "scenario_id": "thermal_process/A/ood",
+  "random_seed": 261848340,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 10.0,
+  "control_period": 5.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T",
+  "nominal_parameters": {
+   "m_cp": 836000.0,
+   "mj_cj": 209000.0,
+   "UA": 2000.0,
+   "h_a": 50.0,
+   "mdot_c": 1.0,
+   "c_w": 4180.0,
+   "Q_max": 50000.0,
+   "tau_q": 30.0,
+   "T_a0": 298.15,
+   "T_cin0": 288.15,
+   "T_max": 368.15,
+   "T_min": 278.15
+  },
+  "parameter_uncertainty_rel": {
+   "m_cp": 0.0,
+   "UA": 0.0,
+   "h_a": 0.0,
+   "Q_max": 0.0
+  },
+  "regime_config": {
+   "param_rel": 0.0,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 2.0,
+   "ood_setpoints": true
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 8798.482702911264,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 37557.57407207896
+   },
+   {
+    "t": 11738.753466604889,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   },
+   {
+    "t": 3108.505873332401,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 35194.81045458188
+   },
+   {
+    "t": 5291.686021173897,
+    "kind": "disturbance",
+    "target": "Q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T": {
+    "high": 368.15,
+    "low": 278.15
+   }
+  },
+  "observed_variables": [
+   "T",
+   "T_j"
+  ],
+  "state_names": [
+   "T",
+   "T_j",
+   "Q_h"
+  ],
+  "input_names": [
+   "u_h",
+   "u_c"
+  ],
+  "synthetic": true,
+  "generation_seconds": 5.395054817199707
+ }
+]

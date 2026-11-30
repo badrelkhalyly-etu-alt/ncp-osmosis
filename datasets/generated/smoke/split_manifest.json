@@ -1,0 +1,983 @@
+{
+ "simulator_version": "pws-0.2.0",
+ "profile": "smoke",
+ "splits": {
+  "train": 2,
+  "val": 1,
+  "calib": 1,
+  "test_id": 1,
+  "test_ood": 1
+ },
+ "regimes": {
+  "A": "known equations and parameters (true = nominal)",
+  "B": "known equations, uncertain parameters (true ~ nominal x U[1-r, 1+r])",
+  "C": "true = nominal, sparse + noisy + missing + delayed observations",
+  "D": "uncertain parameters + slow parameter drift + unmodeled OU disturbance"
+ },
+ "generated_utc": "2026-11-29T11:06:25Z",
+ "wall_seconds": 114.54679298400879,
+ "files": {
+  "dc_motor/A/metadata.json": {
+   "sha256": "5f92f7cc99188f31824e6e936eccbb266f0f7133dfba35639381adac16813012",
+   "bytes": 14035
+  },
+  "dc_motor/A/trajectories.csv.gz": {
+   "sha256": "dee7cc92a15021e2b537e2c858d52bae6f0c2f46f4de04e0b05d59a3bebab310",
+   "bytes": 216849
+  },
+  "dc_motor/A/trajectories.parquet": {
+   "sha256": "0ae0992a076a918e9ecfd3f69fb140d36c91494000b758b75093678e53649298",
+   "bytes": 194548
+  },
+  "dc_motor/A/window_index.parquet": {
+   "sha256": "c83b6f968913c390c05354f7c22d2737555991f10a06e50c09335c776ed31135",
+   "bytes": 10787
+  },
+  "dc_motor/A/windows.csv.gz": {
+   "sha256": "50f8b9b20627041d8aaa8f4748fe2b3f9c9a685dc107dda6a85982c5fe400d98",
+   "bytes": 2225260
+  },
+  "dc_motor/A/windows.parquet": {
+   "sha256": "cb573c98f5e3c543530f967183999b6fd9ba00b79ce5254714adf8f001b8cbcc",
+   "bytes": 2294562
+  },
+  "dc_motor/B/metadata.json": {
+   "sha256": "f534d49f4e20a66d153d9b715d62442cd3e3cc52027755e98dca76dab8511135",
+   "bytes": 13850
+  },
+  "dc_motor/B/trajectories.csv.gz": {
+   "sha256": "fd1003740c896199144b319e764b4e7dc6fcf0a59403b760528199077f522de9",
+   "bytes": 215028
+  },
+  "dc_motor/B/trajectories.parquet": {
+   "sha256": "142c82f66a2f5fdc8704f05d0fe150cddc73cf4c4318165c74cd88d7180ca960",
+   "bytes": 190836
+  },
+  "dc_motor/B/window_index.parquet": {
+   "sha256": "a9ec8fd160aa695edcfef01a9d12cf40dd62b9a98c15be52d05cdbc6e4379c15",
+   "bytes": 10592
+  },
+  "dc_motor/B/windows.csv.gz": {
+   "sha256": "d50626fc23932505241abbb62d2e41d83fa230fbc339d18e23d0373bc0b6c6ef",
+   "bytes": 2189471
+  },
+  "dc_motor/B/windows.parquet": {
+   "sha256": "f6a5cd322200571735cc728db92b88211529e35b80e2b4fa074a2cbbdbcf9382",
+   "bytes": 2294563
+  },
+  "dc_motor/C/metadata.json": {
+   "sha256": "81614e2fbcc4b514cba2ac88106a41ef9643518bf8f857cf44ce63d2a530a057",
+   "bytes": 13932
+  },
+  "dc_motor/C/trajectories.csv.gz": {
+   "sha256": "d29251b4bdec230e47240fcc9c71c7de3517b8e744f1be15d64db062ef6cc346",
+   "bytes": 187907
+  },
+  "dc_motor/C/trajectories.parquet": {
+   "sha256": "393dadddca229a04ce96e12c01b88294b0b823caa7ee1fa0ed6ab6b4d0822e08",
+   "bytes": 176498
+  },
+  "dc_motor/C/window_index.parquet": {
+   "sha256": "2d5e60a04d210a599b011e029b3b66fbd3759938e73810638f5659cd92e77058",
+   "bytes": 10751
+  },
+  "dc_motor/C/windows.csv.gz": {
+   "sha256": "3714b4a9b961493c953a4d3559a81e7a11d1f13cfaae6c8eaf4af4efe60cd32e",
+   "bytes": 2006298
+  },
+  "dc_motor/C/windows.parquet": {
+   "sha256": "6d43ffabf8a83a59fbe393e4a94b1ae751085ff1a67f566adfc05a61728c2672",
+   "bytes": 2051239
+  },
+  "dc_motor/D/metadata.json": {
+   "sha256": "ee28834b94e1c341eb19ab870fe9bade34b576b41f4c077c40c6704c9e94e515",
+   "bytes": 13597
+  },
+  "dc_motor/D/trajectories.csv.gz": {
+   "sha256": "4f30ec09bea7aaf78183ba673f23f3a33ad5f7d207d5a846a629eaeb9a4c37d1",
+   "bytes": 238005
+  },
+  "dc_motor/D/trajectories.parquet": {
+   "sha256": "500e8bea0a82b6b6e78369be6b759dffdd3b30a75ffcadbca57a8c4a88277836",
+   "bytes": 207496
+  },
+  "dc_motor/D/window_index.parquet": {
+   "sha256": "a74c53fbb5f9a61c5d16b9195585b0ef7131d245ba7b61317f7e69f64571fbf0",
+   "bytes": 10632
+  },
+  "dc_motor/D/windows.csv.gz": {
+   "sha256": "b83f3019d27ea59556c91fc7ec60247cb4a65f4a3df6d3824fa42a608fbdf324",
+   "bytes": 2245603
+  },
+  "dc_motor/D/windows.parquet": {
+   "sha256": "1b356cc04b32c6b7268c7b5c5f860fa5337c65c6ad9c8fe284e07d9309119807",
+   "bytes": 2296298
+  },
+  "hvac/A/metadata.json": {
+   "sha256": "25ba3b2a223a0549f9f8b0c03c2d44143e8c53a46b796318a0667235d8760fda",
+   "bytes": 15416
+  },
+  "hvac/A/trajectories.csv.gz": {
+   "sha256": "cb5633adef3a318f87a42ef772107bdafb087931e463289ff5194856138b6157",
+   "bytes": 259546
+  },
+  "hvac/A/trajectories.parquet": {
+   "sha256": "f036c226f4b8616761146873b2d7c0011fb9c7df7d99839bc908948e31a402df",
+   "bytes": 214284
+  },
+  "hvac/A/window_index.parquet": {
+   "sha256": "b249c9b721a6c521c03a24a9b5dd54b9ae7f40bd1c03e58b4cbf06e4ea0a1f16",
+   "bytes": 13584
+  },
+  "hvac/A/windows.csv.gz": {
+   "sha256": "f321e0372a483a00ae0a94e01000a33f6ad78da61d1ee7725f2c2deac3606818",
+   "bytes": 1401278
+  },
+  "hvac/A/windows.parquet": {
+   "sha256": "30bc153d33309dfd3f503335ca1c09cfc339eb7b2bfe9b4ef952bc24871ced21",
+   "bytes": 1468005
+  },
+  "hvac/B/metadata.json": {
+   "sha256": "2a85a7d9f2c0ad08a27ee2a50979d950f1fdafea66b181ad10a16ec3c0165b32",
+   "bytes": 16377
+  },
+  "hvac/B/trajectories.csv.gz": {
+   "sha256": "1f5ff6cb42ce45161b5ff3d9496e5993722c23b6fa3acd84facc6ba28801bd01",
+   "bytes": 261120
+  },
+  "hvac/B/trajectories.parquet": {
+   "sha256": "f65890cea1a6dc0c5d47b34bda7124aa25a026cbd266724492465c965c699ee0",
+   "bytes": 212964
+  },
+  "hvac/B/window_index.parquet": {
+   "sha256": "f072a8b1a0b37e5dda0cc9335ccb5509ace4a809bee40e4c26d48f21e62e681d",
+   "bytes": 13502
+  },
+  "hvac/B/windows.csv.gz": {
+   "sha256": "76c73b5e2ef80967acebbc2f38242b134502254eac4e2c2891c025b3b793dd23",
+   "bytes": 1396368
+  },
+  "hvac/B/windows.parquet": {
+   "sha256": "b5100ec3d95ac66cffecfc5e15d7d355d91fe7bde004b55b32e40afdbb231563",
+   "bytes": 1464958
+  },
+  "hvac/C/metadata.json": {
+   "sha256": "a683bac49bf4923095258b964532799fa6344c6ea8a3ed0f196b9110d2618209",
+   "bytes": 15650
+  },
+  "hvac/C/trajectories.csv.gz": {
+   "sha256": "cb80dce629f0779be942db561845763f67b66785ff2a2272dac9167dce413c37",
+   "bytes": 240766
+  },
+  "hvac/C/trajectories.parquet": {
+   "sha256": "f429090d3e9cdf2880ee9fa6fc1508a2325ef7493ade7fbbde7f483e76643a18",
+   "bytes": 207803
+  },
+  "hvac/C/window_index.parquet": {
+   "sha256": "a187bea94a98ce0d83dc62a5dad5581cd23fb756f264710a3b52b857e6f05787",
+   "bytes": 13579
+  },
+  "hvac/C/windows.csv.gz": {
+   "sha256": "22e552960c0d968a0744a972819a4bbfaf9f3e621849f6726f6f36bd59f181b6",
+   "bytes": 1310065
+  },
+  "hvac/C/windows.parquet": {
+   "sha256": "774a456b0a0d160bf8b1b8a9b211697b4232ec53c2aef0f8f7c42f37a07308d2",
+   "bytes": 1359045
+  },
+  "hvac/D/metadata.json": {
+   "sha256": "89b94f161bd532f82658302c4680a2221b2fe183e5efc2eb4a392539b1a486b8",
+   "bytes": 15598
+  },
+  "hvac/D/trajectories.csv.gz": {
+   "sha256": "f597605e5bf3f8e4d4971289762550e322b04ec39b8eeadc4011efc8005bff45",
+   "bytes": 283313
+  },
+  "hvac/D/trajectories.parquet": {
+   "sha256": "6e3fd278e3c85296789d73cc79a7a179897ef6f574d000dbcb03b442e28a3334",
+   "bytes": 240961
+  },
+  "hvac/D/window_index.parquet": {
+   "sha256": "b05b19af8daea1c34b05f0547fd23b92eec6a303dc2637806ce00dcc2583e2fd",
+   "bytes": 13535
+  },
+  "hvac/D/windows.csv.gz": {
+   "sha256": "55da746ad57b053cf6c0400f018268b1df6c049218d713073422d848ecd6e6f2",
+   "bytes": 1390165
+  },
+  "hvac/D/windows.parquet": {
+   "sha256": "5173a81bf6e1c327d9d9f9e73fd993d9800a72130e0db8af976decdeaa69c6b7",
+   "bytes": 1456313
+  },
+  "thermal_process/A/metadata.json": {
+   "sha256": "c4d1d8a9a7c1f42785c9300dbc1be56322c35e676f74ae29e034746a93471b2f",
+   "bytes": 12592
+  },
+  "thermal_process/A/trajectories.csv.gz": {
+   "sha256": "3b65d3a1c8b39e271bdc7be6654dfb2642031a26d58e107956e9a91fbff4b770",
+   "bytes": 337411
+  },
+  "thermal_process/A/trajectories.parquet": {
+   "sha256": "63ccd8f12a5997b8ab91f95eac1ec39d300e96f9ac7e4b16335fb10feaa62a1d",
+   "bytes": 299881
+  },
+  "thermal_process/A/window_index.parquet": {
+   "sha256": "bfd628b8d8df6d8a0f37e1c56f9aad109988fec43070b7bf2aa1655e7390bcea",
+   "bytes": 14553
+  },
+  "thermal_process/A/windows.csv.gz": {
+   "sha256": "dceb13fcc80f2b62d8602263751818f7f76b0ab295c8d75503bfc87398931fa3",
+   "bytes": 3504458
+  },
+  "thermal_process/A/windows.parquet": {
+   "sha256": "c76bd1c6a54d5a0eafa2ecfea89211cadc6b4081e12d89146ffe564c5df7b66e",
+   "bytes": 3641671
+  },
+  "thermal_process/B/metadata.json": {
+   "sha256": "2dcddea9a066fbf27d387248d952d21dada1d155270c826d10fc3591b518691e",
+   "bytes": 13601
+  },
+  "thermal_process/B/trajectories.csv.gz": {
+   "sha256": "b8b7a8e371a42576e86b7525e971d9b01e0f6a8106a468f086fc193b7ffd2bb5",
+   "bytes": 336829
+  },
+  "thermal_process/B/trajectories.parquet": {
+   "sha256": "0f0f6d168ccded4d7d81a1a0a53322948634cbbddfc24e705c233b7771390246",
+   "bytes": 297378
+  },
+  "thermal_process/B/window_index.parquet": {
+   "sha256": "45efc3a4f530f776d9e6abb608d8cdd4bf3d76dbda3d6307dd715ad115eebf8b",
+   "bytes": 14412
+  },
+  "thermal_process/B/windows.csv.gz": {
+   "sha256": "febbd57bf96057bb49c9ef539fb2b62dd951c7c06a0d289d5a7b0409b3aba1b0",
+   "bytes": 3476532
+  },
+  "thermal_process/B/windows.parquet": {
+   "sha256": "3045906dcde03435f08d743dca6db0212bd40f7464317f113771aef5de27eaec",
+   "bytes": 3629698
+  },
+  "thermal_process/C/metadata.json": {
+   "sha256": "acdd5a9b32452f8335d0da227c605cf3a9735926b2f7e1900d2d0988f7569e02",
+   "bytes": 12724
+  },
+  "thermal_process/C/trajectories.csv.gz": {
+   "sha256": "c810d4d1e4c80b49337486b2e5acfb76b97b5a9c51d76bc5b41ae7d894d55beb",
+   "bytes": 307804
+  },
+  "thermal_process/C/trajectories.parquet": {
+   "sha256": "6faef408f85cc712915dff3796c05fef4ca8fd5310c02a235a5820c238eaa735",
+   "bytes": 282817
+  },
+  "thermal_process/C/window_index.parquet": {
+   "sha256": "d91462f8a82124d5606a8ce94c738ab5784684a2a59bb2aa5452f65d055b408d",
+   "bytes": 14419
+  },
+  "thermal_process/C/windows.csv.gz": {
+   "sha256": "c2649fc25aadcbeab9549df0c727e9c6153334de97fd44e1502bb994ae7bd500",
+   "bytes": 3253804
+  },
+  "thermal_process/C/windows.parquet": {
+   "sha256": "7bba2e0cdb4c6ae0093c3b34ef66cc66c262e9c434f9cee89b489f7d616b48aa",
+   "bytes": 3349424
+  },
+  "thermal_process/D/metadata.json": {
+   "sha256": "9d08af9a547a46c9db2eea9c392196dc9ae1c3d838dbf9afd6d3862e290f851e",
+   "bytes": 13827
+  },
+  "thermal_process/D/trajectories.csv.gz": {
+   "sha256": "d6a84212b124765577c2cefb0b6a171edfd1d252001004f52562079044bb8d48",
+   "bytes": 370186
+  },
+  "thermal_process/D/trajectories.parquet": {
+   "sha256": "2d68c8ad94769d696b1cf62992b5ed5d41105725218e3ceb5e25979426f3db19",
+   "bytes": 317138
+  },
+  "thermal_process/D/window_index.parquet": {
+   "sha256": "e2d2e4d2c63fff1ab4283a2bd5331351abcff4b7ff2d79dfc92b5d6e02b208ba",
+   "bytes": 14531
+  },
+  "thermal_process/D/windows.csv.gz": {
+   "sha256": "0d50fc97782f5c886cedb35a95f63d7be036950b66ccbe5f0cac085bd16fcf9a",
+   "bytes": 3506286
+  },
+  "thermal_process/D/windows.parquet": {
+   "sha256": "ed3aa1bba9a3613648b9017c77b23c838a4b8a4cb3ea75f721aa44b677ac636c",
+   "bytes": 3644889
+  },
+  "water_tank/A/metadata.json": {
+   "sha256": "bfee9e458351c60f43e1fc663917625499ed06479ab0eb808dd682ae11d4ea1f",
+   "bytes": 13392
+  },
+  "water_tank/A/trajectories.csv.gz": {
+   "sha256": "068b2a94f81757aa5c066e6797db0ece1611d070845bc22a9f59451e2a9ce8a5",
+   "bytes": 202375
+  },
+  "water_tank/A/trajectories.parquet": {
+   "sha256": "21350dc44f583b28fd36a834ec0126ce0d3cbbee27974f8acfc2677dd158c05b",
+   "bytes": 177932
+  },
+  "water_tank/A/window_index.parquet": {
+   "sha256": "3701b355f28ae7a6bcea649ba82052514c659f885109c637830f99af6225fefc",
+   "bytes": 13011
+  },
+  "water_tank/A/windows.csv.gz": {
+   "sha256": "7cdcc4faf59465ddc4b77e763e0834526a653276231feeaba1300dcbed67e375",
+   "bytes": 1810351
+  },
+  "water_tank/A/windows.parquet": {
+   "sha256": "77699f9f2736508678e8385777f9118e813537f3fb1e918d96bfaad5ebeed397",
+   "bytes": 1688965
+  },
+  "water_tank/B/metadata.json": {
+   "sha256": "7f70f749c59dc7f26748d13cac1adbeadff5924c3351278424d3ea8f229caa2a",
+   "bytes": 12861
+  },
+  "water_tank/B/trajectories.csv.gz": {
+   "sha256": "5bae11ae27ef9327ed15730f3b731669d856d46ad5d9289e50ed5fd99a208fba",
+   "bytes": 204781
+  },
+  "water_tank/B/trajectories.parquet": {
+   "sha256": "16811acbed20cde51ac7679d669c1cca07ca5a81fd57bee2533725bc31350013",
+   "bytes": 179632
+  },
+  "water_tank/B/window_index.parquet": {
+   "sha256": "b476a5ab4bac29d0ac9a7a048751674a645e2c16d3957e9fa9b1a88829c0acf7",
+   "bytes": 12898
+  },
+  "water_tank/B/windows.csv.gz": {
+   "sha256": "05ba8d64deeac9caf8374acafc121ec0ba45d9a324299d81e1be28e08d53626c",
+   "bytes": 1756492
+  },
+  "water_tank/B/windows.parquet": {
+   "sha256": "abe772ee95e30362b780262e01317be5d304192da2f0be3e045c2cb304d41c46",
+   "bytes": 1636771
+  },
+  "water_tank/C/metadata.json": {
+   "sha256": "dd1a45140f84dc6b1b5b04804e02e67998211d39f7c0a57c240758662dcf71e0",
+   "bytes": 13565
+  },
+  "water_tank/C/trajectories.csv.gz": {
+   "sha256": "8da89d99971e29812b7ca9fd1a37d4a9d12006d68a29ef709da6be9b49cf3e81",
+   "bytes": 185498
+  },
+  "water_tank/C/trajectories.parquet": {
+   "sha256": "31cb4bf877a0f33c487db408aa0f53060880169d3c956bb8b99314efcb563894",
+   "bytes": 170623
+  },
+  "water_tank/C/window_index.parquet": {
+   "sha256": "596a58e9db69ea679c896a8513c8af37145bc72bcb9e99d36555a57aaab18901",
+   "bytes": 12864
+  },
+  "water_tank/C/windows.csv.gz": {
+   "sha256": "c5f4ea39aada302a3035a290d90ff9cdce8845274d54254092d0765ba7ac865c",
+   "bytes": 1692989
+  },
+  "water_tank/C/windows.parquet": {
+   "sha256": "88b43e9be825bddc33781c850e142f72fa21bd9f73b25774d136f39f2c10ed35",
+   "bytes": 1543492
+  },
+  "water_tank/D/metadata.json": {
+   "sha256": "a4849cb6e4c66287f059ac86080921314b9817fcb44383fc61266dd6eb469b6f",
+   "bytes": 13551
+  },
+  "water_tank/D/trajectories.csv.gz": {
+   "sha256": "94fce92fea20fb17ca6a2c8e3afed889054b1a3bdf13fb5865db6506937d2a86",
+   "bytes": 226898
+  },
+  "water_tank/D/trajectories.parquet": {
+   "sha256": "481d4d25f2062ac388f0b1d687ccc156f727ade5538844fcaf7867f5976ee6dd",
+   "bytes": 193941
+  },
+  "water_tank/D/window_index.parquet": {
+   "sha256": "62c3e5a076a5a12089400613e55657c046ba2e9781b8cd3c43b50d89e9882d33",
+   "bytes": 12874
+  },
+  "water_tank/D/windows.csv.gz": {
+   "sha256": "ac8ea7e8215d1f9ad714f79dbde47763c033b404290a8260662cb745316b0b6f",
+   "bytes": 1763331
+  },
+  "water_tank/D/windows.parquet": {
+   "sha256": "b4b17bd6c36ad1ff257909c5f74a5680b7f0696340fc970d43a9233525f36c22",
+   "bytes": 1636363
+  }
+ },
+ "trajectories": {
+  "dc_motor-A-train-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 3978016704
+  },
+  "dc_motor-A-train-1": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "train",
+   "seed": 2230788721
+  },
+  "dc_motor-A-val-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "val",
+   "seed": 832812508
+  },
+  "dc_motor-A-calib-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "calib",
+   "seed": 2111538847
+  },
+  "dc_motor-A-test_id-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2224988314
+  },
+  "dc_motor-A-test_ood-0": {
+   "system": "dc_motor",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 2150669919
+  },
+  "dc_motor-B-train-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 1132772421
+  },
+  "dc_motor-B-train-1": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "train",
+   "seed": 1190685845
+  },
+  "dc_motor-B-val-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "val",
+   "seed": 2654105547
+  },
+  "dc_motor-B-calib-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "calib",
+   "seed": 1137726636
+  },
+  "dc_motor-B-test_id-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 2251389179
+  },
+  "dc_motor-B-test_ood-0": {
+   "system": "dc_motor",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1263047464
+  },
+  "dc_motor-C-train-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1636178236
+  },
+  "dc_motor-C-train-1": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "train",
+   "seed": 1757743399
+  },
+  "dc_motor-C-val-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "val",
+   "seed": 3016305713
+  },
+  "dc_motor-C-calib-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "calib",
+   "seed": 467863953
+  },
+  "dc_motor-C-test_id-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 4265123980
+  },
+  "dc_motor-C-test_ood-0": {
+   "system": "dc_motor",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 1563789800
+  },
+  "dc_motor-D-train-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 4257742661
+  },
+  "dc_motor-D-train-1": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "train",
+   "seed": 3770199880
+  },
+  "dc_motor-D-val-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "val",
+   "seed": 1766942776
+  },
+  "dc_motor-D-calib-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "calib",
+   "seed": 2334142897
+  },
+  "dc_motor-D-test_id-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 2303458720
+  },
+  "dc_motor-D-test_ood-0": {
+   "system": "dc_motor",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 2525743864
+  },
+  "hvac-A-train-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 640511176
+  },
+  "hvac-A-train-1": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "train",
+   "seed": 3096935291
+  },
+  "hvac-A-val-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "val",
+   "seed": 4242492324
+  },
+  "hvac-A-calib-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3271378441
+  },
+  "hvac-A-test_id-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 1703244445
+  },
+  "hvac-A-test_ood-0": {
+   "system": "hvac",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 2796458902
+  },
+  "hvac-B-train-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 1623508070
+  },
+  "hvac-B-train-1": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "train",
+   "seed": 2884095220
+  },
+  "hvac-B-val-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "val",
+   "seed": 2175672416
+  },
+  "hvac-B-calib-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "calib",
+   "seed": 3900083529
+  },
+  "hvac-B-test_id-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 1066227894
+  },
+  "hvac-B-test_ood-0": {
+   "system": "hvac",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 2594625753
+  },
+  "hvac-C-train-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 3465610072
+  },
+  "hvac-C-train-1": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "train",
+   "seed": 777311533
+  },
+  "hvac-C-val-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "val",
+   "seed": 2699356495
+  },
+  "hvac-C-calib-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "calib",
+   "seed": 2771907600
+  },
+  "hvac-C-test_id-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 980915888
+  },
+  "hvac-C-test_ood-0": {
+   "system": "hvac",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 3782366202
+  },
+  "hvac-D-train-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 1263097082
+  },
+  "hvac-D-train-1": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "train",
+   "seed": 418989323
+  },
+  "hvac-D-val-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "val",
+   "seed": 3400285754
+  },
+  "hvac-D-calib-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "calib",
+   "seed": 260131829
+  },
+  "hvac-D-test_id-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 394384949
+  },
+  "hvac-D-test_ood-0": {
+   "system": "hvac",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 186750157
+  },
+  "thermal_process-A-train-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3840222825
+  },
+  "thermal_process-A-train-1": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "train",
+   "seed": 3718409958
+  },
+  "thermal_process-A-val-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "val",
+   "seed": 1767794758
+  },
+  "thermal_process-A-calib-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3121400043
+  },
+  "thermal_process-A-test_id-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2657420800
+  },
+  "thermal_process-A-test_ood-0": {
+   "system": "thermal_process",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 576080644
+  },
+  "thermal_process-B-train-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 2347893359
+  },
+  "thermal_process-B-train-1": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "train",
+   "seed": 1102461144
+  },
+  "thermal_process-B-val-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "val",
+   "seed": 3841082124
+  },
+  "thermal_process-B-calib-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "calib",
+   "seed": 3824386445
+  },
+  "thermal_process-B-test_id-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 61403173
+  },
+  "thermal_process-B-test_ood-0": {
+   "system": "thermal_process",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 1365839606
+  },
+  "thermal_process-C-train-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 3520387348
+  },
+  "thermal_process-C-train-1": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "train",
+   "seed": 2918184079
+  },
+  "thermal_process-C-val-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "val",
+   "seed": 4200797871
+  },
+  "thermal_process-C-calib-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "calib",
+   "seed": 2268190433
+  },
+  "thermal_process-C-test_id-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 1929673200
+  },
+  "thermal_process-C-test_ood-0": {
+   "system": "thermal_process",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 3906002607
+  },
+  "thermal_process-D-train-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 2086873738
+  },
+  "thermal_process-D-train-1": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "train",
+   "seed": 1346796506
+  },
+  "thermal_process-D-val-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "val",
+   "seed": 2721710553
+  },
+  "thermal_process-D-calib-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "calib",
+   "seed": 134853902
+  },
+  "thermal_process-D-test_id-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 2495274022
+  },
+  "thermal_process-D-test_ood-0": {
+   "system": "thermal_process",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 1448882474
+  },
+  "water_tank-A-train-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 1750861401
+  },
+  "water_tank-A-train-1": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "train",
+   "seed": 2772763524
+  },
+  "water_tank-A-val-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "val",
+   "seed": 752242586
+  },
+  "water_tank-A-calib-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "calib",
+   "seed": 3778368445
+  },
+  "water_tank-A-test_id-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_id",
+   "seed": 2698832470
+  },
+  "water_tank-A-test_ood-0": {
+   "system": "water_tank",
+   "regime": "A",
+   "split": "test_ood",
+   "seed": 3638027086
+  },
+  "water_tank-B-train-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 130934091
+  },
+  "water_tank-B-train-1": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "train",
+   "seed": 2221719629
+  },
+  "water_tank-B-val-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "val",
+   "seed": 2399061426
+  },
+  "water_tank-B-calib-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "calib",
+   "seed": 234051676
+  },
+  "water_tank-B-test_id-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_id",
+   "seed": 2746319157
+  },
+  "water_tank-B-test_ood-0": {
+   "system": "water_tank",
+   "regime": "B",
+   "split": "test_ood",
+   "seed": 3684620088
+  },
+  "water_tank-C-train-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 790041492
+  },
+  "water_tank-C-train-1": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "train",
+   "seed": 3863385129
+  },
+  "water_tank-C-val-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "val",
+   "seed": 2555039908
+  },
+  "water_tank-C-calib-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "calib",
+   "seed": 3553702789
+  },
+  "water_tank-C-test_id-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_id",
+   "seed": 3844563209
+  },
+  "water_tank-C-test_ood-0": {
+   "system": "water_tank",
+   "regime": "C",
+   "split": "test_ood",
+   "seed": 2080769904
+  },
+  "water_tank-D-train-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 3820306891
+  },
+  "water_tank-D-train-1": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "train",
+   "seed": 337950267
+  },
+  "water_tank-D-val-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "val",
+   "seed": 481592155
+  },
+  "water_tank-D-calib-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "calib",
+   "seed": 1962580218
+  },
+  "water_tank-D-test_id-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_id",
+   "seed": 4133625279
+  },
+  "water_tank-D-test_ood-0": {
+   "system": "water_tank",
+   "regime": "D",
+   "split": "test_ood",
+   "seed": 824690087
+  }
+ }
+}

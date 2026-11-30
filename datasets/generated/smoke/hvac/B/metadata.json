@@ -1,0 +1,809 @@
+[
+ {
+  "trajectory_id": "hvac-B-train-0",
+  "physical_system_id": "hvac",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "hvac/B/id",
+  "random_seed": 1623508070,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 300.0,
+  "control_period": 60.0,
+  "horizon_steps": 24,
+  "history_steps": 12,
+  "monitored": "T_in",
+  "nominal_parameters": {
+   "C_in": 2000000.0,
+   "C_w": 20000000.0,
+   "R_iw": 0.002,
+   "R_wo": 0.004,
+   "R_win": 0.01,
+   "rho": 1.2,
+   "V": 300.0,
+   "ach": 0.5,
+   "P_el_max": 5000.0,
+   "COP0": 3.0,
+   "deg": 0.0,
+   "tau_h": 120.0,
+   "q_occ": 100.0,
+   "m_occ": 1.5e-05,
+   "k_dh": 2.2e-05,
+   "W_coil": 0.008,
+   "T_out_mean": 303.15,
+   "T_out_amp": 5.0,
+   "W_out0": 0.012,
+   "Q_sol_peak": 2000.0,
+   "T_crit_high": 303.15,
+   "T_crit_low": 288.15,
+   "W_crit_high": 0.016
+  },
+  "parameter_uncertainty_rel": {
+   "C_in": -0.13539283984123157,
+   "C_w": 0.17644153267944324,
+   "R_iw": 0.06442107687959031,
+   "R_wo": 0.1155035624077953,
+   "R_win": -0.12408128133241547,
+   "COP0": -0.16010019986516327
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 141514.0378658045,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 309.92775300301525
+   },
+   {
+    "t": 157219.3141342205,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 95418.77782860768,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 309.6482532331752
+   },
+   {
+    "t": 139066.31174798164,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 73637.21433388826,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 308.6201291492431
+   },
+   {
+    "t": 93497.95146315794,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 105020.67623253791,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 309.2180438585908
+   },
+   {
+    "t": 121349.2193979773,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 102288.81873486876,
+    "kind": "actuator_fault",
+    "target": "u_cool",
+    "value": 0.4218254092046189
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T_in": {
+    "high": 303.15,
+    "low": 288.15
+   },
+   "W": {
+    "high": 0.016,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "T_in",
+   "W"
+  ],
+  "state_names": [
+   "T_in",
+   "T_wall",
+   "W",
+   "P"
+  ],
+  "input_names": [
+   "u_heat",
+   "u_cool"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.9933629035949707
+ },
+ {
+  "trajectory_id": "hvac-B-train-1",
+  "physical_system_id": "hvac",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "hvac/B/id",
+  "random_seed": 2884095220,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 300.0,
+  "control_period": 60.0,
+  "horizon_steps": 24,
+  "history_steps": 12,
+  "monitored": "T_in",
+  "nominal_parameters": {
+   "C_in": 2000000.0,
+   "C_w": 20000000.0,
+   "R_iw": 0.002,
+   "R_wo": 0.004,
+   "R_win": 0.01,
+   "rho": 1.2,
+   "V": 300.0,
+   "ach": 0.5,
+   "P_el_max": 5000.0,
+   "COP0": 3.0,
+   "deg": 0.0,
+   "tau_h": 120.0,
+   "q_occ": 100.0,
+   "m_occ": 1.5e-05,
+   "k_dh": 2.2e-05,
+   "W_coil": 0.008,
+   "T_out_mean": 303.15,
+   "T_out_amp": 5.0,
+   "W_out0": 0.012,
+   "Q_sol_peak": 2000.0,
+   "T_crit_high": 303.15,
+   "T_crit_low": 288.15,
+   "W_crit_high": 0.016
+  },
+  "parameter_uncertainty_rel": {
+   "C_in": -0.18522581620620585,
+   "C_w": -0.01612564646514389,
+   "R_iw": -0.06231004848566757,
+   "R_wo": 0.07482337532776301,
+   "R_win": 0.14700450907543744,
+   "COP0": 0.11165459000152839
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 79511.62993677138,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 306.1791340455515
+   },
+   {
+    "t": 95145.93886002024,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 74736.55809984269,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 308.7137121493247
+   },
+   {
+    "t": 126281.06599888953,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 135050.3375261308,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 310.9438356193453
+   },
+   {
+    "t": 162642.00995516192,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 138751.31790491552,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 310.50852456999763
+   },
+   {
+    "t": 167858.4959069133,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T_in": {
+    "high": 303.15,
+    "low": 288.15
+   },
+   "W": {
+    "high": 0.016,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "T_in",
+   "W"
+  ],
+  "state_names": [
+   "T_in",
+   "T_wall",
+   "W",
+   "P"
+  ],
+  "input_names": [
+   "u_heat",
+   "u_cool"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.870471477508545
+ },
+ {
+  "trajectory_id": "hvac-B-val-0",
+  "physical_system_id": "hvac",
+  "regime": "B",
+  "split": "val",
+  "scenario_id": "hvac/B/id",
+  "random_seed": 2175672416,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 300.0,
+  "control_period": 60.0,
+  "horizon_steps": 24,
+  "history_steps": 12,
+  "monitored": "T_in",
+  "nominal_parameters": {
+   "C_in": 2000000.0,
+   "C_w": 20000000.0,
+   "R_iw": 0.002,
+   "R_wo": 0.004,
+   "R_win": 0.01,
+   "rho": 1.2,
+   "V": 300.0,
+   "ach": 0.5,
+   "P_el_max": 5000.0,
+   "COP0": 3.0,
+   "deg": 0.0,
+   "tau_h": 120.0,
+   "q_occ": 100.0,
+   "m_occ": 1.5e-05,
+   "k_dh": 2.2e-05,
+   "W_coil": 0.008,
+   "T_out_mean": 303.15,
+   "T_out_amp": 5.0,
+   "W_out0": 0.012,
+   "Q_sol_peak": 2000.0,
+   "T_crit_high": 303.15,
+   "T_crit_low": 288.15,
+   "W_crit_high": 0.016
+  },
+  "parameter_uncertainty_rel": {
+   "C_in": 0.19516066937420817,
+   "C_w": -0.11300845302982437,
+   "R_iw": -0.032729538895174576,
+   "R_wo": 0.0043221617647931365,
+   "R_win": 0.06294559283013645,
+   "COP0": 0.02930798155167752
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 78004.09475497418,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 308.97753871648007
+   },
+   {
+    "t": 105538.4739721405,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 111813.45920550819,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 308.03440132648717
+   },
+   {
+    "t": 159943.12384935102,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 146084.6177943604,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 308.7049823355439
+   },
+   {
+    "t": 170176.23290414002,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 33290.68609773443,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 310.8765768444485
+   },
+   {
+    "t": 55233.326835905056,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T_in": {
+    "high": 303.15,
+    "low": 288.15
+   },
+   "W": {
+    "high": 0.016,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "T_in",
+   "W"
+  ],
+  "state_names": [
+   "T_in",
+   "T_wall",
+   "W",
+   "P"
+  ],
+  "input_names": [
+   "u_heat",
+   "u_cool"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.697866916656494
+ },
+ {
+  "trajectory_id": "hvac-B-calib-0",
+  "physical_system_id": "hvac",
+  "regime": "B",
+  "split": "calib",
+  "scenario_id": "hvac/B/id",
+  "random_seed": 3900083529,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 300.0,
+  "control_period": 60.0,
+  "horizon_steps": 24,
+  "history_steps": 12,
+  "monitored": "T_in",
+  "nominal_parameters": {
+   "C_in": 2000000.0,
+   "C_w": 20000000.0,
+   "R_iw": 0.002,
+   "R_wo": 0.004,
+   "R_win": 0.01,
+   "rho": 1.2,
+   "V": 300.0,
+   "ach": 0.5,
+   "P_el_max": 5000.0,
+   "COP0": 3.0,
+   "deg": 0.0,
+   "tau_h": 120.0,
+   "q_occ": 100.0,
+   "m_occ": 1.5e-05,
+   "k_dh": 2.2e-05,
+   "W_coil": 0.008,
+   "T_out_mean": 303.15,
+   "T_out_amp": 5.0,
+   "W_out0": 0.012,
+   "Q_sol_peak": 2000.0,
+   "T_crit_high": 303.15,
+   "T_crit_low": 288.15,
+   "W_crit_high": 0.016
+  },
+  "parameter_uncertainty_rel": {
+   "C_in": 0.15392702412663323,
+   "C_w": -0.12916852379718669,
+   "R_iw": -0.0013928853197905655,
+   "R_wo": -0.07623683349151951,
+   "R_win": -0.07452090139552522,
+   "COP0": -0.043571656643693
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 65101.82493688754,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 306.8914098555661
+   },
+   {
+    "t": 94673.44621833658,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 30427.812105525816,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 308.06130274903
+   },
+   {
+    "t": 47264.228557011964,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 46053.929680086585,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 310.11016710418613
+   },
+   {
+    "t": 81890.57395018499,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 103638.05168048403,
+    "kind": "actuator_fault",
+    "target": "u_cool",
+    "value": 0.6648125338733714
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T_in": {
+    "high": 303.15,
+    "low": 288.15
+   },
+   "W": {
+    "high": 0.016,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "T_in",
+   "W"
+  ],
+  "state_names": [
+   "T_in",
+   "T_wall",
+   "W",
+   "P"
+  ],
+  "input_names": [
+   "u_heat",
+   "u_cool"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.6563665866851807
+ },
+ {
+  "trajectory_id": "hvac-B-test_id-0",
+  "physical_system_id": "hvac",
+  "regime": "B",
+  "split": "test_id",
+  "scenario_id": "hvac/B/id",
+  "random_seed": 1066227894,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 300.0,
+  "control_period": 60.0,
+  "horizon_steps": 24,
+  "history_steps": 12,
+  "monitored": "T_in",
+  "nominal_parameters": {
+   "C_in": 2000000.0,
+   "C_w": 20000000.0,
+   "R_iw": 0.002,
+   "R_wo": 0.004,
+   "R_win": 0.01,
+   "rho": 1.2,
+   "V": 300.0,
+   "ach": 0.5,
+   "P_el_max": 5000.0,
+   "COP0": 3.0,
+   "deg": 0.0,
+   "tau_h": 120.0,
+   "q_occ": 100.0,
+   "m_occ": 1.5e-05,
+   "k_dh": 2.2e-05,
+   "W_coil": 0.008,
+   "T_out_mean": 303.15,
+   "T_out_amp": 5.0,
+   "W_out0": 0.012,
+   "Q_sol_peak": 2000.0,
+   "T_crit_high": 303.15,
+   "T_crit_low": 288.15,
+   "W_crit_high": 0.016
+  },
+  "parameter_uncertainty_rel": {
+   "C_in": 0.1694049077757937,
+   "C_w": -0.10939356005155254,
+   "R_iw": -0.022352466013106642,
+   "R_wo": -0.027509795336206094,
+   "R_win": 0.08800682019548434,
+   "COP0": -0.071226731455548
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 37369.258564078984,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 307.46144816222426
+   },
+   {
+    "t": 81488.07424291622,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 140581.33592359256,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 306.8369410894294
+   },
+   {
+    "t": 178415.39540087513,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 96546.07792429908,
+    "kind": "actuator_fault",
+    "target": "u_cool",
+    "value": 0.48548257073750234
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T_in": {
+    "high": 303.15,
+    "low": 288.15
+   },
+   "W": {
+    "high": 0.016,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "T_in",
+   "W"
+  ],
+  "state_names": [
+   "T_in",
+   "T_wall",
+   "W",
+   "P"
+  ],
+  "input_names": [
+   "u_heat",
+   "u_cool"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.716559648513794
+ },
+ {
+  "trajectory_id": "hvac-B-test_ood-0",
+  "physical_system_id": "hvac",
+  "regime": "B",
+  "split": "test_ood",
+  "scenario_id": "hvac/B/ood",
+  "random_seed": 2594625753,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 300.0,
+  "control_period": 60.0,
+  "horizon_steps": 24,
+  "history_steps": 12,
+  "monitored": "T_in",
+  "nominal_parameters": {
+   "C_in": 2000000.0,
+   "C_w": 20000000.0,
+   "R_iw": 0.002,
+   "R_wo": 0.004,
+   "R_win": 0.01,
+   "rho": 1.2,
+   "V": 300.0,
+   "ach": 0.5,
+   "P_el_max": 5000.0,
+   "COP0": 3.0,
+   "deg": 0.0,
+   "tau_h": 120.0,
+   "q_occ": 100.0,
+   "m_occ": 1.5e-05,
+   "k_dh": 2.2e-05,
+   "W_coil": 0.008,
+   "T_out_mean": 303.15,
+   "T_out_amp": 5.0,
+   "W_out0": 0.012,
+   "Q_sol_peak": 2000.0,
+   "T_crit_high": 303.15,
+   "T_crit_low": 288.15,
+   "W_crit_high": 0.016
+  },
+  "parameter_uncertainty_rel": {
+   "C_in": -0.24429165343440795,
+   "C_w": 0.39267088296519764,
+   "R_iw": -0.2309301337285914,
+   "R_wo": 0.2451875813600941,
+   "R_win": -0.3177203053194881,
+   "COP0": -0.24326024715115258
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": [
+    0.2,
+    0.4
+   ],
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 74389.80671384462,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 310.86346572288045
+   },
+   {
+    "t": 111389.85322535585,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 66790.50786812429,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 309.1400742134425
+   },
+   {
+    "t": 94782.35271094074,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 117277.77578346297,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 306.3867575643791
+   },
+   {
+    "t": 132095.29113789884,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   },
+   {
+    "t": 33756.313660512445,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": 309.14583425149243
+   },
+   {
+    "t": 54471.46180175818,
+    "kind": "disturbance",
+    "target": "T_out",
+    "value": null
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "T_in": {
+    "high": 303.15,
+    "low": 288.15
+   },
+   "W": {
+    "high": 0.016,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "T_in",
+   "W"
+  ],
+  "state_names": [
+   "T_in",
+   "T_wall",
+   "W",
+   "P"
+  ],
+  "input_names": [
+   "u_heat",
+   "u_cool"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.595144748687744
+ }
+]

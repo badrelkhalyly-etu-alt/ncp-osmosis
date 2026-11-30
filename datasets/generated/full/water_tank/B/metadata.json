@@ -1,0 +1,3884 @@
+[
+ {
+  "trajectory_id": "water_tank-B-train-0",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 130934091,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.04909136560751373,
+   "Cd": 0.15173886635822093,
+   "q_max": -0.15867139300098146,
+   "tau_p": -0.021196842337257576
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 745.6553700137227,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005272366812938704
+   },
+   {
+    "t": 966.8290026874016,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 461.23054531496683,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.00315998328962566
+   },
+   {
+    "t": 689.1730900584215,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1142.452040298056,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0021962026460299196
+   },
+   {
+    "t": 1496.7963443197643,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 746.9149004392347,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.4574978111222874
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.3594448566436768
+ },
+ {
+  "trajectory_id": "water_tank-B-train-1",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2221719629,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.17741615277885509,
+   "Cd": 0.10058076040208802,
+   "q_max": 0.08925605639315809,
+   "tau_p": 0.16957080591735413
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 623.957890929758,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005987129370933214
+   },
+   {
+    "t": 867.2391868632606,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 588.116461156696,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0020222381290836535
+   },
+   {
+    "t": 807.4703535472127,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 659.9323836516784,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002863373640461045
+   },
+   {
+    "t": 896.1414677209627,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.590318202972412
+ },
+ {
+  "trajectory_id": "water_tank-B-train-2",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 502301821,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.0986953703325705,
+   "Cd": -0.14679029207732702,
+   "q_max": 0.01116681412563883,
+   "tau_p": -0.1804245200058211
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 917.6694045094063,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.00208406154423927
+   },
+   {
+    "t": 1099.3872132738595,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 596.4996385245172,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004969741351699218
+   },
+   {
+    "t": 1055.5201619588497,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1215.5482844705489,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0026575941208900208
+   },
+   {
+    "t": 1360.8529000004705,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1190.848437619916,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.6758331933612284
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.419959545135498
+ },
+ {
+  "trajectory_id": "water_tank-B-train-3",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 3086244630,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.04952904053197357,
+   "Cd": 0.005367573017883043,
+   "q_max": -0.17682034769839683,
+   "tau_p": 0.13490443656236145
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1186.2713807642283,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0037152503628726796
+   },
+   {
+    "t": 1721.815004886491,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 510.4249766695748,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.00422552381309476
+   },
+   {
+    "t": 746.678891973615,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1306.5422831632025,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0020468727649692914
+   },
+   {
+    "t": 1736.890762172529,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.399643898010254
+ },
+ {
+  "trajectory_id": "water_tank-B-train-4",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 1063989980,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.0895533115930062,
+   "Cd": 0.03456942268851368,
+   "q_max": -0.013320965494221626,
+   "tau_p": 0.15710361542261297
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 831.2153689773901,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004786192330130929
+   },
+   {
+    "t": 1160.794823721017,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1010.4154143920522,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0057577779127020185
+   },
+   {
+    "t": 1396.8253809069545,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1257.5069791281849,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002444925708539465
+   },
+   {
+    "t": 1514.166376437453,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 936.6514286905232,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.6149337935623416
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.4351842403411865
+ },
+ {
+  "trajectory_id": "water_tank-B-train-5",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2984862495,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.0881219671536494,
+   "Cd": 0.13014734011223045,
+   "q_max": 0.07292840214395524,
+   "tau_p": 0.009829324221521551
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1380.8058575234165,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0029795379165135907
+   },
+   {
+    "t": 1690.6892763935198,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1099.7027944782494,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0034120437967727854
+   },
+   {
+    "t": 1434.0698563576966,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 668.6466627933947,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.5379028780259856
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.39019775390625
+ },
+ {
+  "trajectory_id": "water_tank-B-train-6",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2717521374,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.09670258140959938,
+   "Cd": -0.017484109031082745,
+   "q_max": -0.13090707400914448,
+   "tau_p": 0.12650274874042744
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 529.9327334682724,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005440685798853423
+   },
+   {
+    "t": 889.2930542411839,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 857.5059115439298,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005344696917908175
+   },
+   {
+    "t": 1389.5604771590279,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 298.4320374852858,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002018835165101819
+   },
+   {
+    "t": 627.6020187788151,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.490952968597412
+ },
+ {
+  "trajectory_id": "water_tank-B-train-7",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 538740114,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.054939312838765325,
+   "Cd": 0.16149825620378888,
+   "q_max": -0.1902321451681006,
+   "tau_p": 0.012687256351866655
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 290.2530526558745,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002993668081278893
+   },
+   {
+    "t": 768.2554111811321,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1033.6667781717088,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004778020418034034
+   },
+   {
+    "t": 1383.2709993142819,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 311.90355874245046,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0054371457168556
+   },
+   {
+    "t": 576.3354400034939,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1006.9124022737433,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004979008143489632
+   },
+   {
+    "t": 1393.4890903431628,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.137895345687866
+ },
+ {
+  "trajectory_id": "water_tank-B-train-8",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 3902639356,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.04565292975969565,
+   "Cd": -0.18524608271152274,
+   "q_max": 0.0928236745868739,
+   "tau_p": 0.01113320702214518
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 626.890501711575,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0052768049974167095
+   },
+   {
+    "t": 920.4861269384832,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 825.0345353569445,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005052411912405696
+   },
+   {
+    "t": 1290.2245291813508,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 754.4883730390566,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.3616098129587284
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.279648542404175
+ },
+ {
+  "trajectory_id": "water_tank-B-train-9",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 1740683560,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.06787903245648086,
+   "Cd": -0.1421131777132433,
+   "q_max": 0.10299591602126029,
+   "tau_p": 0.09743868887231144
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1379.7221523397907,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005455909623815132
+   },
+   {
+    "t": 1588.8425982456345,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 526.110075224826,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004748872302839253
+   },
+   {
+    "t": 844.0660956567285,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1090.0676716820428,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003926635139590829
+   },
+   {
+    "t": 1271.0029837722095,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 333.3982675929825,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003914690218256441
+   },
+   {
+    "t": 702.7079552812888,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 755.4910970744746,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.5814765438059792
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.3929078578948975
+ },
+ {
+  "trajectory_id": "water_tank-B-train-10",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2764200380,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.028646113218349173,
+   "Cd": 0.15562495700362983,
+   "q_max": -0.12917775795011321,
+   "tau_p": 0.16996297280215317
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 313.11106362865326,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0050997731986430084
+   },
+   {
+    "t": 593.1112527613393,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1268.007705010365,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0024822835770767783
+   },
+   {
+    "t": 1508.327069093613,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 731.0950053440429,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.42025488767676256
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.0855307579040527
+ },
+ {
+  "trajectory_id": "water_tank-B-train-11",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 1656868213,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.183467230767504,
+   "Cd": 0.16014880934591597,
+   "q_max": -0.15037643031290882,
+   "tau_p": -0.055699935457063976
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 1424.0956269724925,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002033233363692929
+   },
+   {
+    "t": 1904.9995480740329,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1287.6551287070683,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003027010829693244
+   },
+   {
+    "t": 1645.8005026370374,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.736788511276245
+ },
+ {
+  "trajectory_id": "water_tank-B-train-12",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 520932145,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.12033655034898288,
+   "Cd": 0.12451750756955121,
+   "q_max": -0.12125371207630509,
+   "tau_p": 0.1904884626776861
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 655.5221896284237,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0034610008824705607
+   },
+   {
+    "t": 976.1043388052244,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 960.0563119129562,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.00537793083309281
+   },
+   {
+    "t": 1492.6990433382837,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1037.101633192723,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0054699645320537395
+   },
+   {
+    "t": 1470.1355505249048,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.818779230117798
+ },
+ {
+  "trajectory_id": "water_tank-B-train-13",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2225327795,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.0018556352050156377,
+   "Cd": -0.16651371836205256,
+   "q_max": 0.17358735176498336,
+   "tau_p": 0.11490548489999763
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 989.8334010790855,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005599213613962053
+   },
+   {
+    "t": 1516.4203124326575,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 751.6760149056247,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004380588132682479
+   },
+   {
+    "t": 970.8685368772321,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 633.2518529197044,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002618114808419124
+   },
+   {
+    "t": 966.8307670444592,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.317185401916504
+ },
+ {
+  "trajectory_id": "water_tank-B-train-14",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 1106267196,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.17682301177500676,
+   "Cd": 0.16002624290329232,
+   "q_max": 0.19915353934309937,
+   "tau_p": -0.18080876098024665
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 713.8779606347105,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005039352643609111
+   },
+   {
+    "t": 1165.561713651588,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 418.89639431881005,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0025919920286987
+   },
+   {
+    "t": 774.4038141496178,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 624.6237495843977,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.41126475489216413
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.6530370712280273
+ },
+ {
+  "trajectory_id": "water_tank-B-train-15",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "train",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 3959702219,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.19223279322305814,
+   "Cd": 0.021409799265194845,
+   "q_max": -0.1685635450810381,
+   "tau_p": 0.07246366739908211
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 347.21477592360753,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0027951247404579007
+   },
+   {
+    "t": 764.6888190945269,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1473.43649614417,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003966632000178631
+   },
+   {
+    "t": 1636.9372887418465,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 680.5972905377159,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005573709503219861
+   },
+   {
+    "t": 854.1762505967461,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.6689248085021973
+ },
+ {
+  "trajectory_id": "water_tank-B-val-0",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "val",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2399061426,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.08872031031012134,
+   "Cd": 0.06363707908659111,
+   "q_max": -0.08181743302179877,
+   "tau_p": -0.1348555790113078
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1350.3231258688431,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0034183199440446757
+   },
+   {
+    "t": 1768.6644084177558,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 918.234648784757,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005832578110103621
+   },
+   {
+    "t": 1171.882452509138,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.74407958984375
+ },
+ {
+  "trajectory_id": "water_tank-B-val-1",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "val",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 3538873492,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.15284368524839648,
+   "Cd": 0.05852788281847521,
+   "q_max": -0.16127093851568086,
+   "tau_p": -0.12833284352951108
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 415.5179147540502,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0029632710295430754
+   },
+   {
+    "t": 710.6772268865195,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 630.8276137918953,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0029915425688645564
+   },
+   {
+    "t": 1115.176612771867,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1177.04849461459,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003916044964636576
+   },
+   {
+    "t": 1506.8992131287628,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 975.9284859659253,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.6685086085627969
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.530125856399536
+ },
+ {
+  "trajectory_id": "water_tank-B-val-2",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "val",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 1653220175,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.06554727671563598,
+   "Cd": -0.13774460085851908,
+   "q_max": -0.08395159962947246,
+   "tau_p": -0.03822806564199502
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 600.6601697947782,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0025532722734881576
+   },
+   {
+    "t": 924.2423392043042,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1425.0090059972906,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0036387343226107023
+   },
+   {
+    "t": 1693.5552480079482,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 338.38209586204516,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0021223784243407273
+   },
+   {
+    "t": 687.8235722406323,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.624636173248291
+ },
+ {
+  "trajectory_id": "water_tank-B-val-3",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "val",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 970968196,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.07550654618156677,
+   "Cd": -0.10635476464488383,
+   "q_max": -0.02713471741548687,
+   "tau_p": 0.12768898450542449
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 322.86913186027857,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004109874428040363
+   },
+   {
+    "t": 825.560341870193,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1436.1814062029434,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004736542301499872
+   },
+   {
+    "t": 1888.2528539722198,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1445.9172845106104,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005671532307568679
+   },
+   {
+    "t": 1818.7202069003558,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.509335517883301
+ },
+ {
+  "trajectory_id": "water_tank-B-calib-0",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "calib",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 234051676,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.1748329993308588,
+   "Cd": -0.012759760408929205,
+   "q_max": -0.07089478989848255,
+   "tau_p": -0.08910439933553374
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1125.2317623121182,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004164540387431167
+   },
+   {
+    "t": 1620.3858279877013,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1268.139357448763,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0038686766535061083
+   },
+   {
+    "t": 1502.8956641165514,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1328.925142557703,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002540377863070043
+   },
+   {
+    "t": 1850.8296819693126,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1525.2991280246713,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005814036291874637
+   },
+   {
+    "t": 2008.6669546151718,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.7498528957366943
+ },
+ {
+  "trajectory_id": "water_tank-B-calib-1",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "calib",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2714372504,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.11970795327425945,
+   "Cd": -0.12246912808978934,
+   "q_max": -0.035507428699623145,
+   "tau_p": 0.05403120668614714
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 475.2506633334302,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0022291407593443054
+   },
+   {
+    "t": 690.4439970557106,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 659.8589218258538,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004940355718858473
+   },
+   {
+    "t": 992.1329903754618,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.7109429836273193
+ },
+ {
+  "trajectory_id": "water_tank-B-calib-2",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "calib",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 4087863821,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.15727146560736777,
+   "Cd": -0.0035570474689571585,
+   "q_max": 0.023799975197646317,
+   "tau_p": 0.059383318299939425
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1205.8024283953102,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002665277273756849
+   },
+   {
+    "t": 1388.4286714614675,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1303.2192657746398,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005759464307711993
+   },
+   {
+    "t": 1462.122133874443,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.7346549034118652
+ },
+ {
+  "trajectory_id": "water_tank-B-calib-3",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "calib",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2276581342,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.03956703947747653,
+   "Cd": -0.13080086368446278,
+   "q_max": 0.170928518585391,
+   "tau_p": 0.10811753716301492
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 1216.8050183806622,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.00417901907408863
+   },
+   {
+    "t": 1361.5680775009266,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 649.5310274162323,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0048759264399602445
+   },
+   {
+    "t": 1142.3299725953661,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 675.5468093199839,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005222203099565574
+   },
+   {
+    "t": 1006.6544566845025,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 397.2797674679963,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0030479070895089453
+   },
+   {
+    "t": 612.4911468676924,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.649702787399292
+ },
+ {
+  "trajectory_id": "water_tank-B-test_id-0",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_id",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 2746319157,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.18834852150918763,
+   "Cd": 0.02870140532383475,
+   "q_max": -0.17546853182916133,
+   "tau_p": -0.19004449327234504
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 1016.9875831922292,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003309450345192921
+   },
+   {
+    "t": 1239.9907254450006,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 431.12188383250293,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005340035719421848
+   },
+   {
+    "t": 687.6514516463133,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.7797505855560303
+ },
+ {
+  "trajectory_id": "water_tank-B-test_id-1",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_id",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 3538919272,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.11611375683496297,
+   "Cd": 0.18435743949365335,
+   "q_max": 0.18742301434257008,
+   "tau_p": 0.16021593847712468
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1387.4836505183084,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0024787833418759516
+   },
+   {
+    "t": 1688.721002366591,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 657.0895252240049,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0028967467736568005
+   },
+   {
+    "t": 1162.5735837270572,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 708.0633474189758,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.3151827345562544
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.631340742111206
+ },
+ {
+  "trajectory_id": "water_tank-B-test_id-2",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_id",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 1237730450,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.027055874990264295,
+   "Cd": 0.15812597077695384,
+   "q_max": -0.1992685618588692,
+   "tau_p": 0.16616285845477363
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 675.8471518372028,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.00489780027153223
+   },
+   {
+    "t": 1068.6748592867377,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 958.9793623469645,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003108297827140359
+   },
+   {
+    "t": 1402.425093378315,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 576.4417768547924,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.4520377227483801
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.5662930011749268
+ },
+ {
+  "trajectory_id": "water_tank-B-test_id-3",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_id",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 3651880800,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.1329296032955532,
+   "Cd": 0.17038021353041344,
+   "q_max": -0.11657952504859033,
+   "tau_p": 0.012249339277425136
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1256.2490481121747,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0037986613566423394
+   },
+   {
+    "t": 1524.5180278591474,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1249.2522708519568,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005211653084792207
+   },
+   {
+    "t": 1627.6769173105492,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 808.0458271540615,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0026673647768649684
+   },
+   {
+    "t": 1019.9281008353753,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 921.7352317497431,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0024614900414504323
+   },
+   {
+    "t": 1200.9742773896369,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 798.5547220931186,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.3282808963578878
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.560784101486206
+ },
+ {
+  "trajectory_id": "water_tank-B-test_id-4",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_id",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 4171920477,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.07571927093637246,
+   "Cd": 0.16656768740761713,
+   "q_max": -0.14845634553235876,
+   "tau_p": -0.17395111060925494
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 860.2479816589041,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004029929307279459
+   },
+   {
+    "t": 1115.459783751246,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1031.4058652858337,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002835719624189074
+   },
+   {
+    "t": 1434.0269493017702,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1076.095633022647,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0048663254720823735
+   },
+   {
+    "t": 1609.935867918698,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 929.2930795451217,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004511323807290092
+   },
+   {
+    "t": 1100.5307468234469,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 2.876521110534668
+ },
+ {
+  "trajectory_id": "water_tank-B-test_id-5",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_id",
+  "scenario_id": "water_tank/B/id",
+  "random_seed": 1430970221,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.027184324601955273,
+   "Cd": 0.006271258739723118,
+   "q_max": 0.06716881752940179,
+   "tau_p": -0.10532225804016711
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1093.5877607838106,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003819840922677645
+   },
+   {
+    "t": 1545.8106639959162,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 953.3210416485512,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0021878011979450987
+   },
+   {
+    "t": 1486.5568994402827,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 907.5536282910845,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004458892173610174
+   },
+   {
+    "t": 1154.7233540645184,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 979.9047122305874,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004399799064970218
+   },
+   {
+    "t": 1258.1914168794235,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 994.7017486277095,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.6810784417892624
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.309392213821411
+ },
+ {
+  "trajectory_id": "water_tank-B-test_ood-0",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_ood",
+  "scenario_id": "water_tank/B/ood",
+  "random_seed": 3684620088,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.32955971549079977,
+   "Cd": -0.21238204519871723,
+   "q_max": 0.2259612530182136,
+   "tau_p": -0.3994466879657359
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": [
+    0.2,
+    0.4
+   ],
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 587.6678786346208,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002005136945362209
+   },
+   {
+    "t": 1120.2614980088347,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 800.241585611905,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004029824900821373
+   },
+   {
+    "t": 1277.8915116959429,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 372.7868424401656,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005639915895602401
+   },
+   {
+    "t": 802.771115337591,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1344.5213640466436,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.35082135753075233
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.2879834175109863
+ },
+ {
+  "trajectory_id": "water_tank-B-test_ood-1",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_ood",
+  "scenario_id": "water_tank/B/ood",
+  "random_seed": 1394615704,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.3723707459141842,
+   "Cd": 0.3791914922985312,
+   "q_max": 0.32311301720370256,
+   "tau_p": -0.34679434918461016
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": [
+    0.2,
+    0.4
+   ],
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 485.8264213007083,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005398571423269247
+   },
+   {
+    "t": 856.7396404140517,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 760.0501739210184,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005590022620577074
+   },
+   {
+    "t": 966.556194457793,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 975.6335581971601,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0027438217096940314
+   },
+   {
+    "t": 1165.4873790971062,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 916.8935415513012,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.003981869466816864
+   },
+   {
+    "t": 1093.440187272223,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 626.8593346567244,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.4227699483834233
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.3812859058380127
+ },
+ {
+  "trajectory_id": "water_tank-B-test_ood-2",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_ood",
+  "scenario_id": "water_tank/B/ood",
+  "random_seed": 2348727964,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.2680114548441303,
+   "Cd": -0.3954760211786755,
+   "q_max": -0.3959130709857037,
+   "tau_p": -0.31387431084003037
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": [
+    0.2,
+    0.4
+   ],
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 1089.1444964714585,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0021156564007293907
+   },
+   {
+    "t": 1557.805612488731,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 479.9210708858247,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.00472315252677977
+   },
+   {
+    "t": 755.2489859327093,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 439.72997208849165,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0033573600676367506
+   },
+   {
+    "t": 643.1337985010605,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.1083621978759766
+ },
+ {
+  "trajectory_id": "water_tank-B-test_ood-3",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_ood",
+  "scenario_id": "water_tank/B/ood",
+  "random_seed": 3057188656,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.21210878969008007,
+   "Cd": 0.3019042761341219,
+   "q_max": -0.3169004288768937,
+   "tau_p": -0.30797035443262216
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": [
+    0.2,
+    0.4
+   ],
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 1060.831936321923,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.004186353730463919
+   },
+   {
+    "t": 1541.6327557733239,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1199.5647549271225,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0055334113466484185
+   },
+   {
+    "t": 1512.211200227718,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.4140148162841797
+ },
+ {
+  "trajectory_id": "water_tank-B-test_ood-4",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_ood",
+  "scenario_id": "water_tank/B/ood",
+  "random_seed": 1960657933,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": -0.34955312717822473,
+   "Cd": -0.20489613150686836,
+   "q_max": 0.2202094858921182,
+   "tau_p": 0.22118616884480577
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": [
+    0.2,
+    0.4
+   ],
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 903.9520573744451,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0037713336583900465
+   },
+   {
+    "t": 1049.346999586419,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 461.7010118274006,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.005898468847776919
+   },
+   {
+    "t": 982.8703794388441,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 648.8884584191856,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0037122897228658407
+   },
+   {
+    "t": 864.8570359029247,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1030.5845457210437,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.002730564948878124
+   },
+   {
+    "t": 1501.8550436877765,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 1163.287261738392,
+    "kind": "actuator_fault",
+    "target": "u_valve",
+    "value": 0.3796843712610585
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.128821611404419
+ },
+ {
+  "trajectory_id": "water_tank-B-test_ood-5",
+  "physical_system_id": "water_tank",
+  "regime": "B",
+  "split": "test_ood",
+  "scenario_id": "water_tank/B/ood",
+  "random_seed": 4251966713,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 2.0,
+  "control_period": 1.0,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "h",
+  "nominal_parameters": {
+   "A": 0.5,
+   "h_tank": 2.0,
+   "q_max": 0.01,
+   "eta_p": 1.0,
+   "Cd": 0.6,
+   "a_o": 0.001963,
+   "c_leak": 0.0,
+   "tau_p": 2.0,
+   "tau_v": 1.0,
+   "k_spill": 0.05,
+   "h_crit_high": 1.9,
+   "h_crit_low": 0.05
+  },
+  "parameter_uncertainty_rel": {
+   "A": 0.2305887150909519,
+   "Cd": 0.2973928820068832,
+   "q_max": -0.20815132514130097,
+   "tau_p": -0.22446565573420374
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": [
+    0.2,
+    0.4
+   ],
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 0.0,
+   "unmodeled_mult": 0.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 519.4248034521472,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0037777866162413618
+   },
+   {
+    "t": 736.6191328187092,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   },
+   {
+    "t": 662.4268593492474,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0036882691267883733
+   },
+   {
+    "t": 1118.1480047221835,
+    "kind": "disturbance",
+    "target": "q_d",
+    "value": 0.0
+   }
+  ],
+  "n_param_drift_events": 0,
+  "thresholds": {
+   "h": {
+    "high": 1.9,
+    "low": 0.05
+   }
+  },
+  "observed_variables": [
+   "h"
+  ],
+  "state_names": [
+   "h",
+   "pump",
+   "valve"
+  ],
+  "input_names": [
+   "u_pump",
+   "u_valve"
+  ],
+  "synthetic": true,
+  "generation_seconds": 3.4123849868774414
+ }
+]

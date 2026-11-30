@@ -1,0 +1,692 @@
+[
+ {
+  "trajectory_id": "dc_motor-D-train-0",
+  "physical_system_id": "dc_motor",
+  "regime": "D",
+  "split": "train",
+  "scenario_id": "dc_motor/D/id",
+  "random_seed": 4257742661,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 1.0,
+  "control_period": 0.05,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T_w",
+  "nominal_parameters": {
+   "V_max": 24.0,
+   "R0": 1.0,
+   "alpha_cu": 0.00393,
+   "T0": 293.15,
+   "L": 0.002,
+   "Ke": 0.05,
+   "Kt": 0.05,
+   "J": 0.0001,
+   "b": 1e-05,
+   "tau_c": 0.002,
+   "w_s": 1.0,
+   "Cth": 50.0,
+   "Rth": 2.0,
+   "tau_L0": 0.1,
+   "T_amb0": 298.15,
+   "T_w_max": 393.15,
+   "i_max": 15.0
+  },
+  "parameter_uncertainty_rel": {
+   "R0": -0.11768443471731618,
+   "Ke": -0.13737682051339412,
+   "Rth": -0.042784332201366654,
+   "Cth": 0.11201098494045653,
+   "b": 0.05966049044599819
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 1.0,
+   "unmodeled_mult": 1.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 182.1336140762994,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.28885526555085184
+   },
+   {
+    "t": 318.2715348195769,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 438.3909833320155,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.2557926424467706
+   },
+   {
+    "t": 615.3865035022691,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 264.31954007191587,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.3002139953169018
+   },
+   {
+    "t": 415.7638110142169,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 497.89072430969355,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.4457170217651434
+   },
+   {
+    "t": 573.768676301623,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 467.83828890206297,
+    "kind": "actuator_fault",
+    "target": "u_v",
+    "value": 0.5021345003652116
+   }
+  ],
+  "n_param_drift_events": 24,
+  "thresholds": {
+   "T_w": {
+    "high": 393.15,
+    "low": null
+   },
+   "i": {
+    "high": 15.0,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "state_names": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "input_names": [
+   "u_v"
+  ],
+  "synthetic": true,
+  "generation_seconds": 43.69124388694763
+ },
+ {
+  "trajectory_id": "dc_motor-D-train-1",
+  "physical_system_id": "dc_motor",
+  "regime": "D",
+  "split": "train",
+  "scenario_id": "dc_motor/D/id",
+  "random_seed": 3770199880,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 1.0,
+  "control_period": 0.05,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T_w",
+  "nominal_parameters": {
+   "V_max": 24.0,
+   "R0": 1.0,
+   "alpha_cu": 0.00393,
+   "T0": 293.15,
+   "L": 0.002,
+   "Ke": 0.05,
+   "Kt": 0.05,
+   "J": 0.0001,
+   "b": 1e-05,
+   "tau_c": 0.002,
+   "w_s": 1.0,
+   "Cth": 50.0,
+   "Rth": 2.0,
+   "tau_L0": 0.1,
+   "T_amb0": 298.15,
+   "T_w_max": 393.15,
+   "i_max": 15.0
+  },
+  "parameter_uncertainty_rel": {
+   "R0": 0.010076391940058826,
+   "Ke": 0.13682687542530164,
+   "Rth": -0.001317261452539631,
+   "Cth": 0.11159841051999692,
+   "b": 0.008735362914217448
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 1.0,
+   "unmodeled_mult": 1.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": false,
+  "events": [
+   {
+    "t": 488.85796945917366,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.31266788588128014
+   },
+   {
+    "t": 572.8953664421485,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 483.40803272681086,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.46562811293952466
+   },
+   {
+    "t": 634.8527205299764,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 312.27572311824855,
+    "kind": "actuator_fault",
+    "target": "u_v",
+    "value": 0.5090732461059772
+   }
+  ],
+  "n_param_drift_events": 24,
+  "thresholds": {
+   "T_w": {
+    "high": 393.15,
+    "low": null
+   },
+   "i": {
+    "high": 15.0,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "state_names": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "input_names": [
+   "u_v"
+  ],
+  "synthetic": true,
+  "generation_seconds": 47.83142423629761
+ },
+ {
+  "trajectory_id": "dc_motor-D-val-0",
+  "physical_system_id": "dc_motor",
+  "regime": "D",
+  "split": "val",
+  "scenario_id": "dc_motor/D/id",
+  "random_seed": 1766942776,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 1.0,
+  "control_period": 0.05,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T_w",
+  "nominal_parameters": {
+   "V_max": 24.0,
+   "R0": 1.0,
+   "alpha_cu": 0.00393,
+   "T0": 293.15,
+   "L": 0.002,
+   "Ke": 0.05,
+   "Kt": 0.05,
+   "J": 0.0001,
+   "b": 1e-05,
+   "tau_c": 0.002,
+   "w_s": 1.0,
+   "Cth": 50.0,
+   "Rth": 2.0,
+   "tau_L0": 0.1,
+   "T_amb0": 298.15,
+   "T_w_max": 393.15,
+   "i_max": 15.0
+  },
+  "parameter_uncertainty_rel": {
+   "R0": 0.13456641205167413,
+   "Ke": 0.13029156424676264,
+   "Rth": 0.013220757687173096,
+   "Cth": -0.04273923995630419,
+   "b": -0.1597450895977206
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 1.0,
+   "unmodeled_mult": 1.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 193.0902612497503,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.31147180311974954
+   },
+   {
+    "t": 353.5364115155606,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 246.1020685179538,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.3499013252092267
+   },
+   {
+    "t": 409.47951954483415,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   }
+  ],
+  "n_param_drift_events": 24,
+  "thresholds": {
+   "T_w": {
+    "high": 393.15,
+    "low": null
+   },
+   "i": {
+    "high": 15.0,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "state_names": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "input_names": [
+   "u_v"
+  ],
+  "synthetic": true,
+  "generation_seconds": 42.03765416145325
+ },
+ {
+  "trajectory_id": "dc_motor-D-calib-0",
+  "physical_system_id": "dc_motor",
+  "regime": "D",
+  "split": "calib",
+  "scenario_id": "dc_motor/D/id",
+  "random_seed": 2334142897,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 1.0,
+  "control_period": 0.05,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T_w",
+  "nominal_parameters": {
+   "V_max": 24.0,
+   "R0": 1.0,
+   "alpha_cu": 0.00393,
+   "T0": 293.15,
+   "L": 0.002,
+   "Ke": 0.05,
+   "Kt": 0.05,
+   "J": 0.0001,
+   "b": 1e-05,
+   "tau_c": 0.002,
+   "w_s": 1.0,
+   "Cth": 50.0,
+   "Rth": 2.0,
+   "tau_L0": 0.1,
+   "T_amb0": 298.15,
+   "T_w_max": 393.15,
+   "i_max": 15.0
+  },
+  "parameter_uncertainty_rel": {
+   "R0": 0.06688597712387712,
+   "Ke": -0.006333341613315724,
+   "Rth": 0.07634942119452975,
+   "Cth": -0.12092447032756884,
+   "b": 0.03798306665581902
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 1.0,
+   "unmodeled_mult": 1.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 113.47262783885506,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.3031692392882541
+   },
+   {
+    "t": 180.11587768095774,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 507.12623122262164,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.4057332924295385
+   },
+   {
+    "t": 603.8553388613249,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   }
+  ],
+  "n_param_drift_events": 24,
+  "thresholds": {
+   "T_w": {
+    "high": 393.15,
+    "low": null
+   },
+   "i": {
+    "high": 15.0,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "state_names": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "input_names": [
+   "u_v"
+  ],
+  "synthetic": true,
+  "generation_seconds": 40.91289687156677
+ },
+ {
+  "trajectory_id": "dc_motor-D-test_id-0",
+  "physical_system_id": "dc_motor",
+  "regime": "D",
+  "split": "test_id",
+  "scenario_id": "dc_motor/D/id",
+  "random_seed": 2303458720,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 1.0,
+  "control_period": 0.05,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T_w",
+  "nominal_parameters": {
+   "V_max": 24.0,
+   "R0": 1.0,
+   "alpha_cu": 0.00393,
+   "T0": 293.15,
+   "L": 0.002,
+   "Ke": 0.05,
+   "Kt": 0.05,
+   "J": 0.0001,
+   "b": 1e-05,
+   "tau_c": 0.002,
+   "w_s": 1.0,
+   "Cth": 50.0,
+   "Rth": 2.0,
+   "tau_L0": 0.1,
+   "T_amb0": 298.15,
+   "T_w_max": 393.15,
+   "i_max": 15.0
+  },
+  "parameter_uncertainty_rel": {
+   "R0": 0.05244759511501862,
+   "Ke": 0.18854041187412784,
+   "Rth": 0.0640576313408322,
+   "Cth": -0.10020770470717554,
+   "b": 0.020110541481205363
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 1.0,
+   "unmodeled_mult": 1.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 103.39014459522284,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.44567000585134153
+   },
+   {
+    "t": 209.30568920856308,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 381.10228108674113,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.3749977893153642
+   },
+   {
+    "t": 430.8301454003202,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   }
+  ],
+  "n_param_drift_events": 24,
+  "thresholds": {
+   "T_w": {
+    "high": 393.15,
+    "low": null
+   },
+   "i": {
+    "high": 15.0,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "state_names": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "input_names": [
+   "u_v"
+  ],
+  "synthetic": true,
+  "generation_seconds": 44.54820775985718
+ },
+ {
+  "trajectory_id": "dc_motor-D-test_ood-0",
+  "physical_system_id": "dc_motor",
+  "regime": "D",
+  "split": "test_ood",
+  "scenario_id": "dc_motor/D/ood",
+  "random_seed": 2525743864,
+  "simulator_version": "pws-0.2.0",
+  "sampling_period": 1.0,
+  "control_period": 0.05,
+  "horizon_steps": 60,
+  "history_steps": 10,
+  "monitored": "T_w",
+  "nominal_parameters": {
+   "V_max": 24.0,
+   "R0": 1.0,
+   "alpha_cu": 0.00393,
+   "T0": 293.15,
+   "L": 0.002,
+   "Ke": 0.05,
+   "Kt": 0.05,
+   "J": 0.0001,
+   "b": 1e-05,
+   "tau_c": 0.002,
+   "w_s": 1.0,
+   "Cth": 50.0,
+   "Rth": 2.0,
+   "tau_L0": 0.1,
+   "T_amb0": 298.15,
+   "T_w_max": 393.15,
+   "i_max": 15.0
+  },
+  "parameter_uncertainty_rel": {
+   "R0": 0.017290062446647658,
+   "Ke": 0.096746473344416,
+   "Rth": -0.14013437580551452,
+   "Cth": 0.10377702532730798,
+   "b": -0.18610767614335755
+  },
+  "regime_config": {
+   "param_rel": 0.2,
+   "param_band": null,
+   "noise_mult": 1.0,
+   "p_missing": 0.0,
+   "sparse_every": 1,
+   "delay": 0,
+   "drift_mult": 2.0,
+   "unmodeled_mult": 2.0,
+   "dist_mult": 1.0,
+   "ood_setpoints": false
+  },
+  "safety_enabled": true,
+  "events": [
+   {
+    "t": 400.6044225249043,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.31687755363151643
+   },
+   {
+    "t": 488.8862439019132,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 145.06465043350605,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.34145695014337984
+   },
+   {
+    "t": 323.25370871530936,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 204.14070774879033,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.3629559074807895
+   },
+   {
+    "t": 378.91149941237063,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   },
+   {
+    "t": 496.5262680081025,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.2757562233308072
+   },
+   {
+    "t": 554.8428325120848,
+    "kind": "disturbance",
+    "target": "tau_L",
+    "value": 0.1
+   }
+  ],
+  "n_param_drift_events": 24,
+  "thresholds": {
+   "T_w": {
+    "high": 393.15,
+    "low": null
+   },
+   "i": {
+    "high": 15.0,
+    "low": null
+   }
+  },
+  "observed_variables": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "state_names": [
+   "i",
+   "w",
+   "T_w"
+  ],
+  "input_names": [
+   "u_v"
+  ],
+  "synthetic": true,
+  "generation_seconds": 37.16546559333801
+ }
+]

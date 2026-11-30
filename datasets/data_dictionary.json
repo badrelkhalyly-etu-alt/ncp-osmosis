@@ -1,0 +1,1352 @@
+{
+ "access_classes": {
+  "observable": "available to deployed predictors at run time",
+  "known_metadata": "experiment bookkeeping or design knowledge available to predictors",
+  "hidden_state": "ground-truth physical state (labels/oracle only)",
+  "hidden_parameter": "true physical parameter (oracle only)",
+  "hidden_disturbance": "true disturbance realisation (oracle only)",
+  "label": "evaluation label (never an input)"
+ },
+ "systems": {
+  "water_tank": {
+   "trajectories.safety_enabled": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "bool"
+   },
+   "trajectories.simulator_version": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.sampling_period": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "trajectories.random_seed": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "trajectories.split": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.regime": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.physical_system_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.scenario_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.simulation_time": {
+    "access": "observable",
+    "description": "simulation time since trajectory start",
+    "unit": "s",
+    "dtype": "float64"
+   },
+   "trajectories.setpoint": {
+    "access": "observable",
+    "description": "application-controller setpoint",
+    "unit": "SI unit of the controlled variable",
+    "dtype": "float64"
+   },
+   "trajectories.safety_tripped": {
+    "access": "observable",
+    "description": "local safety filter active at this instant",
+    "unit": "bool",
+    "dtype": "bool"
+   },
+   "trajectories.x_h": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "m",
+    "dtype": "float64"
+   },
+   "trajectories.x_pump": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "1",
+    "dtype": "float64"
+   },
+   "trajectories.x_valve": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "1",
+    "dtype": "float64"
+   },
+   "trajectories.u_pump": {
+    "access": "observable",
+    "description": "effective actuator input applied over the next control interval",
+    "unit": "1 (normalised 0..1)",
+    "dtype": "float64"
+   },
+   "trajectories.u_valve": {
+    "access": "observable",
+    "description": "effective actuator input applied over the next control interval",
+    "unit": "1 (normalised 0..1)",
+    "dtype": "float64"
+   },
+   "trajectories.d_q_d": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "m^3/s",
+    "dtype": "float64"
+   },
+   "trajectories.p_A": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_Cd": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_q_max": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_tau_p": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_eta_p": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_c_leak": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.y_h": {
+    "access": "observable",
+    "description": "synthetic sensor measurement, NaN when missing",
+    "unit": "m",
+    "dtype": "float64"
+   },
+   "trajectories.mask_h": {
+    "access": "observable",
+    "description": "1 if the measurement at this instant is available",
+    "unit": "1",
+    "dtype": "int8"
+   },
+   "trajectories.noise_std_h": {
+    "access": "known_metadata",
+    "description": "sensor noise standard deviation (datasheet)",
+    "unit": "m",
+    "dtype": "float64"
+   },
+   "trajectories.viol_h": {
+    "access": "label",
+    "description": "ground-truth critical-threshold violation",
+    "unit": "bool",
+    "dtype": "int8"
+   },
+   "trajectories.thr_h_high": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "m",
+    "dtype": "float64"
+   },
+   "trajectories.thr_h_low": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "m",
+    "dtype": "float64"
+   },
+   "windows.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "windows.window_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "windows.row": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "windows.t0": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "windows.k": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "windows.tau": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "windows.xcf_h": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "m",
+    "dtype": "float64"
+   },
+   "windows.xcf_pump": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "1",
+    "dtype": "float64"
+   },
+   "windows.xcf_valve": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "1",
+    "dtype": "float64"
+   },
+   "windows.ycf_h": {
+    "access": "label",
+    "description": "noisy synthetic measurement of the counterfactual (training target)",
+    "unit": "m",
+    "dtype": "float64"
+   },
+   "windows.ycfmask_h": {
+    "access": "label",
+    "description": "availability of the counterfactual measurement",
+    "unit": "1",
+    "dtype": "int64"
+   },
+   "window_index.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "window_index.window_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "window_index.row": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "window_index.t0": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "window_index.event_high": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "bool"
+   },
+   "window_index.event_low": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "bool"
+   },
+   "window_index.t_cross": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "float64"
+   }
+  },
+  "dc_motor": {
+   "trajectories.safety_enabled": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "bool"
+   },
+   "trajectories.simulator_version": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.sampling_period": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "trajectories.random_seed": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "trajectories.split": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.regime": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.physical_system_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.scenario_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.simulation_time": {
+    "access": "observable",
+    "description": "simulation time since trajectory start",
+    "unit": "s",
+    "dtype": "float64"
+   },
+   "trajectories.setpoint": {
+    "access": "observable",
+    "description": "application-controller setpoint",
+    "unit": "SI unit of the controlled variable",
+    "dtype": "float64"
+   },
+   "trajectories.safety_tripped": {
+    "access": "observable",
+    "description": "local safety filter active at this instant",
+    "unit": "bool",
+    "dtype": "bool"
+   },
+   "trajectories.x_i": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "A",
+    "dtype": "float64"
+   },
+   "trajectories.x_w": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "rad/s",
+    "dtype": "float64"
+   },
+   "trajectories.x_T_w": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.u_v": {
+    "access": "observable",
+    "description": "effective actuator input applied over the next control interval",
+    "unit": "1 (normalised 0..1)",
+    "dtype": "float64"
+   },
+   "trajectories.d_tau_L": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "N m",
+    "dtype": "float64"
+   },
+   "trajectories.d_T_amb": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.p_R0": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_Ke": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_Rth": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_Cth": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_b": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.y_i": {
+    "access": "observable",
+    "description": "synthetic sensor measurement, NaN when missing",
+    "unit": "A",
+    "dtype": "float64"
+   },
+   "trajectories.mask_i": {
+    "access": "observable",
+    "description": "1 if the measurement at this instant is available",
+    "unit": "1",
+    "dtype": "int8"
+   },
+   "trajectories.noise_std_i": {
+    "access": "known_metadata",
+    "description": "sensor noise standard deviation (datasheet)",
+    "unit": "A",
+    "dtype": "float64"
+   },
+   "trajectories.y_w": {
+    "access": "observable",
+    "description": "synthetic sensor measurement, NaN when missing",
+    "unit": "rad/s",
+    "dtype": "float64"
+   },
+   "trajectories.mask_w": {
+    "access": "observable",
+    "description": "1 if the measurement at this instant is available",
+    "unit": "1",
+    "dtype": "int8"
+   },
+   "trajectories.noise_std_w": {
+    "access": "known_metadata",
+    "description": "sensor noise standard deviation (datasheet)",
+    "unit": "rad/s",
+    "dtype": "float64"
+   },
+   "trajectories.y_T_w": {
+    "access": "observable",
+    "description": "synthetic sensor measurement, NaN when missing",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.mask_T_w": {
+    "access": "observable",
+    "description": "1 if the measurement at this instant is available",
+    "unit": "1",
+    "dtype": "int8"
+   },
+   "trajectories.noise_std_T_w": {
+    "access": "known_metadata",
+    "description": "sensor noise standard deviation (datasheet)",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.viol_T_w": {
+    "access": "label",
+    "description": "ground-truth critical-threshold violation",
+    "unit": "bool",
+    "dtype": "int8"
+   },
+   "trajectories.thr_T_w_high": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.thr_T_w_low": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.viol_i": {
+    "access": "label",
+    "description": "ground-truth critical-threshold violation",
+    "unit": "bool",
+    "dtype": "int8"
+   },
+   "trajectories.thr_i_high": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "A",
+    "dtype": "float64"
+   },
+   "trajectories.thr_i_low": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "A",
+    "dtype": "float64"
+   },
+   "windows.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "windows.window_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "windows.row": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "windows.t0": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "windows.k": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "windows.tau": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "windows.xcf_i": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "A",
+    "dtype": "float64"
+   },
+   "windows.xcf_w": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "rad/s",
+    "dtype": "float64"
+   },
+   "windows.xcf_T_w": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.ycf_i": {
+    "access": "label",
+    "description": "noisy synthetic measurement of the counterfactual (training target)",
+    "unit": "A",
+    "dtype": "float64"
+   },
+   "windows.ycfmask_i": {
+    "access": "label",
+    "description": "availability of the counterfactual measurement",
+    "unit": "1",
+    "dtype": "int64"
+   },
+   "windows.ycf_w": {
+    "access": "label",
+    "description": "noisy synthetic measurement of the counterfactual (training target)",
+    "unit": "rad/s",
+    "dtype": "float64"
+   },
+   "windows.ycfmask_w": {
+    "access": "label",
+    "description": "availability of the counterfactual measurement",
+    "unit": "1",
+    "dtype": "int64"
+   },
+   "windows.ycf_T_w": {
+    "access": "label",
+    "description": "noisy synthetic measurement of the counterfactual (training target)",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.ycfmask_T_w": {
+    "access": "label",
+    "description": "availability of the counterfactual measurement",
+    "unit": "1",
+    "dtype": "int64"
+   },
+   "window_index.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "window_index.window_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "window_index.row": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "window_index.t0": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "window_index.event_high": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "bool"
+   },
+   "window_index.event_low": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "bool"
+   },
+   "window_index.t_cross": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "float64"
+   }
+  },
+  "hvac": {
+   "trajectories.safety_enabled": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "bool"
+   },
+   "trajectories.simulator_version": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.sampling_period": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "trajectories.random_seed": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "trajectories.split": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.regime": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.physical_system_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.scenario_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.simulation_time": {
+    "access": "observable",
+    "description": "simulation time since trajectory start",
+    "unit": "s",
+    "dtype": "float64"
+   },
+   "trajectories.setpoint": {
+    "access": "observable",
+    "description": "application-controller setpoint",
+    "unit": "SI unit of the controlled variable",
+    "dtype": "float64"
+   },
+   "trajectories.safety_tripped": {
+    "access": "observable",
+    "description": "local safety filter active at this instant",
+    "unit": "bool",
+    "dtype": "bool"
+   },
+   "trajectories.x_T_in": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.x_T_wall": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.x_W": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "kg/kg",
+    "dtype": "float64"
+   },
+   "trajectories.x_P": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "W",
+    "dtype": "float64"
+   },
+   "trajectories.u_heat": {
+    "access": "observable",
+    "description": "effective actuator input applied over the next control interval",
+    "unit": "1 (normalised 0..1)",
+    "dtype": "float64"
+   },
+   "trajectories.u_cool": {
+    "access": "observable",
+    "description": "effective actuator input applied over the next control interval",
+    "unit": "1 (normalised 0..1)",
+    "dtype": "float64"
+   },
+   "trajectories.d_T_out": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.d_n_occ": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "persons",
+    "dtype": "float64"
+   },
+   "trajectories.d_Q_sol": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "W",
+    "dtype": "float64"
+   },
+   "trajectories.d_W_out": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "kg/kg",
+    "dtype": "float64"
+   },
+   "trajectories.p_C_in": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_C_w": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_R_iw": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_R_wo": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_R_win": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_COP0": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.y_T_in": {
+    "access": "observable",
+    "description": "synthetic sensor measurement, NaN when missing",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.mask_T_in": {
+    "access": "observable",
+    "description": "1 if the measurement at this instant is available",
+    "unit": "1",
+    "dtype": "int8"
+   },
+   "trajectories.noise_std_T_in": {
+    "access": "known_metadata",
+    "description": "sensor noise standard deviation (datasheet)",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.y_W": {
+    "access": "observable",
+    "description": "synthetic sensor measurement, NaN when missing",
+    "unit": "kg/kg",
+    "dtype": "float64"
+   },
+   "trajectories.mask_W": {
+    "access": "observable",
+    "description": "1 if the measurement at this instant is available",
+    "unit": "1",
+    "dtype": "int8"
+   },
+   "trajectories.noise_std_W": {
+    "access": "known_metadata",
+    "description": "sensor noise standard deviation (datasheet)",
+    "unit": "kg/kg",
+    "dtype": "float64"
+   },
+   "trajectories.viol_T_in": {
+    "access": "label",
+    "description": "ground-truth critical-threshold violation",
+    "unit": "bool",
+    "dtype": "int8"
+   },
+   "trajectories.thr_T_in_high": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.thr_T_in_low": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.viol_W": {
+    "access": "label",
+    "description": "ground-truth critical-threshold violation",
+    "unit": "bool",
+    "dtype": "int8"
+   },
+   "trajectories.thr_W_high": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "kg/kg",
+    "dtype": "float64"
+   },
+   "trajectories.thr_W_low": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "kg/kg",
+    "dtype": "float64"
+   },
+   "windows.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "windows.window_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "windows.row": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "windows.t0": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "windows.k": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "windows.tau": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "windows.xcf_T_in": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.xcf_T_wall": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.xcf_W": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "kg/kg",
+    "dtype": "float64"
+   },
+   "windows.xcf_P": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "W",
+    "dtype": "float64"
+   },
+   "windows.ycf_T_in": {
+    "access": "label",
+    "description": "noisy synthetic measurement of the counterfactual (training target)",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.ycfmask_T_in": {
+    "access": "label",
+    "description": "availability of the counterfactual measurement",
+    "unit": "1",
+    "dtype": "int64"
+   },
+   "windows.ycf_W": {
+    "access": "label",
+    "description": "noisy synthetic measurement of the counterfactual (training target)",
+    "unit": "kg/kg",
+    "dtype": "float64"
+   },
+   "windows.ycfmask_W": {
+    "access": "label",
+    "description": "availability of the counterfactual measurement",
+    "unit": "1",
+    "dtype": "int64"
+   },
+   "window_index.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "window_index.window_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "window_index.row": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "window_index.t0": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "window_index.event_high": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "bool"
+   },
+   "window_index.event_low": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "bool"
+   },
+   "window_index.t_cross": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "float64"
+   }
+  },
+  "thermal_process": {
+   "trajectories.safety_enabled": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "bool"
+   },
+   "trajectories.simulator_version": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.sampling_period": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "trajectories.random_seed": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "trajectories.split": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.regime": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.physical_system_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.scenario_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "trajectories.simulation_time": {
+    "access": "observable",
+    "description": "simulation time since trajectory start",
+    "unit": "s",
+    "dtype": "float64"
+   },
+   "trajectories.setpoint": {
+    "access": "observable",
+    "description": "application-controller setpoint",
+    "unit": "SI unit of the controlled variable",
+    "dtype": "float64"
+   },
+   "trajectories.safety_tripped": {
+    "access": "observable",
+    "description": "local safety filter active at this instant",
+    "unit": "bool",
+    "dtype": "bool"
+   },
+   "trajectories.x_T": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.x_T_j": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.x_Q_h": {
+    "access": "hidden_state",
+    "description": "ground-truth state from the reference integrator",
+    "unit": "W",
+    "dtype": "float64"
+   },
+   "trajectories.u_h": {
+    "access": "observable",
+    "description": "effective actuator input applied over the next control interval",
+    "unit": "1 (normalised 0..1)",
+    "dtype": "float64"
+   },
+   "trajectories.u_c": {
+    "access": "observable",
+    "description": "effective actuator input applied over the next control interval",
+    "unit": "1 (normalised 0..1)",
+    "dtype": "float64"
+   },
+   "trajectories.d_Q_d": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "W",
+    "dtype": "float64"
+   },
+   "trajectories.d_T_a": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.d_T_cin": {
+    "access": "hidden_disturbance",
+    "description": "true disturbance realisation",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.p_m_cp": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_UA": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_h_a": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.p_Q_max": {
+    "access": "hidden_parameter",
+    "description": "true (possibly drifting) physical parameter",
+    "unit": "SI unit of the parameter",
+    "dtype": "float64"
+   },
+   "trajectories.y_T": {
+    "access": "observable",
+    "description": "synthetic sensor measurement, NaN when missing",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.mask_T": {
+    "access": "observable",
+    "description": "1 if the measurement at this instant is available",
+    "unit": "1",
+    "dtype": "int8"
+   },
+   "trajectories.noise_std_T": {
+    "access": "known_metadata",
+    "description": "sensor noise standard deviation (datasheet)",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.y_T_j": {
+    "access": "observable",
+    "description": "synthetic sensor measurement, NaN when missing",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.mask_T_j": {
+    "access": "observable",
+    "description": "1 if the measurement at this instant is available",
+    "unit": "1",
+    "dtype": "int8"
+   },
+   "trajectories.noise_std_T_j": {
+    "access": "known_metadata",
+    "description": "sensor noise standard deviation (datasheet)",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.viol_T": {
+    "access": "label",
+    "description": "ground-truth critical-threshold violation",
+    "unit": "bool",
+    "dtype": "int8"
+   },
+   "trajectories.thr_T_high": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "trajectories.thr_T_low": {
+    "access": "known_metadata",
+    "description": "critical threshold of the variable",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "windows.window_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "windows.row": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "windows.t0": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "windows.k": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "windows.tau": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "windows.xcf_T": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.xcf_T_j": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.xcf_Q_h": {
+    "access": "label",
+    "description": "hold-input counterfactual ground-truth state at t0 + tau",
+    "unit": "W",
+    "dtype": "float64"
+   },
+   "windows.ycf_T": {
+    "access": "label",
+    "description": "noisy synthetic measurement of the counterfactual (training target)",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.ycfmask_T": {
+    "access": "label",
+    "description": "availability of the counterfactual measurement",
+    "unit": "1",
+    "dtype": "int64"
+   },
+   "windows.ycf_T_j": {
+    "access": "label",
+    "description": "noisy synthetic measurement of the counterfactual (training target)",
+    "unit": "K",
+    "dtype": "float64"
+   },
+   "windows.ycfmask_T_j": {
+    "access": "label",
+    "description": "availability of the counterfactual measurement",
+    "unit": "1",
+    "dtype": "int64"
+   },
+   "window_index.trajectory_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "window_index.window_id": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "str"
+   },
+   "window_index.row": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "int64"
+   },
+   "window_index.t0": {
+    "access": "known_metadata",
+    "description": "bookkeeping",
+    "unit": "-",
+    "dtype": "float64"
+   },
+   "window_index.event_high": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "bool"
+   },
+   "window_index.event_low": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "bool"
+   },
+   "window_index.t_cross": {
+    "access": "label",
+    "description": "counterfactual threshold crossing within horizon",
+    "unit": "bool / s",
+    "dtype": "float64"
+   }
+  }
+ }
+}
