@@ -1,0 +1,35 @@
+# Local experimental testbed (Backend B). MQTT and digital-twin integration scope: MQTT broker.
+# Host port defaults to 18830 (1883 is often taken by a native broker); override with NCP_MQTT_PORT.
+# Kubernetes deployment validation: emulated virtual nodes (Resource Agents with latency/failure emulation) in containers.
+# Prometheus/Grafana are NOT included (not implemented).
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.0.20
+    container_name: ncp-mosquitto
+    ports:
+      - "127.0.0.1:${NCP_MQTT_PORT:-18830}:1883"
+    volumes:
+      - ./docker/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - mosquitto-data:/mosquitto/data
+    restart: unless-stopped
+  ve1:
+    build: {context: ., dockerfile: docker/agents/Dockerfile}
+    image: ncp-osmosis/node-agent:0.1
+    container_name: ncp-ve1
+    environment: {NODE_ID: ve1, TIER: VE, CAPACITY: "2.0,2.5,1.2", RTT: "0.02", JITTER: "0.005", MQTT_HOST: mosquitto, MQTT_PORT: "1883"}
+    depends_on: [mosquitto]
+    restart: "no"
+  ve2:
+    image: ncp-osmosis/node-agent:0.1
+    container_name: ncp-ve2
+    environment: {NODE_ID: ve2, TIER: VE, CAPACITY: "2.0,2.5,1.2", RTT: "0.02", JITTER: "0.005", MQTT_HOST: mosquitto, MQTT_PORT: "1883"}
+    depends_on: [mosquitto, ve1]
+    restart: "no"
+  vf1:
+    image: ncp-osmosis/node-agent:0.1
+    container_name: ncp-vf1
+    environment: {NODE_ID: vf1, TIER: VF, CAPACITY: "12,16,8", RTT: "0.25", JITTER: "0.05", MQTT_HOST: mosquitto, MQTT_PORT: "1883"}
+    depends_on: [mosquitto, ve1]
+    restart: "no"
+volumes:
+  mosquitto-data:

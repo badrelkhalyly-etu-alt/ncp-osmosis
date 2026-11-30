@@ -1,0 +1,19 @@
+apiVersion: batch/v1
+kind: Job
+metadata: {name: probe-2pc, namespace: ncp-osmosis}
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      securityContext: {runAsNonRoot: true, runAsUser: 65534}
+      containers:
+        - name: probe
+          image: ncp-osmosis/node-agent:0.2
+          imagePullPolicy: Never
+          command: ["python", "orchestration/services/probe_main.py"]
+          env:
+            - {name: N_ITER, value: "40"}
+            - {name: MQTT_HOST, value: mosquitto}
+            - name: NODE_NAME
+              valueFrom: {fieldRef: {fieldPath: spec.nodeName}}

@@ -1,0 +1,137 @@
+# NCP-Osmosis Kubernetes deployment validation deployment (World B infrastructure only: broker + emulated virtual nodes).
+# World A (plants, Physical Edges, safety filters) is NEVER deployed here: it stays on the physical side.
+# Status: deployed on Docker Desktop Kubernetes (kind provisioning, 1 control plane + 7 workers), Kubernetes deployment validation.
+apiVersion: v1
+kind: Namespace
+metadata: {name: ncp-osmosis, labels: {app.kubernetes.io/part-of: ncp-osmosis}}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: mosquitto-config, namespace: ncp-osmosis}
+data:
+  mosquitto.conf: |
+    listener 1883
+    allow_anonymous true
+    persistence true
+    persistence_location /mosquitto/data/
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: mosquitto, namespace: ncp-osmosis, labels: {app: mosquitto}}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: mosquitto}}
+  template:
+    metadata: {labels: {app: mosquitto}}
+    spec:
+      containers:
+        - name: mosquitto
+          image: eclipse-mosquitto:2.0.20
+          ports: [{containerPort: 1883}]
+          resources: {requests: {cpu: 100m, memory: 64Mi}, limits: {cpu: 500m, memory: 256Mi}}
+          volumeMounts: [{name: conf, mountPath: /mosquitto/config/mosquitto.conf, subPath: mosquitto.conf}]
+          readinessProbe: {tcpSocket: {port: 1883}, periodSeconds: 5}
+      volumes: [{name: conf, configMap: {name: mosquitto-config}}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: mosquitto, namespace: ncp-osmosis}
+spec:
+  selector: {app: mosquitto}
+  ports: [{port: 1883, targetPort: 1883}]
+---
+# One StatefulSet per virtual node: the ledger has a SINGLE WRITER. A Deployment/ReplicaSet replaces a deleted
+# pod immediately, while the old one may still run, so two writers coexist (observed in Kubernetes deployment validation K6, split
+# brain detected by the 2PC version check). A StatefulSet creates the replacement only after the old pod has
+# terminated (at-most-one semantics per identity). Tier placement via node labels ncp/tier=edge|fog.
+apiVersion: apps/v1
+kind: StatefulSet
+metadata: {name: node-ve1, namespace: ncp-osmosis, labels: {app: node-agent, ncp/node: ve1, ncp/tier: edge}}
+spec:
+  replicas: 1
+  serviceName: node-agents
+  podManagementPolicy: OrderedReady
+  selector: {matchLabels: {ncp/node: ve1}}
+  template:
+    metadata: {labels: {app: node-agent, ncp/node: ve1, ncp/tier: edge}}
+    spec:
+      nodeSelector: {ncp/tier: edge}
+      terminationGracePeriodSeconds: 5
+      securityContext: {runAsNonRoot: true, runAsUser: 65534}
+      containers:
+        - name: agent
+          image: ncp-osmosis/node-agent:0.2
+          imagePullPolicy: Never   # image imported into each kind node (experiments/kubernetes_validation/load_image.sh)
+          env:
+            - {name: NODE_ID, value: ve1}
+            - {name: TIER, value: VE}
+            - {name: CAPACITY, value: "2.0,2.5,1.2"}
+            - {name: RTT, value: "0.02"}
+            - {name: JITTER, value: "0.005"}
+            - {name: MQTT_HOST, value: mosquitto}
+            - {name: MQTT_PORT, value: "1883"}
+          resources: {requests: {cpu: 250m, memory: 128Mi}, limits: {cpu: "1", memory: 256Mi}}
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata: {name: node-ve2, namespace: ncp-osmosis, labels: {app: node-agent, ncp/node: ve2, ncp/tier: edge}}
+spec:
+  replicas: 1
+  serviceName: node-agents
+  podManagementPolicy: OrderedReady
+  selector: {matchLabels: {ncp/node: ve2}}
+  template:
+    metadata: {labels: {app: node-agent, ncp/node: ve2, ncp/tier: edge}}
+    spec:
+      nodeSelector: {ncp/tier: edge}
+      terminationGracePeriodSeconds: 5
+      securityContext: {runAsNonRoot: true, runAsUser: 65534}
+      containers:
+        - name: agent
+          image: ncp-osmosis/node-agent:0.2
+          imagePullPolicy: Never   # image imported into each kind node (experiments/kubernetes_validation/load_image.sh)
+          env:
+            - {name: NODE_ID, value: ve2}
+            - {name: TIER, value: VE}
+            - {name: CAPACITY, value: "2.0,2.5,1.2"}
+            - {name: RTT, value: "0.02"}
+            - {name: JITTER, value: "0.005"}
+            - {name: MQTT_HOST, value: mosquitto}
+            - {name: MQTT_PORT, value: "1883"}
+          resources: {requests: {cpu: 250m, memory: 128Mi}, limits: {cpu: "1", memory: 256Mi}}
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata: {name: node-vf1, namespace: ncp-osmosis, labels: {app: node-agent, ncp/node: vf1, ncp/tier: fog}}
+spec:
+  replicas: 1
+  serviceName: node-agents
+  podManagementPolicy: OrderedReady
+  selector: {matchLabels: {ncp/node: vf1}}
+  template:
+    metadata: {labels: {app: node-agent, ncp/node: vf1, ncp/tier: fog}}
+    spec:
+      nodeSelector: {ncp/tier: fog}
+      terminationGracePeriodSeconds: 5
+      securityContext: {runAsNonRoot: true, runAsUser: 65534}
+      containers:
+        - name: agent
+          image: ncp-osmosis/node-agent:0.2
+          imagePullPolicy: Never   # image imported into each kind node (experiments/kubernetes_validation/load_image.sh)
+          env:
+            - {name: NODE_ID, value: vf1}
+            - {name: TIER, value: VF}
+            - {name: CAPACITY, value: "12,16,8"}
+            - {name: RTT, value: "0.25"}
+            - {name: JITTER, value: "0.05"}
+            - {name: MQTT_HOST, value: mosquitto}
+            - {name: MQTT_PORT, value: "1883"}
+          resources: {requests: {cpu: 500m, memory: 256Mi}, limits: {cpu: "2", memory: 512Mi}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: node-agents, namespace: ncp-osmosis}
+spec:
+  clusterIP: None          # headless service required by the StatefulSets (no traffic: agents use MQTT)
+  selector: {app: node-agent}
+  ports: [{port: 9, name: discard}]

@@ -1,0 +1,34 @@
+# Relocatable application-controller service for one physical object (World B). The Physical Edge and the
+# plant stay OUTSIDE the cluster (World A). Relocation = change of the nodeSelector tier (edge <-> fog);
+# replication = replicas > 1 (hot standby; only the ownership-granted pod controls, fencing at the edge).
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: app-tank1, namespace: ncp-osmosis, labels: {app: app-service, ncp/object: tank1}}
+spec:
+  replicas: 1
+  selector: {matchLabels: {ncp/object: tank1}}
+  template:
+    metadata: {labels: {app: app-service, ncp/object: tank1}}
+    spec:
+      nodeSelector: {ncp/tier: edge}
+      terminationGracePeriodSeconds: 2
+      securityContext: {runAsNonRoot: true, runAsUser: 65534}
+      affinity:
+        podAntiAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 100
+              podAffinityTerm: {topologyKey: kubernetes.io/hostname, labelSelector: {matchLabels: {ncp/object: tank1}}}
+      containers:
+        - name: svc
+          image: ncp-osmosis/node-agent:0.2
+          imagePullPolicy: Never
+          command: ["python", "orchestration/services/app_service_main.py"]
+          env:
+            - {name: OBJECT_ID, value: tank1}
+            - {name: SYSTEM, value: water_tank}
+            - {name: PERIOD, value: "1.0"}
+            - {name: MQTT_HOST, value: mosquitto}
+            - {name: MQTT_PORT, value: "1883"}
+            - name: NODE_NAME
+              valueFrom: {fieldRef: {fieldPath: spec.nodeName}}
+          resources: {requests: {cpu: 100m, memory: 128Mi}, limits: {cpu: 500m, memory: 256Mi}}
