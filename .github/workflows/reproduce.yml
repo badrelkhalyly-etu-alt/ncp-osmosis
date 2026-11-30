@@ -1,0 +1,24 @@
+# Regenerates the verified numbers and data figures from the archived results and fails if any verified number or
+# plotted value differs from the committed version. Runs no experiment.
+name: reproduce-numbers-and-figures
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements/colab.txt
+      - run: python scripts/reproduce_and_compare.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reproduction-report
+          path: |
+            results/reproduction_report.json
+            figures/png/
