@@ -1,0 +1,10 @@
+**/__pycache__
+datasets/generated
+results
+models
+paper
+literature
+notebooks
+.git
+*.pkl
+*.npz

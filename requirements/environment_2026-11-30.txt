@@ -1,0 +1,17 @@
+# Exact versions used for the archived results and the 2026-11-30 consolidation (Windows 11 Pro 10.0.26200,
+# Intel64 Family 6 Model 197, CPU only). Python 3.14.10. Install with: python -m pip install -r this file.
+numpy==2.4.3
+scipy==1.17.1
+pandas==3.0.2
+pyarrow==26.0.1
+torch==2.11.0
+paho-mqtt==2.1.0
+matplotlib==3.10.8
+PyYAML==6.0.3
+scikit-learn==1.9.1
+simpy==4.1.2
+pytest==9.0.3
+# External tools (not pip): Docker 29.9.3 (Docker Desktop), Eclipse Mosquitto 2.0.20 (container image),
+# Kubernetes v1.36.1 via kind in Docker Desktop (kubectl client v1.36.1), containerd 2.3.1,
+# MiKTeX pdflatex/bibtex for the manuscript.
+# SciPy's HiGHS (linprog / milp) is used for the MILP baseline and the HVAC LP-MPC; no separate solver install.

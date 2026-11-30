@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+.ipynb_checkpoints/
+results/**/raw/
+*.pt
+!prediction/models/released/*.pt
+.env
+datasets/generated/*/**/*.parquet
+datasets/generated/*/**/*.csv.gz
+results/prediction_benchmark/*.out
+results/prediction_benchmark/*/*_predictions.npz
+digital_twins/models/dt/*.pkl
+
+# LaTeX build artefacts (JoGC project)

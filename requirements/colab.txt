@@ -1,0 +1,5 @@
+# Minimal pinned environment to regenerate the paper's numbers and figures from archived results
+# (scripts/reproduce_and_compare.py). Same versions as the reference workstation.
+numpy==2.4.3
+scipy==1.17.1
+matplotlib==3.10.8

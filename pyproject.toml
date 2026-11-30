@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ncp-osmosis"
+version = "0.1.0"
+description = "NCP-Osmosis: Physics-Informed Nash-Consensus Osmotic Computing (research code)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pyyaml>=6",
+  "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+mqtt = ["paho-mqtt>=2.0"]
+learning = ["torch>=2.2"]
+sim = ["simpy>=4.1"]
+data = ["pyarrow>=14"]
+dev = ["pytest>=8", "matplotlib>=3.8"]
+
+[tool.setuptools.package-dir]
+physical_world_simulator = "simulators/physical_world/physical_world_simulator"
+physical_edge_simulator = "simulators/physical_edge/physical_edge_simulator"
+mqtt_communication = "communication/mqtt_communication"
+nash_engine = "game_theory/nash_engine"
+consensus_engine = "consensus/consensus_engine"
+
+[tool.setuptools]
+packages = [
+  "physical_world_simulator",
+  "physical_world_simulator.environments",
+  "physical_edge_simulator",
+  "mqtt_communication",
+  "nash_engine",
+  "consensus_engine",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["mqtt: requires a running MQTT broker (docker compose up -d)"]

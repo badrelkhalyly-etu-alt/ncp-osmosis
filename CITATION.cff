@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this testbed or its results, please cite the article (once published) and the archived software release."
+title: "NCP-Osmosis: a reproducible testbed for evaluating predictive osmotic computing in cyber-physical IoT systems"
+version: 1.0.0
+date-released: 2026-11-30
+license: Apache-2.0
+repository-code: "https://github.com/<OWNER>/ncp-osmosis"   # to be set when the repository is public
+authors:
+  - family-names: "[Surname]"     # to be completed by the authors
+    given-names: "[Given name]"
+    affiliation: "[Institution]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords:
+  - osmotic computing
+  - edge-fog continuum
+  - microservice placement
+  - Kubernetes
+  - digital twin
+  - empirical evaluation
+preferred-citation:
+  type: article
+  title: "When Does Osmotic Computing Pay Off? A Reproducible Evaluation of Predictive Offloading, Game-Theoretic Coordination, and Digital Twin Orchestration in Cyber-Physical IoT Systems"
+  journal: "Journal of Grid Computing (in preparation)"
+  authors:
+    - family-names: "[Surname]"
+      given-names: "[Given name]"
+  year: 2026
