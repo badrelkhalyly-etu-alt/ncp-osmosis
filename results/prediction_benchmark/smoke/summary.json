@@ -1,0 +1,26 @@
+{
+ "comparisons": [
+  {
+   "key": "thermal_process/B/test_id",
+   "best_pinn": "P09",
+   "best_other": "P02",
+   "rmse_pinn": 4.866216804389765,
+   "rmse_other": 1.5858066758348048,
+   "mean_diff": 3.2804101285549603,
+   "n_traj": 1,
+   "p_wilcoxon": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "key": "thermal_process/B/test_ood",
+   "best_pinn": "P09",
+   "best_other": "P02",
+   "rmse_pinn": 2.229150331980422,
+   "rmse_other": 1.9876199478983887,
+   "mean_diff": 0.2415303840820333,
+   "n_traj": 1,
+   "p_wilcoxon": 1.0,
+   "p_holm": 1.0
+  }
+ ]
+}

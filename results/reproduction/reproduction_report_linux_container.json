@@ -1,0 +1,29 @@
+{
+ "python": "3.12.16",
+ "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+ "numpy": "2.4.3",
+ "matplotlib": "3.10.8",
+ "n_claims": 81,
+ "claims_not_ok": [],
+ "claims_changed": [],
+ "n_plotted_numbers": 238,
+ "plotted_numbers_changed": [],
+ "pdf_byte_identical": {
+  "fig_c03_timing_audit.pdf": false,
+  "fig_contention.pdf": false,
+  "fig_hvac.pdf": false,
+  "fig_k8s.pdf": false,
+  "fig_predictors.pdf": false,
+  "fig_replication.pdf": false,
+  "fig_tank_delay.pdf": false
+ },
+ "png_pct_pixels_differing_gt_0.1": {
+  "fig_c03_timing_audit.png": 0.0,
+  "fig_contention.png": 0.0,
+  "fig_hvac.png": 0.0,
+  "fig_k8s.png": 0.0,
+  "fig_predictors.png": 0.0,
+  "fig_replication.png": 0.0,
+  "fig_tank_delay.png": 0.0
+ }
+}

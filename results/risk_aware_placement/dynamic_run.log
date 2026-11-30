@@ -1,0 +1,21 @@
+# GATE 3B E2 — multi-epoch R3 evaluation (EXPLORATORY, synthetic urgency processes)
+
+N = 12, 120 epochs, 5 seeds per setting. Means per epoch. urgent_service_rate = share of urgent agent-epochs (with a time-admissible fast placement) actually served on a fast node. reserved / idle_reserved = fraction of fast CPU capacity.
+
+## base
+
+| method | urgent_service_rate | rwl | phi | normal_Lt | migrations | evictions | exchanges | reserved | idle_reserved |
+|---|---|---|---|---|---|---|---|---|---|
+| B02 | 0.473 | 1.399 | 3.239 | 0.133 | 2.130 | 0.232 | 0.000 | 0.000 | 0.000 |
+| B03 | 0.606 | 1.315 | 3.135 | 0.144 | 2.807 | 0.622 | 0.637 | 0.000 | 0.000 |
+| B04 | 0.552 | 1.362 | 3.190 | 0.139 | 2.168 | 0.312 | 0.000 | 0.335 | 0.181 |
+| B05 | 0.668 | 1.280 | 3.098 | 0.152 | 2.548 | 0.567 | 0.438 | 0.366 | 0.179 |
+| B05c | 0.665 | 1.297 | 3.127 | 0.149 | 2.632 | 0.583 | 0.410 | 0.332 | 0.169 |
+| B05s | 0.657 | 1.295 | 3.118 | 0.146 | 2.610 | 0.600 | 0.493 | 0.238 | 0.093 |
+| B05o | 0.609 | 1.312 | 3.133 | 0.148 | 2.672 | 0.628 | 0.473 | 0.215 | 0.083 |
+| B06 | 0.508 | 1.396 | 3.485 | 0.126 | 5.903 | 1.922 | 0.000 | 0.000 | 0.000 |
+| B07 | 0.505 | 1.396 | 3.497 | 0.134 | 6.070 | 1.977 | 0.000 | 0.000 | 0.000 |
+
+Consensus messages per epoch (B04/B05): 360
+
+total 660s

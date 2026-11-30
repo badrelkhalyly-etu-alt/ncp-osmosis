@@ -1,0 +1,342 @@
+{
+ "non_interference_identical_to_gate8": "9/9",
+ "groups": {
+  "disturbed/n6": {
+   "seeds": 3,
+   "epochs": 87,
+   "diag_errors": 0,
+   "contention_share": 0.8275862068965517,
+   "ve_demand_over_capacity_mean": 1.198275862068965,
+   "urgent_mean": 0.9080459770114943,
+   "B01_inverted_gne_share": 0.19540229885057472,
+   "B01_equals_B03_share": 0.9885057471264368,
+   "R1_epochs_with_exchange_share": 0.0,
+   "R1_exchanges_total": 0,
+   "R1_candidate_rejections": {
+    "infeasible": 3740,
+    "no_strict_decrease": 1065
+   },
+   "R1_exchange_individually_rational": 0,
+   "R1_phi_gain_vs_B02_mean": 0.0,
+   "B03_migration_cost_mean": 0.013103448275862071,
+   "B01": {
+    "gap": 4.695314064044529e-06,
+    "risk_weighted_latency": 0.265367418738153,
+    "critical_mean_Lt": 0.1965228275862069,
+    "migrations": 0.27586206896551724,
+    "swappable_inversions": 0.3218390804597701,
+    "optimal_share": 0.9885057471264368
+   },
+   "B02": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.26535979365035983,
+    "critical_mean_Lt": 0.19649524137931032,
+    "migrations": 0.27586206896551724,
+    "swappable_inversions": 0.3103448275862069,
+    "optimal_share": 1.0
+   },
+   "B03": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.26535979365035983,
+    "critical_mean_Lt": 0.19649524137931032,
+    "migrations": 0.27586206896551724,
+    "swappable_inversions": 0.3103448275862069,
+    "optimal_share": 1.0
+   },
+   "B07": {
+    "gap": 0.1036652398923924,
+    "risk_weighted_latency": 0.276799813340079,
+    "critical_mean_Lt": 0.19606563218390802,
+    "migrations": 2.4022988505747125,
+    "swappable_inversions": 0.06896551724137931,
+    "optimal_share": 0.28735632183908044
+   },
+   "B07s": {
+    "gap": 0.056581528023151556,
+    "risk_weighted_latency": 0.2934929527348455,
+    "critical_mean_Lt": 0.21379736143039593,
+    "migrations": 0.6896551724137931,
+    "swappable_inversions": 0.3793103448275862,
+    "optimal_share": 0.5862068965517241
+   },
+   "B08": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.26535979365035983,
+    "critical_mean_Lt": 0.19649524137931032,
+    "migrations": 0.27586206896551724,
+    "swappable_inversions": 0.3103448275862069,
+    "optimal_share": 1.0
+   }
+  },
+  "node_failure/n6": {
+   "seeds": 3,
+   "epochs": 87,
+   "diag_errors": 0,
+   "contention_share": 0.8275862068965517,
+   "ve_demand_over_capacity_mean": 1.198275862068965,
+   "urgent_mean": 0.9080459770114943,
+   "B01_inverted_gne_share": 0.25287356321839083,
+   "B01_equals_B03_share": 0.9080459770114943,
+   "R1_epochs_with_exchange_share": 0.10344827586206896,
+   "R1_exchanges_total": 9,
+   "R1_candidate_rejections": {
+    "infeasible": 3286,
+    "no_strict_decrease": 1116
+   },
+   "R1_exchange_individually_rational": 1,
+   "R1_phi_gain_vs_B02_mean": 0.012524898669212371,
+   "B03_migration_cost_mean": 0.01603448275862069,
+   "B01": {
+    "gap": 0.007795097490308553,
+    "risk_weighted_latency": 0.3506150335505501,
+    "critical_mean_Lt": 0.21756109067688387,
+    "migrations": 0.27586206896551724,
+    "swappable_inversions": 0.6206896551724138,
+    "optimal_share": 0.9080459770114943
+   },
+   "B02": {
+    "gap": 0.00816793399839704,
+    "risk_weighted_latency": 0.3506175752464812,
+    "critical_mean_Lt": 0.21756109067688387,
+    "migrations": 0.2988505747126437,
+    "swappable_inversions": 0.632183908045977,
+    "optimal_share": 0.896551724137931
+   },
+   "B03": {
+    "gap": 2.5522368382187506e-18,
+    "risk_weighted_latency": 0.3362102595913174,
+    "critical_mean_Lt": 0.20390239335887617,
+    "migrations": 0.45977011494252873,
+    "swappable_inversions": 0.42528735632183906,
+    "optimal_share": 1.0
+   },
+   "B07": {
+    "gap": 0.03819395128867572,
+    "risk_weighted_latency": 0.3340154127885312,
+    "critical_mean_Lt": 0.19614971902937417,
+    "migrations": 2.4942528735632186,
+    "swappable_inversions": 0.06896551724137931,
+    "optimal_share": 0.28735632183908044
+   },
+   "B07s": {
+    "gap": 0.052082166012175614,
+    "risk_weighted_latency": 0.37584053987371724,
+    "critical_mean_Lt": 0.23164898339719037,
+    "migrations": 0.735632183908046,
+    "swappable_inversions": 0.5402298850574713,
+    "optimal_share": 0.5632183908045977
+   },
+   "B08": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.3362102595913174,
+    "critical_mean_Lt": 0.20390239335887617,
+    "migrations": 0.45977011494252873,
+    "swappable_inversions": 0.42528735632183906,
+    "optimal_share": 1.0
+   }
+  },
+  "nominal/n6": {
+   "seeds": 3,
+   "epochs": 87,
+   "diag_errors": 0,
+   "contention_share": 0.8620689655172413,
+   "ve_demand_over_capacity_mean": 1.2448275862068963,
+   "urgent_mean": 0.4367816091954023,
+   "B01_inverted_gne_share": 0.16091954022988506,
+   "B01_equals_B03_share": 1.0,
+   "R1_epochs_with_exchange_share": 0.0,
+   "R1_exchanges_total": 0,
+   "R1_candidate_rejections": {
+    "infeasible": 4518,
+    "no_strict_decrease": 1197
+   },
+   "R1_exchange_individually_rational": 0,
+   "R1_phi_gain_vs_B02_mean": 0.0,
+   "B03_migration_cost_mean": 0.011034482758620689,
+   "B01": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.130326035400586,
+    "critical_mean_Lt": 0.14247063090676876,
+    "migrations": 0.20689655172413793,
+    "swappable_inversions": 0.3333333333333333,
+    "optimal_share": 1.0
+   },
+   "B02": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.130326035400586,
+    "critical_mean_Lt": 0.14247063090676876,
+    "migrations": 0.20689655172413793,
+    "swappable_inversions": 0.3333333333333333,
+    "optimal_share": 1.0
+   },
+   "B03": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.130326035400586,
+    "critical_mean_Lt": 0.14247063090676876,
+    "migrations": 0.20689655172413793,
+    "swappable_inversions": 0.3333333333333333,
+    "optimal_share": 1.0
+   },
+   "B07": {
+    "gap": 0.06614473203475318,
+    "risk_weighted_latency": 0.1311629247302495,
+    "critical_mean_Lt": 0.14155780332056186,
+    "migrations": 1.8620689655172413,
+    "swappable_inversions": 0.0,
+    "optimal_share": 0.45977011494252873
+   },
+   "B07s": {
+    "gap": 0.02928380142646659,
+    "risk_weighted_latency": 0.148394143408887,
+    "critical_mean_Lt": 0.15751430906768832,
+    "migrations": 0.20689655172413793,
+    "swappable_inversions": 0.3333333333333333,
+    "optimal_share": 0.8275862068965517
+   },
+   "B08": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.130326035400586,
+    "critical_mean_Lt": 0.14247063090676876,
+    "migrations": 0.20689655172413793,
+    "swappable_inversions": 0.3333333333333333,
+    "optimal_share": 1.0
+   }
+  },
+  "disturbed/n12": {
+   "seeds": 3,
+   "epochs": 42,
+   "diag_errors": 0,
+   "contention_share": 1.0,
+   "ve_demand_over_capacity_mean": 2.3321428571428573,
+   "urgent_mean": 1.7857142857142858,
+   "B01_inverted_gne_share": 0.5238095238095238,
+   "B01_equals_B03_share": 0.6904761904761905,
+   "R1_epochs_with_exchange_share": 0.30952380952380953,
+   "R1_exchanges_total": 13,
+   "R1_candidate_rejections": {
+    "infeasible": 14409,
+    "no_strict_decrease": 1675,
+    "urgency_policy": 4
+   },
+   "R1_exchange_individually_rational": 0,
+   "R1_phi_gain_vs_B02_mean": 0.036323972554168055,
+   "B03_migration_cost_mean": 0.06059523809523809,
+   "B01": {
+    "gap": 0.04019593055989078,
+    "risk_weighted_latency": 0.7763515318661643,
+    "critical_mean_Lt": 0.3460046031746032,
+    "migrations": 0.6666666666666666,
+    "swappable_inversions": 2.0952380952380953,
+    "optimal_share": 0.21428571428571427
+   },
+   "B02": {
+    "gap": 0.04019593055989078,
+    "risk_weighted_latency": 0.7763515318661643,
+    "critical_mean_Lt": 0.3460046031746032,
+    "migrations": 0.6666666666666666,
+    "swappable_inversions": 2.0952380952380953,
+    "optimal_share": 0.21428571428571427
+   },
+   "B03": {
+    "gap": 0.02808903228122355,
+    "risk_weighted_latency": 0.7354900481512819,
+    "critical_mean_Lt": 0.3257493650793651,
+    "migrations": 1.2142857142857142,
+    "swappable_inversions": 0.3333333333333333,
+    "optimal_share": 0.2857142857142857
+   },
+   "B07": {
+    "gap": 0.049430827448367604,
+    "risk_weighted_latency": 0.6690043818477727,
+    "critical_mean_Lt": 0.2517693227513227,
+    "migrations": 4.785714285714286,
+    "swappable_inversions": 0.047619047619047616,
+    "optimal_share": 0.11904761904761904
+   },
+   "B07s": {
+    "gap": 0.07425654564208299,
+    "risk_weighted_latency": 0.8064647381002988,
+    "critical_mean_Lt": 0.3390758624338624,
+    "migrations": 0.9761904761904762,
+    "swappable_inversions": 0.8333333333333334,
+    "optimal_share": 0.023809523809523808
+   },
+   "B08": {
+    "gap": 0.0,
+    "risk_weighted_latency": 0.6404703877424729,
+    "critical_mean_Lt": 0.25558286772486777,
+    "migrations": 2.9285714285714284,
+    "swappable_inversions": 0.5,
+    "optimal_share": 1.0
+   }
+  },
+  "disturbed/n18": {
+   "seeds": 3,
+   "epochs": 42,
+   "diag_errors": 0,
+   "contention_share": 1.0,
+   "ve_demand_over_capacity_mean": 3.5071428571428567,
+   "urgent_mean": 2.8095238095238093,
+   "B01_inverted_gne_share": 0.23809523809523808,
+   "B01_equals_B03_share": 0.8809523809523809,
+   "R1_epochs_with_exchange_share": 0.11904761904761904,
+   "R1_exchanges_total": 5,
+   "R1_candidate_rejections": {
+    "infeasible": 32178,
+    "no_strict_decrease": 2605,
+    "urgency_policy": 19
+   },
+   "R1_exchange_individually_rational": 0,
+   "R1_phi_gain_vs_B02_mean": 0.019157443923856654,
+   "B03_migration_cost_mean": 0.07916666666666668,
+   "B01": {
+    "gap": 0.05413157889107583,
+    "risk_weighted_latency": 1.3998199762674013,
+    "critical_mean_Lt": 0.4103661640715545,
+    "migrations": 0.9761904761904762,
+    "swappable_inversions": 1.6904761904761905,
+    "optimal_share": 0.047619047619047616
+   },
+   "B02": {
+    "gap": 0.05413157889107583,
+    "risk_weighted_latency": 1.3998199762674013,
+    "critical_mean_Lt": 0.4103661640715545,
+    "migrations": 0.9761904761904762,
+    "swappable_inversions": 1.6904761904761905,
+    "optimal_share": 0.047619047619047616
+   },
+   "B03": {
+    "gap": 0.04999266943234386,
+    "risk_weighted_latency": 1.379157390974497,
+    "critical_mean_Lt": 0.40298099299571677,
+    "migrations": 1.2142857142857142,
+    "swappable_inversions": 1.119047619047619,
+    "optimal_share": 0.09523809523809523
+   },
+   "B07": {
+    "gap": 0.025141949455214873,
+    "risk_weighted_latency": 1.1175349053289616,
+    "critical_mean_Lt": 0.2927127031494079,
+    "migrations": 7.166666666666667,
+    "swappable_inversions": 0.07142857142857142,
+    "optimal_share": 0.2857142857142857
+   },
+   "B07s": {
+    "gap": 0.08959913408261226,
+    "risk_weighted_latency": 1.4582097783193733,
+    "critical_mean_Lt": 0.40471207165532885,
+    "migrations": 1.1904761904761905,
+    "swappable_inversions": 0.8571428571428571,
+    "optimal_share": 0.0
+   },
+   "B08": {
+    "gap": 0.0,
+    "risk_weighted_latency": 1.101939393152316,
+    "critical_mean_Lt": 0.2946341038044847,
+    "migrations": 5.714285714285714,
+    "swappable_inversions": 1.2619047619047619,
+    "optimal_share": 1.0
+   }
+  }
+ }
+}

@@ -1,0 +1,5 @@
+Harness validation (scripts/gate8d_timing_harness_validation.py), run 2026-11-30 BEFORE any replication run:
+C01 frozen harness vs harness_timing (step_legacy), seed 0: IAE 247.29331584096806 vs 247.29331584096806; trips 56 vs 56  (identical)
+C01 harness_timing at_availability: IAE 247.29331584096806 (identical; PI has no compute delay)
+C04 d=0.1 seed 0: archived pilot IAE 186.17138589119548 vs harness_timing step_legacy (calibrated cost) 186.17138589119548; trips 0 vs 0 (identical)
+Piecewise integration (two segments, same input, 50 periods): max state difference 3.7e-08 (common random numbers preserved)

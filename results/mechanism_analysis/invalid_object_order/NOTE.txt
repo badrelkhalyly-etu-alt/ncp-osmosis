@@ -1,0 +1,3 @@
+# INVALID for the GATE 8 comparison
+
+The diagnostic built the object list interleaved (tank1, motor1, proc1, tank2, ...), whereas GATE 8 used (tank1, tank2, motor1, motor2, proc1, proc2). Plant seeds and agent indices were therefore shifted, and the trajectories are not those of GATE 8. The run was stopped after 5/15, and these files are kept for traceability only.

@@ -1,0 +1,17 @@
+15:52:51 K1 {'apply_to_ready_s': 1.0793612003326416, 'apply_to_announce_s': 2.7508487701416016, 'grant_to_first_accepted_s': 0.23659133911132812, 'pod': 'app-tank1-786c7549cc-25t9b', 'node': 'desktop-worker2', 'tier': 'edge'}
+Traceback (most recent call last):
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 349, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 330, in main
+    res["K2_incluster_2pc"] = k2_probe(); log(f"K2 {res['K2_incluster_2pc']['per_node']}")
+                              ~~~~~~~~^^
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 171, in k2_probe
+    subprocess.run(["kubectl", "apply", "-f", str(ncp_paths.ROOT / "kubernetes" / "probe-job.yaml")], check=True,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   capture_output=True)
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['kubectl', 'apply', '-f', 'C:\\Users\\badre\\Documents\\PINN for IoT\\ncp-osmosis\\kubernetes\\probe-job.yaml']' returned non-zero exit status 1.

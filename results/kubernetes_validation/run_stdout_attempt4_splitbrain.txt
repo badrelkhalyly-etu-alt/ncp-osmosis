@@ -1,0 +1,35 @@
+19:32:23 K1 {'apply_to_ready_s': 1.2283198833465576, 'apply_to_announce_s': 4.068881988525391, 'grant_to_first_accepted_s': 0.25193357467651367, 'pod': 'app-tank1-786c7549cc-rckfd', 'node': 'desktop-worker2', 'tier': 'edge'}
+19:34:01 K2 {'ve1': {'read_ms_median': 89.01731549849501, 'read_ms_p95': 93.45195009664167, 'tx2pc_ms_median': 183.76436549806385, 'tx2pc_ms_p95': 188.34989869938, 'n': 40}, 've2': {'read_ms_median': 88.08863600279437, 'read_ms_p95': 92.22399109967226, 'tx2pc_ms_median': 180.43006849984522, 'tx2pc_ms_p95': 188.0516011537111, 'n': 40}, 'vf1': {'read_ms_median': 205.16440200299257, 'read_ms_p95': 222.8468162509671, 'tx2pc_ms_median': 394.3935450006393, 'tx2pc_ms_p95': 428.3659551987512, 'n': 40}}
+19:34:34 K3 {'ve1': {'tx2pc_ms_median': 152.94304996496066, 'tx2pc_ms_p95': 182.12990001775324}, 'vf1': {'tx2pc_ms_median': 381.07389997458085, 'tx2pc_ms_p95': 424.61779494187795}}
+19:34:40 K4 relocation -> fog: gap 4.09s node desktop-worker5
+19:34:45 K4 relocation -> edge: gap 3.72s node desktop-worker2
+19:34:51 K4 relocation -> fog: gap 3.76s node desktop-worker5
+19:34:56 K4 relocation -> edge: gap 3.78s node desktop-worker2
+19:35:01 K4 relocation -> fog: gap 4.21s node desktop-worker5
+19:35:07 K4 relocation -> edge: gap 3.75s node desktop-worker2
+19:35:12 K4 relocation -> fog: gap 3.56s node desktop-worker5
+19:35:17 K4 relocation -> edge: gap 3.56s node desktop-worker2
+19:35:22 K4 relocation -> fog: gap 3.54s node desktop-worker5
+19:35:27 K4 relocation -> edge: gap 3.90s node desktop-worker2
+19:35:35 K5 replicas=2: restored 3.86s
+19:35:41 K5 replicas=2: restored 3.64s
+19:35:48 K5 replicas=2: restored 3.81s
+19:35:54 K5 replicas=2: restored 3.68s
+19:36:00 K5 replicas=2: restored 3.61s
+19:36:07 K5 replicas=1: restored 4.25s
+19:36:13 K5 replicas=1: restored 4.08s
+19:36:20 K5 replicas=1: restored 3.64s
+19:36:26 K5 replicas=1: restored 4.05s
+19:36:33 K5 replicas=1: restored 4.02s
+19:36:39 K6 vf1 ledger loss: reconciled after 2.36s ok=False
+Traceback (most recent call last):
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 385, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 367, in main
+    res["K6_ledger_loss"] = k6_ledger_loss()
+                            ~~~~~~~~~~~~~~^^
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 284, in k6_ledger_loss
+    assert ok, why
+           ^^
+AssertionError: vf1:stale_version

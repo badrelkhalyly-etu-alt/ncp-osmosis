@@ -1,0 +1,46 @@
+12:09:45 GATE3 start profile=full budget={'steps': 2000, 'batch': 256, 'width': 128, 'depth': 3, 'val_every': 250, 'calib_steps': 150, 'members': 5, 'n_colloc': 8, 'n_data_points': 8} python=3.14.10 torch=2.11.0+cpu threads=2 host=Windows-11-10.0.26200-SP0
+12:09:59 [dc_motor/A] windows train=1696 val=424 calib=424 test_id=636 test_ood=636
+12:09:59   fit P01 persistence: 0.0s
+12:10:02   fit P02 linear_ridge: 2.7s
+12:12:01   fit P03 mlp: 119.2s
+12:16:02   fit P04 gru: 240.9s
+12:16:02   fit P05 nominal_ode: 0.0s
+12:16:02   fit P06 calibrated_ode: 0.0s
+12:16:18   fit P07 ekf_augmented: 16.5s
+12:16:23   fit P08 grey_box: 4.7s
+12:26:45   fit P09 pinn: 621.7s
+12:49:43   fit P10 ensemble_pinn (+4 members): 1378.0s
+12:49:43   P01  persistence                i=1.329 w=37.32 T_w=16.17 cov90=0.83 rec=0.83 FAR=0.33
+12:49:43   P02  linear_ridge               i=1.725 w=46.94 T_w=9.589 cov90=0.86 rec=0.93 FAR=0.17
+12:49:44   P03  mlp                        i=1.738 w=46.61 T_w=9.325 cov90=0.88 rec=0.93 FAR=0.19
+12:49:44   P04  gru                        i=1.736 w=46.44 T_w=9.257 cov90=0.87 rec=0.93 FAR=0.18
+12:49:47   P05  nominal_ode                i=2.389 w=65.78 T_w=16.06 cov90=0.88 rec=0.82 FAR=0.29
+12:49:49   P06  calibrated_ode             i=2.389 w=65.78 T_w=16.06 cov90=0.88 rec=0.82 FAR=0.29
+12:50:02   P07  ekf_augmented              i=1.383 w=37.96 T_w=7.602 cov90=0.88 rec=0.94 FAR=0.22
+12:50:04   P08  grey_box                   i=1.819 w=49.54 T_w=10.24 cov90=0.85 rec=0.92 FAR=0.17
+12:50:08   P09  pinn                       i=2.389 w=65.76 T_w=16.1 cov90=0.88 rec=0.81 FAR=0.29
+12:50:23   P10  ensemble_pinn              i=2.389 w=65.76 T_w=16.01 cov90=0.88 rec=0.82 FAR=0.28
+12:50:24   P11  oracle_true_state_params   i=2.389 w=65.77 T_w=15.97 cov90=0.88 rec=0.82 FAR=0.29
+12:50:32 [dc_motor/B] windows train=1696 val=424 calib=424 test_id=636 test_ood=636
+12:50:32   fit P01 persistence: 0.0s
+12:50:32   fit P02 linear_ridge: 0.3s
+12:51:00   fit P03 mlp: 27.5s
+12:52:26   fit P04 gru: 86.1s
+12:52:26   fit P05 nominal_ode: 0.0s
+12:53:30   fit P06 calibrated_ode: 64.0s
+12:53:38   fit P07 ekf_augmented: 8.3s
+12:53:41   fit P08 grey_box: 2.3s
+12:57:03   fit P09 pinn: 202.9s
+13:24:25   fit P10 ensemble_pinn (+4 members): 1641.9s
+13:24:26   P01  persistence                i=1.189 w=29.61 T_w=11.64 cov90=0.83 rec=0.75 FAR=0.24
+13:24:26   P02  linear_ridge               i=1.514 w=38.64 T_w=7.836 cov90=0.86 rec=0.94 FAR=0.12
+13:24:27   P03  mlp                        i=1.601 w=40.2 T_w=7.657 cov90=0.88 rec=0.91 FAR=0.10
+13:24:28   P04  gru                        i=1.589 w=39.66 T_w=7.321 cov90=0.89 rec=0.91 FAR=0.11
+13:24:33   P05  nominal_ode                i=2.086 w=57.13 T_w=11.23 cov90=0.86 rec=0.56 FAR=0.12
+13:24:40   P06  calibrated_ode             i=2.042 w=64.34 T_w=13.15 cov90=0.83 rec=0.68 FAR=0.13
+13:25:07   P07  ekf_augmented              i=1.512 w=33.86 T_w=6.241 cov90=0.90 rec=0.94 FAR=0.16
+13:25:14   P08  grey_box                   i=1.682 w=42.16 T_w=8.453 cov90=0.87 rec=0.94 FAR=0.12
+13:25:22   P09  pinn                       i=2.116 w=65.5 T_w=13.01 cov90=0.86 rec=0.78 FAR=0.15
+13:25:55   P10  ensemble_pinn              i=2.117 w=65.37 T_w=12.97 cov90=0.86 rec=0.79 FAR=0.20
+13:25:56   P11  oracle_true_state_params   i=1.997 w=49.23 T_w=10.99 cov90=0.85 rec=0.46 FAR=0.09
+13:25:58 GATE3 done

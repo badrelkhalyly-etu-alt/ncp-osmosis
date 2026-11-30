@@ -1,0 +1,79 @@
+# mechanism-level analysis — shadow mechanism diagnostics (EXPLORATORY)
+
+Non-interference: shadow trajectories identical to closed-loop evaluation B03 runs in 9/9 runs.
+Per-epoch counterfactual comparison on the frozen snapshots actually seen by the B03 trajectory.
+
+## disturbed, 6 objects (3 seeds, 87 epochs, 0 diagnostic errors)
+
+- VE contention (demand of agents whose best option is VE > VE capacity): 0.83 of epochs; mean demand/capacity 1.20; urgent agents per epoch 0.91
+- B01 (original game) profile is a priority-inverted GNE of the risk-aware game: 0.20 of epochs; B01 = B03: 0.99
+- R1: exchanges in 0.00 of epochs (0 total); individually rational 0; mean Phi gain over B02 0.0000; candidate rejections {'infeasible': 3740, 'no_strict_decrease': 1065}
+
+| method | Phi gap | optimal share | risk-weighted latency | critical Lt | migrations | swappable inversions |
+|---|---|---|---|---|---|---|
+| B01 | 0.0000 | 0.99 | 0.2654 | 0.1965 | 0.28 | 0.32 |
+| B02 | 0.0000 | 1.00 | 0.2654 | 0.1965 | 0.28 | 0.31 |
+| B03 | 0.0000 | 1.00 | 0.2654 | 0.1965 | 0.28 | 0.31 |
+| B07 | 0.1037 | 0.29 | 0.2768 | 0.1961 | 2.40 | 0.07 |
+| B07s | 0.0566 | 0.59 | 0.2935 | 0.2138 | 0.69 | 0.38 |
+| B08 | 0.0000 | 1.00 | 0.2654 | 0.1965 | 0.28 | 0.31 |
+
+## node_failure, 6 objects (3 seeds, 87 epochs, 0 diagnostic errors)
+
+- VE contention (demand of agents whose best option is VE > VE capacity): 0.83 of epochs; mean demand/capacity 1.20; urgent agents per epoch 0.91
+- B01 (original game) profile is a priority-inverted GNE of the risk-aware game: 0.25 of epochs; B01 = B03: 0.91
+- R1: exchanges in 0.10 of epochs (9 total); individually rational 1; mean Phi gain over B02 0.0125; candidate rejections {'infeasible': 3286, 'no_strict_decrease': 1116}
+
+| method | Phi gap | optimal share | risk-weighted latency | critical Lt | migrations | swappable inversions |
+|---|---|---|---|---|---|---|
+| B01 | 0.0078 | 0.91 | 0.3506 | 0.2176 | 0.28 | 0.62 |
+| B02 | 0.0082 | 0.90 | 0.3506 | 0.2176 | 0.30 | 0.63 |
+| B03 | 0.0000 | 1.00 | 0.3362 | 0.2039 | 0.46 | 0.43 |
+| B07 | 0.0382 | 0.29 | 0.3340 | 0.1961 | 2.49 | 0.07 |
+| B07s | 0.0521 | 0.56 | 0.3758 | 0.2316 | 0.74 | 0.54 |
+| B08 | 0.0000 | 1.00 | 0.3362 | 0.2039 | 0.46 | 0.43 |
+
+## nominal, 6 objects (3 seeds, 87 epochs, 0 diagnostic errors)
+
+- VE contention (demand of agents whose best option is VE > VE capacity): 0.86 of epochs; mean demand/capacity 1.24; urgent agents per epoch 0.44
+- B01 (original game) profile is a priority-inverted GNE of the risk-aware game: 0.16 of epochs; B01 = B03: 1.00
+- R1: exchanges in 0.00 of epochs (0 total); individually rational 0; mean Phi gain over B02 0.0000; candidate rejections {'infeasible': 4518, 'no_strict_decrease': 1197}
+
+| method | Phi gap | optimal share | risk-weighted latency | critical Lt | migrations | swappable inversions |
+|---|---|---|---|---|---|---|
+| B01 | 0.0000 | 1.00 | 0.1303 | 0.1425 | 0.21 | 0.33 |
+| B02 | 0.0000 | 1.00 | 0.1303 | 0.1425 | 0.21 | 0.33 |
+| B03 | 0.0000 | 1.00 | 0.1303 | 0.1425 | 0.21 | 0.33 |
+| B07 | 0.0661 | 0.46 | 0.1312 | 0.1416 | 1.86 | 0.00 |
+| B07s | 0.0293 | 0.83 | 0.1484 | 0.1575 | 0.21 | 0.33 |
+| B08 | 0.0000 | 1.00 | 0.1303 | 0.1425 | 0.21 | 0.33 |
+
+## disturbed, 12 objects (3 seeds, 42 epochs, 0 diagnostic errors)
+
+- VE contention (demand of agents whose best option is VE > VE capacity): 1.00 of epochs; mean demand/capacity 2.33; urgent agents per epoch 1.79
+- B01 (original game) profile is a priority-inverted GNE of the risk-aware game: 0.52 of epochs; B01 = B03: 0.69
+- R1: exchanges in 0.31 of epochs (13 total); individually rational 0; mean Phi gain over B02 0.0363; candidate rejections {'infeasible': 14409, 'no_strict_decrease': 1675, 'urgency_policy': 4}
+
+| method | Phi gap | optimal share | risk-weighted latency | critical Lt | migrations | swappable inversions |
+|---|---|---|---|---|---|---|
+| B01 | 0.0402 | 0.21 | 0.7764 | 0.3460 | 0.67 | 2.10 |
+| B02 | 0.0402 | 0.21 | 0.7764 | 0.3460 | 0.67 | 2.10 |
+| B03 | 0.0281 | 0.29 | 0.7355 | 0.3257 | 1.21 | 0.33 |
+| B07 | 0.0494 | 0.12 | 0.6690 | 0.2518 | 4.79 | 0.05 |
+| B07s | 0.0743 | 0.02 | 0.8065 | 0.3391 | 0.98 | 0.83 |
+| B08 | 0.0000 | 1.00 | 0.6405 | 0.2556 | 2.93 | 0.50 |
+
+## disturbed, 18 objects (3 seeds, 42 epochs, 0 diagnostic errors)
+
+- VE contention (demand of agents whose best option is VE > VE capacity): 1.00 of epochs; mean demand/capacity 3.51; urgent agents per epoch 2.81
+- B01 (original game) profile is a priority-inverted GNE of the risk-aware game: 0.24 of epochs; B01 = B03: 0.88
+- R1: exchanges in 0.12 of epochs (5 total); individually rational 0; mean Phi gain over B02 0.0192; candidate rejections {'infeasible': 32178, 'no_strict_decrease': 2605, 'urgency_policy': 19}
+
+| method | Phi gap | optimal share | risk-weighted latency | critical Lt | migrations | swappable inversions |
+|---|---|---|---|---|---|---|
+| B01 | 0.0541 | 0.05 | 1.3998 | 0.4104 | 0.98 | 1.69 |
+| B02 | 0.0541 | 0.05 | 1.3998 | 0.4104 | 0.98 | 1.69 |
+| B03 | 0.0500 | 0.10 | 1.3792 | 0.4030 | 1.21 | 1.12 |
+| B07 | 0.0251 | 0.29 | 1.1175 | 0.2927 | 7.17 | 0.07 |
+| B07s | 0.0896 | 0.00 | 1.4582 | 0.4047 | 1.19 | 0.86 |
+| B08 | 0.0000 | 1.00 | 1.1019 | 0.2946 | 5.71 | 1.26 |

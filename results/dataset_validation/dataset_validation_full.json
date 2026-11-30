@@ -1,0 +1,653 @@
+{
+ "failures": [],
+ "checks": {
+  "water_tank/A/finite_states": {
+   "pass": true
+  },
+  "water_tank/A/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "water_tank/A/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "h": 0.0
+   }
+  },
+  "water_tank/A/access_policy": {
+   "pass": true,
+   "n_observable": 19,
+   "n_columns": 43
+  },
+  "water_tank/A/split_disjoint": {
+   "pass": true
+  },
+  "water_tank/A/windows_within_trajectory": {
+   "pass": true
+  },
+  "water_tank/A/sampling_grid": {
+   "pass": true
+  },
+  "water_tank/A/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.19109772423025434
+  },
+  "water_tank/A/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.2612962962962963,
+   "p": 2.103996234405696e-162
+  },
+  "water_tank/B/finite_states": {
+   "pass": true
+  },
+  "water_tank/B/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "water_tank/B/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "h": 0.0
+   }
+  },
+  "water_tank/B/access_policy": {
+   "pass": true,
+   "n_observable": 19,
+   "n_columns": 43
+  },
+  "water_tank/B/split_disjoint": {
+   "pass": true
+  },
+  "water_tank/B/windows_within_trajectory": {
+   "pass": true
+  },
+  "water_tank/B/sampling_grid": {
+   "pass": true
+  },
+  "water_tank/B/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.1567938420348059
+  },
+  "water_tank/B/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.09666666666666666,
+   "p": 2.261054115637915e-22
+  },
+  "water_tank/B/ood_parameter_shift": {
+   "pass": true,
+   "mean_max_rel_id": 0.17106494194226995,
+   "mean_max_rel_ood": 0.35639961488532873,
+   "n_param_cols": 6
+  },
+  "water_tank/C/finite_states": {
+   "pass": true
+  },
+  "water_tank/C/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "water_tank/C/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "h": 0.7445061728395062
+   }
+  },
+  "water_tank/C/access_policy": {
+   "pass": true,
+   "n_observable": 19,
+   "n_columns": 43
+  },
+  "water_tank/C/split_disjoint": {
+   "pass": true
+  },
+  "water_tank/C/windows_within_trajectory": {
+   "pass": true
+  },
+  "water_tank/C/sampling_grid": {
+   "pass": true
+  },
+  "water_tank/C/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.15227576974564927
+  },
+  "water_tank/C/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.11277777777777778,
+   "p": 2.583372228172511e-30
+  },
+  "water_tank/D/finite_states": {
+   "pass": true
+  },
+  "water_tank/D/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "water_tank/D/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "h": 0.0
+   }
+  },
+  "water_tank/D/access_policy": {
+   "pass": true,
+   "n_observable": 19,
+   "n_columns": 43
+  },
+  "water_tank/D/split_disjoint": {
+   "pass": true
+  },
+  "water_tank/D/windows_within_trajectory": {
+   "pass": true
+  },
+  "water_tank/D/sampling_grid": {
+   "pass": true
+  },
+  "water_tank/D/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.08734939759036145
+  },
+  "water_tank/D/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.2401851851851852,
+   "p": 4.905146966942387e-137
+  },
+  "dc_motor/A/finite_states": {
+   "pass": true
+  },
+  "dc_motor/A/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "dc_motor/A/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "i": 0.0,
+    "w": 0.0,
+    "T_w": 0.0
+   }
+  },
+  "dc_motor/A/access_policy": {
+   "pass": true,
+   "n_observable": 26,
+   "n_columns": 55
+  },
+  "dc_motor/A/split_disjoint": {
+   "pass": true
+  },
+  "dc_motor/A/windows_within_trajectory": {
+   "pass": true
+  },
+  "dc_motor/A/sampling_grid": {
+   "pass": true
+  },
+  "dc_motor/A/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.16535639412997905
+  },
+  "dc_motor/A/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.20833333333333334,
+   "p": 8.96502021606867e-69
+  },
+  "dc_motor/B/finite_states": {
+   "pass": true
+  },
+  "dc_motor/B/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "dc_motor/B/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "i": 0.0,
+    "w": 0.0,
+    "T_w": 0.0
+   }
+  },
+  "dc_motor/B/access_policy": {
+   "pass": true,
+   "n_observable": 26,
+   "n_columns": 55
+  },
+  "dc_motor/B/split_disjoint": {
+   "pass": true
+  },
+  "dc_motor/B/windows_within_trajectory": {
+   "pass": true
+  },
+  "dc_motor/B/sampling_grid": {
+   "pass": true
+  },
+  "dc_motor/B/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.125
+  },
+  "dc_motor/B/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.075,
+   "p": 3.1588434903662932e-09
+  },
+  "dc_motor/B/ood_parameter_shift": {
+   "pass": true,
+   "mean_max_rel_id": 0.17036595990865577,
+   "mean_max_rel_ood": 0.37955305753931173,
+   "n_param_cols": 5
+  },
+  "dc_motor/C/finite_states": {
+   "pass": true
+  },
+  "dc_motor/C/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "dc_motor/C/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "i": 0.7452777777777777,
+    "w": 0.7456018518518519,
+    "T_w": 0.7437962962962963
+   }
+  },
+  "dc_motor/C/access_policy": {
+   "pass": true,
+   "n_observable": 26,
+   "n_columns": 55
+  },
+  "dc_motor/C/split_disjoint": {
+   "pass": true
+  },
+  "dc_motor/C/windows_within_trajectory": {
+   "pass": true
+  },
+  "dc_motor/C/sampling_grid": {
+   "pass": true
+  },
+  "dc_motor/C/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.14675052410901468
+  },
+  "dc_motor/C/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.12472222222222222,
+   "p": 8.324785970359626e-25
+  },
+  "dc_motor/D/finite_states": {
+   "pass": true
+  },
+  "dc_motor/D/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "dc_motor/D/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "i": 0.0,
+    "w": 0.0,
+    "T_w": 0.0
+   }
+  },
+  "dc_motor/D/access_policy": {
+   "pass": true,
+   "n_observable": 26,
+   "n_columns": 55
+  },
+  "dc_motor/D/split_disjoint": {
+   "pass": true
+  },
+  "dc_motor/D/windows_within_trajectory": {
+   "pass": true
+  },
+  "dc_motor/D/sampling_grid": {
+   "pass": true
+  },
+  "dc_motor/D/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.1388888888888889
+  },
+  "dc_motor/D/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.25555555555555554,
+   "p": 1.1660754634291674e-103
+  },
+  "hvac/A/finite_states": {
+   "pass": true
+  },
+  "hvac/A/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "hvac/A/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "T_in": 0.0,
+    "W": 0.0
+   }
+  },
+  "hvac/A/access_policy": {
+   "pass": true,
+   "n_observable": 24,
+   "n_columns": 56
+  },
+  "hvac/A/split_disjoint": {
+   "pass": true
+  },
+  "hvac/A/windows_within_trajectory": {
+   "pass": true
+  },
+  "hvac/A/sampling_grid": {
+   "pass": true
+  },
+  "hvac/A/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.03503086419753086
+  },
+  "hvac/A/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.2517361111111111,
+   "p": 1.4766392360061935e-96
+  },
+  "hvac/B/finite_states": {
+   "pass": true
+  },
+  "hvac/B/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "hvac/B/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "T_in": 0.0,
+    "W": 0.0
+   }
+  },
+  "hvac/B/access_policy": {
+   "pass": true,
+   "n_observable": 24,
+   "n_columns": 56
+  },
+  "hvac/B/split_disjoint": {
+   "pass": true
+  },
+  "hvac/B/windows_within_trajectory": {
+   "pass": true
+  },
+  "hvac/B/sampling_grid": {
+   "pass": true
+  },
+  "hvac/B/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.025
+  },
+  "hvac/B/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.1527777777777778,
+   "p": 1.3661438235701913e-35
+  },
+  "hvac/B/ood_parameter_shift": {
+   "pass": true,
+   "mean_max_rel_id": 0.1520926566266827,
+   "mean_max_rel_ood": 0.38975089355310555,
+   "n_param_cols": 6
+  },
+  "hvac/C/finite_states": {
+   "pass": true
+  },
+  "hvac/C/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "hvac/C/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "T_in": 0.7466242283950617,
+    "W": 0.7439236111111112
+   }
+  },
+  "hvac/C/access_policy": {
+   "pass": true,
+   "n_observable": 24,
+   "n_columns": 56
+  },
+  "hvac/C/split_disjoint": {
+   "pass": true
+  },
+  "hvac/C/windows_within_trajectory": {
+   "pass": true
+  },
+  "hvac/C/sampling_grid": {
+   "pass": true
+  },
+  "hvac/C/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.02484567901234568
+  },
+  "hvac/C/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.0685763888888889,
+   "p": 1.7301926201550538e-07
+  },
+  "hvac/D/finite_states": {
+   "pass": true
+  },
+  "hvac/D/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "hvac/D/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "T_in": 0.0,
+    "W": 0.0
+   }
+  },
+  "hvac/D/access_policy": {
+   "pass": true,
+   "n_observable": 24,
+   "n_columns": 56
+  },
+  "hvac/D/split_disjoint": {
+   "pass": true
+  },
+  "hvac/D/windows_within_trajectory": {
+   "pass": true
+  },
+  "hvac/D/sampling_grid": {
+   "pass": true
+  },
+  "hvac/D/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.025
+  },
+  "hvac/D/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.26851851851851855,
+   "p": 5.728263988739995e-110
+  },
+  "thermal_process/A/finite_states": {
+   "pass": true
+  },
+  "thermal_process/A/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "thermal_process/A/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "T": 0.0,
+    "T_j": 0.0
+   }
+  },
+  "thermal_process/A/access_policy": {
+   "pass": true,
+   "n_observable": 22,
+   "n_columns": 48
+  },
+  "thermal_process/A/split_disjoint": {
+   "pass": true
+  },
+  "thermal_process/A/windows_within_trajectory": {
+   "pass": true
+  },
+  "thermal_process/A/sampling_grid": {
+   "pass": true
+  },
+  "thermal_process/A/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.05198019801980198
+  },
+  "thermal_process/A/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.19444444444444445,
+   "p": 1.684277148042114e-107
+  },
+  "thermal_process/B/finite_states": {
+   "pass": true
+  },
+  "thermal_process/B/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "thermal_process/B/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "T": 0.0,
+    "T_j": 0.0
+   }
+  },
+  "thermal_process/B/access_policy": {
+   "pass": true,
+   "n_observable": 22,
+   "n_columns": 48
+  },
+  "thermal_process/B/split_disjoint": {
+   "pass": true
+  },
+  "thermal_process/B/windows_within_trajectory": {
+   "pass": true
+  },
+  "thermal_process/B/sampling_grid": {
+   "pass": true
+  },
+  "thermal_process/B/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.032865786578657866
+  },
+  "thermal_process/B/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.10679012345679012,
+   "p": 1.4073887868885915e-32
+  },
+  "thermal_process/B/ood_parameter_shift": {
+   "pass": true,
+   "mean_max_rel_id": 0.1722897224097785,
+   "mean_max_rel_ood": 0.3475098744450478,
+   "n_param_cols": 4
+  },
+  "thermal_process/C/finite_states": {
+   "pass": true
+  },
+  "thermal_process/C/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "thermal_process/C/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "T": 0.7448559670781894,
+    "T_j": 0.7448045267489711
+   }
+  },
+  "thermal_process/C/access_policy": {
+   "pass": true,
+   "n_observable": 22,
+   "n_columns": 48
+  },
+  "thermal_process/C/split_disjoint": {
+   "pass": true
+  },
+  "thermal_process/C/windows_within_trajectory": {
+   "pass": true
+  },
+  "thermal_process/C/sampling_grid": {
+   "pass": true
+  },
+  "thermal_process/C/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.037541254125412545
+  },
+  "thermal_process/C/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.14382716049382716,
+   "p": 7.715130568103714e-59
+  },
+  "thermal_process/D/finite_states": {
+   "pass": true
+  },
+  "thermal_process/D/plausible_ranges": {
+   "pass": true,
+   "out_of_range": {}
+  },
+  "thermal_process/D/missing_mask_consistent": {
+   "pass": true,
+   "missing_rate": {
+    "T": 0.0,
+    "T_j": 0.0
+   }
+  },
+  "thermal_process/D/access_policy": {
+   "pass": true,
+   "n_observable": 22,
+   "n_columns": 48
+  },
+  "thermal_process/D/split_disjoint": {
+   "pass": true
+  },
+  "thermal_process/D/windows_within_trajectory": {
+   "pass": true
+  },
+  "thermal_process/D/sampling_grid": {
+   "pass": true
+  },
+  "thermal_process/D/event_prevalence_nonzero": {
+   "pass": true,
+   "prevalence": 0.04400440044004401
+  },
+  "thermal_process/D/shift_ks_monitored": {
+   "pass": true,
+   "informative": true,
+   "ks": 0.12006172839506173,
+   "p": 4.360805625427401e-41
+  },
+  "water_tank/reproducible_regeneration": {
+   "pass": true,
+   "trajectory": "water_tank-B-train-0"
+  },
+  "dc_motor/reproducible_regeneration": {
+   "pass": true,
+   "trajectory": "dc_motor-B-train-0"
+  },
+  "hvac/reproducible_regeneration": {
+   "pass": true,
+   "trajectory": "hvac-B-train-0"
+  },
+  "thermal_process/reproducible_regeneration": {
+   "pass": true,
+   "trajectory": "thermal_process-B-train-0"
+  }
+ }
+}

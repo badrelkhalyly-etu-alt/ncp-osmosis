@@ -1,0 +1,26 @@
+{
+ "cluster": {
+  "context": "docker-desktop",
+  "nodes": {
+   "desktop-control-plane": null,
+   "desktop-worker": "edge",
+   "desktop-worker2": "edge",
+   "desktop-worker3": "edge",
+   "desktop-worker4": "fog",
+   "desktop-worker5": "fog",
+   "desktop-worker6": null,
+   "desktop-worker7": null
+  },
+  "server_version": "v1.36.1"
+ },
+ "started": "2026-11-29 15:52:45",
+ "K1_deploy": {
+  "apply_to_ready_s": 1.0793612003326416,
+  "apply_to_announce_s": 2.7508487701416016,
+  "grant_to_first_accepted_s": 0.23659133911132812,
+  "pod": "app-tank1-786c7549cc-25t9b",
+  "node": "desktop-worker2",
+  "tier": "edge"
+ },
+ "finished": "2026-11-29 15:52:53"
+}

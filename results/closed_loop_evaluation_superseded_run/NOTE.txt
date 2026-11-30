@@ -1,0 +1,7 @@
+# SUPERSEDED — GATE 8 run v0 (interrupted, not to be used)
+
+This run was stopped by the experimenter after about 35 of 105 runs. A preliminary summary revealed an artefact in the orchestrator's `_apply`: placement changes were committed per object, sequentially. An object could therefore enter a node before another one had left it, which caused spurious capacity rejections (B07 averaged 42.7 commit failures per run).
+
+The orchestrator now commits each epoch's change as a single atomic multi-node transaction. All methods were re-run in `results/gate8/`.
+
+The files are kept for traceability only.

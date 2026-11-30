@@ -1,0 +1,165 @@
+# local-versus-remote control evaluation timing replication — results (generated; EXPLORATORY; separate from the historical negative decision)
+
+## Analysis A (local N = 20) — verdict under the unchanged 20 % criterion: **criterion not met**
+
+| controller | n | IAE | safety trips | critical time [s] | TV(u) | deadline misses | measured wall p95 [ms] | measured CPU p95 [ms] |
+|---|---|---|---|---|---|---|---|---|
+| C01 | 10 | 164.6 ± 55.7 | 0.0 ± 0.0 | 0.0 ± 0.0 | 72.2 ± 7.8 | 0 | 0.0 | 0.0 |
+| C03 | 10 | 118.3 ± 47.7 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.1 ± 2.7 | 0 | 24.4 | 25.0 |
+| C04/d0.02 | 10 | 98.7 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.1 ± 2.8 | 0 | 83.5 | 60.9 |
+| C04/d0.1 | 10 | 98.8 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.2 ± 2.8 | 0 | 83.7 | 59.4 |
+| C05/d0.02 | 10 | 98.8 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.1 ± 2.8 | 0 | 89.0 | 68.8 |
+| C05/d0.1 | 10 | 98.9 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.3 ± 2.8 | 0 | 90.1 | 68.8 |
+
+Best local: **C03** (means {'C01': 164.5907006105022, 'C03': 118.34327726763688}).
+
+| remote | vs | pairs | mean IAE reduction | range | sign | crit ok | trips ok | TV ok | criterion met (vs best local) |
+|---|---|---|---|---|---|---|---|---|---|
+| C04/d0.02 | C01 | 10 | 40.9 % | [33.7, 45.9] | 10/10 | True | True | True | – |
+| C04/d0.02 | C03 | 10 | 15.7 % | [6.0, 24.0] | 10/10 | True | True | True | False |
+| C04/d0.1 | C01 | 10 | 40.9 % | [33.6, 45.9] | 10/10 | True | True | True | – |
+| C04/d0.1 | C03 | 10 | 15.6 % | [5.9, 24.0] | 10/10 | True | True | True | False |
+| C05/d0.02 | C01 | 10 | 40.9 % | [33.7, 45.8] | 10/10 | True | True | True | – |
+| C05/d0.02 | C03 | 10 | 15.7 % | [5.8, 24.0] | 10/10 | True | True | True | False |
+| C05/d0.1 | C01 | 10 | 40.8 % | [33.6, 45.7] | 10/10 | True | True | True | – |
+| C05/d0.1 | C03 | 10 | 15.5 % | [5.6, 23.8] | 10/10 | True | True | True | False |
+
+## Analysis B (local N = 5) — verdict under the unchanged 20 % criterion: **criterion met**
+
+| controller | n | IAE | safety trips | critical time [s] | TV(u) | deadline misses | measured wall p95 [ms] | measured CPU p95 [ms] |
+|---|---|---|---|---|---|---|---|---|
+| C01 | 10 | 164.6 ± 55.7 | 0.0 ± 0.0 | 0.0 ± 0.0 | 72.2 ± 7.8 | 0 | 0.0 | 0.0 |
+| C03 | 10 | 163.7 ± 54.2 | 0.0 ± 0.0 | 0.0 ± 0.0 | 34.9 ± 15.9 | 0 | 10.5 | 15.6 |
+| C04/d0.02 | 10 | 98.8 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.2 ± 2.8 | 0 | 73.1 | 62.5 |
+| C04/d0.1 | 10 | 98.8 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.3 ± 2.8 | 0 | 73.3 | 62.5 |
+| C05/d0.02 | 10 | 98.8 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.2 ± 2.8 | 0 | 86.3 | 65.7 |
+| C05/d0.1 | 10 | 98.9 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.3 ± 2.8 | 0 | 85.8 | 62.5 |
+
+Best local: **C03** (means {'C01': 164.5907006105022, 'C03': 163.6707870322773}).
+
+| remote | vs | pairs | mean IAE reduction | range | sign | crit ok | trips ok | TV ok | criterion met (vs best local) |
+|---|---|---|---|---|---|---|---|---|---|
+| C04/d0.02 | C01 | 10 | 40.9 % | [33.7, 45.9] | 10/10 | True | True | True | – |
+| C04/d0.02 | C03 | 10 | 40.5 % | [30.7, 51.6] | 10/10 | True | True | True | True |
+| C04/d0.1 | C01 | 10 | 40.9 % | [33.6, 45.9] | 10/10 | True | True | True | – |
+| C04/d0.1 | C03 | 10 | 40.5 % | [30.7, 51.6] | 10/10 | True | True | True | True |
+| C05/d0.02 | C01 | 10 | 40.9 % | [33.7, 45.9] | 10/10 | True | True | True | – |
+| C05/d0.02 | C03 | 10 | 40.5 % | [30.7, 51.6] | 10/10 | True | True | True | True |
+| C05/d0.1 | C01 | 10 | 40.8 % | [33.6, 45.7] | 10/10 | True | True | True | – |
+| C05/d0.1 | C03 | 10 | 40.4 % | [30.7, 51.5] | 10/10 | True | True | True | True |
+
+## Analysis A_legacy (local N = 20) — verdict under the unchanged 20 % criterion: **criterion not met**
+
+| controller | n | IAE | safety trips | critical time [s] | TV(u) | deadline misses | measured wall p95 [ms] | measured CPU p95 [ms] |
+|---|---|---|---|---|---|---|---|---|
+| C01 | 10 | 164.6 ± 55.7 | 0.0 ± 0.0 | 0.0 ± 0.0 | 72.2 ± 7.8 | 0 | 0.0 | 0.0 |
+| C03 | 10 | 117.4 ± 47.6 | 0.0 ± 0.0 | 0.0 ± 0.0 | 23.8 ± 2.7 | 0 | 15.6 | 15.6 |
+| C04/d0.02 | 10 | 99.7 ± 39.2 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.6 ± 2.9 | 0 | 53.1 | 40.6 |
+| C04/d0.1 | 10 | 99.7 ± 39.2 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.6 ± 2.9 | 0 | 53.3 | 40.6 |
+| C05/d0.02 | 10 | 99.7 ± 39.2 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.6 ± 2.9 | 0 | 57.6 | 40.6 |
+| C05/d0.1 | 10 | 99.8 ± 39.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 24.6 ± 2.9 | 0 | 57.6 | 40.6 |
+
+Best local: **C03** (means {'C01': 164.5907006105022, 'C03': 117.40895201443391}).
+
+| remote | vs | pairs | mean IAE reduction | range | sign | crit ok | trips ok | TV ok | criterion met (vs best local) |
+|---|---|---|---|---|---|---|---|---|---|
+| C04/d0.02 | C01 | 10 | 40.3 % | [33.2, 45.8] | 10/10 | True | True | True | – |
+| C04/d0.02 | C03 | 10 | 14.1 % | [4.5, 22.7] | 10/10 | True | True | True | False |
+| C04/d0.1 | C01 | 10 | 40.3 % | [33.2, 45.8] | 10/10 | True | True | True | – |
+| C04/d0.1 | C03 | 10 | 14.1 % | [4.5, 22.7] | 10/10 | True | True | True | False |
+| C05/d0.02 | C01 | 10 | 40.3 % | [33.1, 45.7] | 10/10 | True | True | True | – |
+| C05/d0.02 | C03 | 10 | 14.0 % | [4.4, 22.6] | 10/10 | True | True | True | False |
+| C05/d0.1 | C01 | 10 | 40.3 % | [33.1, 45.6] | 10/10 | True | True | True | – |
+| C05/d0.1 | C03 | 10 | 13.9 % | [4.2, 22.6] | 10/10 | True | True | True | False |
+
+## Execution
+
+```
+{
+ "phases": {
+  "A": {
+   "planned": 60,
+   "completed": 60,
+   "skipped_budget": [],
+   "wall_s": 1112.2
+  },
+  "B": {
+   "planned": 50,
+   "completed": 50,
+   "skipped_budget": [],
+   "wall_s": 1059.4
+  },
+  "A_legacy": {
+   "planned": 50,
+   "completed": 50,
+   "skipped_budget": [],
+   "wall_s": 649.0
+  }
+ },
+ "calibration_B": {
+  "p95_wall_ms": {
+   "5": 7.8833250678144395,
+   "10": 13.65688502555713,
+   "20": 20.769904978806142,
+   "40": 39.65867499355227,
+   "60": 67.1180850593373
+  },
+  "N_B": 5
+ },
+ "cpu_load_samples": [
+  {
+   "tag": "start",
+   "t_s": 1.8,
+   "cpu_pct": 92
+  },
+  {
+   "tag": "after_A",
+   "t_s": 1118.5,
+   "cpu_pct": 86
+  },
+  {
+   "tag": "calibration_start",
+   "t_s": 1119.8,
+   "cpu_pct": 93
+  },
+  {
+   "tag": "calibration_N5",
+   "t_s": 1130.5,
+   "cpu_pct": 90
+  },
+  {
+   "tag": "calibration_N10",
+   "t_s": 1148.5,
+   "cpu_pct": 92
+  },
+  {
+   "tag": "calibration_N20",
+   "t_s": 1177.4,
+   "cpu_pct": 90
+  },
+  {
+   "tag": "calibration_N40",
+   "t_s": 1226.0,
+   "cpu_pct": 91
+  },
+  {
+   "tag": "calibration_N60",
+   "t_s": 1303.9,
+   "cpu_pct": 91
+  },
+  {
+   "tag": "after_B",
+   "t_s": 2364.8,
+   "cpu_pct": 87
+  },
+  {
+   "tag": "end",
+   "t_s": 3014.7,
+   "cpu_pct": 50
+  }
+ ],
+ "total_wall_s": 3014.7
+}
+```
+
+**Caveat (mandatory):** a deterministic p95 timing model does not represent the full distribution of execution-time variability.

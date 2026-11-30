@@ -1,0 +1,25 @@
+2713df8
+ M datasets/generated/full/dc_motor/A/metadata.json
+ M datasets/generated/full/dc_motor/B/metadata.json
+ M datasets/generated/full/dc_motor/C/metadata.json
+ M datasets/generated/full/dc_motor/D/metadata.json
+ M datasets/generated/full/split_manifest.json
+ M results/gate2_fix/dataset_validation_full.json
+ M results/gate2_fix_generation_motor_regen.log
+ M results/gate3/smoke/execution_log_hvac_AB.txt
+ M results/gate3/smoke/execution_log_hvac_CD.txt
+ M results/gate3/smoke/execution_log_thermal_process_AB.txt
+ M results/gate3/smoke/execution_log_thermal_process_CD.txt
+ M results/gate3/smoke/execution_log_water_tank_AB.txt
+ M results/gate3/smoke/execution_log_water_tank_CD.txt
+ M results/gate3/smoke/water_tank_B.json
+?? docs/gates/GATE_3_design_log.md
+?? results/gate3/full/
+?? results/gate3/smoke/hvac_A.json
+?? results/gate3/smoke/hvac_C.json
+?? results/gate3/smoke/thermal_process_B.json
+?? results/gate3/smoke/thermal_process_D.json
+?? results/gate3/smoke/water_tank_A.json
+?? results/gate3/smoke/water_tank_D.json
+?? scripts/make_release.py
+?? tests/test_pioP.py

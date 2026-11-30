@@ -1,0 +1,204 @@
+{
+ "v1": {
+  "P01": {
+   "unsafe_admissions": 9.0,
+   "over_restrictions": 92.0,
+   "missed_emergency": 1.0,
+   "false_emergency": 17.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.48779296875,
+   "remote": 0.5756835937499999
+  },
+  "P02": {
+   "unsafe_admissions": 4.0,
+   "over_restrictions": 28.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 8.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.7204101562499998,
+   "remote": 0.3724609375
+  },
+  "P03": {
+   "unsafe_admissions": 3.0,
+   "over_restrictions": 27.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 9.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.7417968749999999,
+   "remote": 0.35566406250000004
+  },
+  "P04": {
+   "unsafe_admissions": 1.0,
+   "over_restrictions": 29.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 8.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.7416015625,
+   "remote": 0.35546875000000006
+  },
+  "P05": {
+   "unsafe_admissions": 23.0,
+   "over_restrictions": 41.0,
+   "missed_emergency": 4.0,
+   "false_emergency": 6.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.530078125,
+   "remote": 0.5492187499999999
+  },
+  "P06": {
+   "unsafe_admissions": 22.0,
+   "over_restrictions": 51.0,
+   "missed_emergency": 4.0,
+   "false_emergency": 9.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.6103515624999999,
+   "remote": 0.47167968749999994
+  },
+  "P07": {
+   "unsafe_admissions": 5.0,
+   "over_restrictions": 73.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 28.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.6382812500000001,
+   "remote": 0.45146484374999996
+  },
+  "P08": {
+   "unsafe_admissions": 6.0,
+   "over_restrictions": 32.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 9.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.7141601562500002,
+   "remote": 0.37568359374999993
+  },
+  "P09": {
+   "unsafe_admissions": 20.0,
+   "over_restrictions": 57.0,
+   "missed_emergency": 4.0,
+   "false_emergency": 12.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.6419921875000001,
+   "remote": 0.43837890625
+  },
+  "P10": {
+   "unsafe_admissions": 19.0,
+   "over_restrictions": 228.0,
+   "missed_emergency": 4.0,
+   "false_emergency": 52.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.5974609375000001,
+   "remote": 0.46318359375
+  },
+  "P11": {
+   "unsafe_admissions": 22.0,
+   "over_restrictions": 45.0,
+   "missed_emergency": 3.0,
+   "false_emergency": 6.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.58662109375,
+   "remote": 0.5013671875000001
+  }
+ },
+ "v2": {
+  "P01": {
+   "unsafe_admissions": 18.0,
+   "over_restrictions": 140.0,
+   "missed_emergency": 1.0,
+   "false_emergency": 17.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.48632812500000006,
+   "remote": 0.5746093749999999
+  },
+  "P02": {
+   "unsafe_admissions": 5.0,
+   "over_restrictions": 40.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 8.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.7200195312499997,
+   "remote": 0.37207031249999994
+  },
+  "P03": {
+   "unsafe_admissions": 3.0,
+   "over_restrictions": 40.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 9.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.7413085937499999,
+   "remote": 0.355078125
+  },
+  "P04": {
+   "unsafe_admissions": 4.0,
+   "over_restrictions": 38.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 8.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.7413085937499999,
+   "remote": 0.35488281250000003
+  },
+  "P05": {
+   "unsafe_admissions": 30.0,
+   "over_restrictions": 77.0,
+   "missed_emergency": 4.0,
+   "false_emergency": 6.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.5289062499999999,
+   "remote": 0.5485351562499998
+  },
+  "P06": {
+   "unsafe_admissions": 28.0,
+   "over_restrictions": 80.0,
+   "missed_emergency": 4.0,
+   "false_emergency": 9.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.6091796874999998,
+   "remote": 0.4712890624999999
+  },
+  "P07": {
+   "unsafe_admissions": 10.0,
+   "over_restrictions": 95.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 28.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.6380859375000001,
+   "remote": 0.45068359375000006
+  },
+  "P08": {
+   "unsafe_admissions": 10.0,
+   "over_restrictions": 51.0,
+   "missed_emergency": 0.0,
+   "false_emergency": 9.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.7140625,
+   "remote": 0.3750976562499999
+  },
+  "P09": {
+   "unsafe_admissions": 25.0,
+   "over_restrictions": 79.0,
+   "missed_emergency": 4.0,
+   "false_emergency": 12.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.6411132812500001,
+   "remote": 0.43769531249999993
+  },
+  "P10": {
+   "unsafe_admissions": 21.0,
+   "over_restrictions": 324.0,
+   "missed_emergency": 4.0,
+   "false_emergency": 52.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.5973632812500002,
+   "remote": 0.4609375
+  },
+  "P11": {
+   "unsafe_admissions": 29.0,
+   "over_restrictions": 78.0,
+   "missed_emergency": 3.0,
+   "false_emergency": 6.0,
+   "n_agent_decisions": 10240.0,
+   "agree": 0.5857421875,
+   "remote": 0.50068359375
+  }
+ }
+}

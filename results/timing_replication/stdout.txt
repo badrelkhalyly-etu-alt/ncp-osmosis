@@ -1,0 +1,27 @@
+A {'planned': 60, 'completed': 60, 'skipped_budget': [], 'wall_s': 1112.2}
+calibration B {5: 7.8833250678144395, 10: 13.65688502555713, 20: 20.769904978806142, 40: 39.65867499355227, 60: 67.1180850593373} N_B = 5
+B {'planned': 50, 'completed': 50, 'skipped_budget': [], 'wall_s': 1059.4}
+A_legacy {'planned': 50, 'completed': 50, 'skipped_budget': [], 'wall_s': 649.0}
+{
+ "phases": {
+  "A": {
+   "planned": 60,
+   "completed": 60,
+   "skipped_budget": [],
+   "wall_s": 1112.2
+  },
+  "B": {
+   "planned": 50,
+   "completed": 50,
+   "skipped_budget": [],
+   "wall_s": 1059.4
+  },
+  "A_legacy": {
+   "planned": 50,
+   "completed": 50,
+   "skipped_budget": [],
+   "wall_s": 649.0
+  }
+ },
+ "total_wall_s": 3014.7
+}

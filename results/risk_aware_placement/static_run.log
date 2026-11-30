@@ -1,0 +1,62 @@
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+# GATE 3B E1 — static comparison (EXPLORATORY, random synthetic instances)
+
+gap = Phi/Phi* - 1 (Phi* from B09 exhaustive or B08 MILP). Inversions = swappable priority inversions.
+
+## exhaustive/N=4 (n = 100)
+
+| method | mean gap | p95 gap | max gap | optimal | inversions (mean / share>0) | critical Lt | migrations | energy | exch. | s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B01 | 0.0771 | 0.297 | 0.373 | 0.46 | 1.44 / 0.72 | 0.319 | 0.92 | 1.37 | 0.00 | 0.002 |
+| B02 | 0.0528 | 0.237 | 0.373 | 0.60 | 1.36 / 0.72 | 0.302 | 0.76 | 1.38 | 0.00 | 0.001 |
+| B03 | 0.0023 | 0.000 | 0.103 | 0.95 | 0.82 / 0.52 | 0.208 | 1.05 | 1.37 | 0.38 | 0.003 |
+| B06 | 0.5177 | 0.958 | 1.400 | 0.03 | 0.38 / 0.28 | 0.171 | 3.25 | 1.15 | 0.00 | 0.001 |
+| B07 | 0.5304 | 0.951 | 1.273 | 0.03 | 0.01 / 0.01 | 0.155 | 3.27 | 1.16 | 0.00 | 0.001 |
+| B08 | 0.0000 | 0.000 | 0.000 | 1.00 | 0.89 / 0.53 | 0.210 | 1.05 | 1.35 | 0.00 | 0.079 |
+| B09 | 0.0000 | 0.000 | 0.000 | 1.00 | 0.89 / 0.53 | 0.210 | 1.05 | 1.35 | 0.00 | 0.001 |
+
+Equilibrium classification (means per instance): unilateral-stable (GNE) 5.3, of which with a swappable inversion 3.9; exchange-stable 2.1; worst GNE gap 0.289; worst exchange-stable gap 0.097.
+
+Failure/no-advantage conditions: B03 Phi >= B07 Phi in 0.03 of instances; B03 critical latency > B07 in 0.57; B03 suboptimal in 0.05; exchanges individually rational 0/38, compensable 38/38.
+
+## exhaustive/N=5 (n = 100)
+
+| method | mean gap | p95 gap | max gap | optimal | inversions (mean / share>0) | critical Lt | migrations | energy | exch. | s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B01 | 0.0914 | 0.288 | 0.406 | 0.32 | 1.95 / 0.77 | 0.353 | 1.11 | 1.68 | 0.00 | 0.004 |
+| B02 | 0.0556 | 0.219 | 0.377 | 0.52 | 1.96 / 0.78 | 0.355 | 0.81 | 1.71 | 0.00 | 0.002 |
+| B03 | 0.0055 | 0.048 | 0.116 | 0.88 | 1.07 / 0.53 | 0.266 | 1.37 | 1.72 | 0.44 | 0.008 |
+| B06 | 0.5141 | 0.950 | 1.167 | 0.00 | 0.58 / 0.36 | 0.173 | 3.91 | 1.38 | 0.00 | 0.002 |
+| B07 | 0.4815 | 0.853 | 1.367 | 0.00 | 0.02 / 0.02 | 0.143 | 3.84 | 1.39 | 0.00 | 0.002 |
+| B08 | 0.0000 | 0.000 | 0.000 | 1.00 | 1.14 / 0.58 | 0.261 | 1.34 | 1.69 | 0.00 | 0.026 |
+| B09 | 0.0000 | 0.000 | 0.000 | 1.00 | 1.14 / 0.58 | 0.261 | 1.34 | 1.69 | 0.00 | 0.003 |
+
+Equilibrium classification (means per instance): unilateral-stable (GNE) 7.4, of which with a swappable inversion 5.7; exchange-stable 2.5; worst GNE gap 0.276; worst exchange-stable gap 0.082.
+
+Failure/no-advantage conditions: B03 Phi >= B07 Phi in 0.00 of instances; B03 critical latency > B07 in 0.70; B03 suboptimal in 0.12; exchanges individually rational 0/44, compensable 44/44.
+
+## exhaustive/N=6 (n = 100)
+
+| method | mean gap | p95 gap | max gap | optimal | inversions (mean / share>0) | critical Lt | migrations | energy | exch. | s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B01 | 0.0782 | 0.269 | 0.340 | 0.32 | 2.79 / 0.86 | 0.349 | 1.01 | 2.04 | 0.00 | 0.004 |
+| B02 | 0.0621 | 0.250 | 0.317 | 0.45 | 2.97 / 0.85 | 0.360 | 0.75 | 2.06 | 0.00 | 0.002 |
+| B03 | 0.0042 | 0.006 | 0.166 | 0.94 | 1.41 / 0.69 | 0.254 | 1.49 | 2.06 | 0.62 | 0.014 |
+| B06 | 0.4940 | 0.865 | 1.340 | 0.00 | 0.30 / 0.23 | 0.184 | 4.57 | 1.66 | 0.00 | 0.003 |
+| B07 | 0.5100 | 0.836 | 1.065 | 0.00 | 0.04 / 0.04 | 0.155 | 4.69 | 1.63 | 0.00 | 0.003 |
+| B08 | 0.0000 | 0.000 | 0.000 | 1.00 | 1.40 / 0.67 | 0.246 | 1.51 | 2.05 | 0.00 | 0.030 |
+| B09 | 0.0000 | 0.000 | 0.000 | 1.00 | 1.40 / 0.67 | 0.246 | 1.51 | 2.05 | 0.00 | 0.009 |
+
+Equilibrium classification (means per instance): unilateral-stable (GNE) 10.2, of which with a swappable inversion 8.8; exchange-stable 2.8; worst GNE gap 0.296; worst exchange-stable gap 0.098.
+
+Failure/no-advantage conditions: B03 Phi >= B07 Phi in 0.00 of instances; B03 critical latency > B07 in 0.81; B03 suboptimal in 0.06; exchanges individually rational 2/62, compensable 62/62.
+
+## exhaustive/N=7 (n = 100)
+
+| method | mean gap | p95 gap | max gap | optimal | inversions (mean / share>0) | critical Lt | migrations | energy | exch. | s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B01 | 0.0756 | 0.227 | 0.303 | 0.20 | 3.79 / 0.92 | 0.399 | 0.82 | 2.40 | 0.00 | 0.005 |
+| B02 | 0.0576 | 0.186 | 0.262 | 0.31 | 3.86 / 0.93 | 0.419 | 0.60 | 2.44 | 0.00 | 0.003 |
+| B03 | 0.0029 | 0.015 | 0.078 | 0.91 | 1.65 / 0.69 | 0.277 | 1.68 | 2.41 | 0.71 | 0.020 |
+| B06 | 0.5141 | 0.897 | 1.158 | 0.00 | 0.54 / 0.35 | 0.226 | 5.44 | 1.82 | 0.00 | 0.004 |
+total 39s

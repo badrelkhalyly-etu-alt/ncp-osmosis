@@ -1,0 +1,100 @@
+{
+ "protocol": "GATE_8D_TIMING_REPLICATION_PROTOCOL.md v1.0",
+ "started": "2026-11-30 07:37:40",
+ "cpu_load_samples": [
+  {
+   "tag": "start",
+   "t_s": 1.8,
+   "cpu_pct": 92
+  },
+  {
+   "tag": "after_A",
+   "t_s": 1118.5,
+   "cpu_pct": 86
+  },
+  {
+   "tag": "calibration_start",
+   "t_s": 1119.8,
+   "cpu_pct": 93
+  },
+  {
+   "tag": "calibration_N5",
+   "t_s": 1130.5,
+   "cpu_pct": 90
+  },
+  {
+   "tag": "calibration_N10",
+   "t_s": 1148.5,
+   "cpu_pct": 92
+  },
+  {
+   "tag": "calibration_N20",
+   "t_s": 1177.4,
+   "cpu_pct": 90
+  },
+  {
+   "tag": "calibration_N40",
+   "t_s": 1226.0,
+   "cpu_pct": 91
+  },
+  {
+   "tag": "calibration_N60",
+   "t_s": 1303.9,
+   "cpu_pct": 91
+  },
+  {
+   "tag": "after_B",
+   "t_s": 2364.8,
+   "cpu_pct": 87
+  },
+  {
+   "tag": "end",
+   "t_s": 3014.7,
+   "cpu_pct": 50
+  }
+ ],
+ "phases": {
+  "A": {
+   "planned": 60,
+   "completed": 60,
+   "skipped_budget": [],
+   "wall_s": 1112.2
+  },
+  "B": {
+   "planned": 50,
+   "completed": 50,
+   "skipped_budget": [],
+   "wall_s": 1059.4
+  },
+  "A_legacy": {
+   "planned": 50,
+   "completed": 50,
+   "skipped_budget": [],
+   "wall_s": 649.0
+  }
+ },
+ "calibration_A": {
+  "source": "results/gate8d/tuning.json (original v1.1 calibration)",
+  "p95_ms": {
+   "5": 1.2756649404764175,
+   "10": 3.3284499717410654,
+   "20": 9.741030004806815,
+   "40": 21.550555014982812,
+   "60": 33.967395074432716
+  },
+  "local_N": 20
+ },
+ "calibration_B": {
+  "p95_wall_ms": {
+   "5": 7.8833250678144395,
+   "10": 13.65688502555713,
+   "20": 20.769904978806142,
+   "40": 39.65867499355227,
+   "60": 67.1180850593373
+  },
+  "N_B": 5
+ },
+ "finished": "2026-11-30 08:27:54",
+ "total_wall_s": 3014.7,
+ "cap_s": 3600.0
+}

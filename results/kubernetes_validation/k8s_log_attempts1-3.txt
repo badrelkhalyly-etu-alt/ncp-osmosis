@@ -1,0 +1,13 @@
+16:00:29 K5 replicas=2: restored 3.66s
+16:00:35 K5 replicas=2: restored 3.63s
+16:00:41 K5 replicas=2: restored 3.45s
+16:00:47 K5 replicas=2: restored 3.44s
+16:00:53 K5 replicas=2: restored 3.83s
+16:01:00 K5 replicas=1: restored 3.46s
+16:01:06 K5 replicas=1: restored 3.85s
+16:01:13 K5 replicas=1: restored 4.08s
+16:01:19 K5 replicas=1: restored 4.06s
+16:01:25 K5 replicas=1: restored 3.66s
+16:02:02 K6 vf1 ledger loss: reconciled after 33.27s ok=True
+16:02:37 K6 vf1 ledger loss: reconciled after 33.23s ok=True
+16:02:41 K6 vf1 ledger loss: reconciled after 2.01s ok=True

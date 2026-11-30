@@ -1,0 +1,249 @@
+{
+ "cluster": {
+  "context": "docker-desktop",
+  "nodes": {
+   "desktop-control-plane": null,
+   "desktop-worker": "edge",
+   "desktop-worker2": "edge",
+   "desktop-worker3": "edge",
+   "desktop-worker4": "fog",
+   "desktop-worker5": "fog",
+   "desktop-worker6": null,
+   "desktop-worker7": null
+  },
+  "server_version": "v1.36.1"
+ },
+ "started": "2026-11-29 19:32:15",
+ "K1_deploy": {
+  "apply_to_ready_s": 1.2283198833465576,
+  "apply_to_announce_s": 4.068881988525391,
+  "grant_to_first_accepted_s": 0.25193357467651367,
+  "pod": "app-tank1-786c7549cc-rckfd",
+  "node": "desktop-worker2",
+  "tier": "edge"
+ },
+ "K2_incluster_2pc": {
+  "probe_node": "desktop-worker6",
+  "failures": 0,
+  "per_node": {
+   "ve1": {
+    "read_ms_median": 89.01731549849501,
+    "read_ms_p95": 93.45195009664167,
+    "tx2pc_ms_median": 183.76436549806385,
+    "tx2pc_ms_p95": 188.34989869938,
+    "n": 40
+   },
+   "ve2": {
+    "read_ms_median": 88.08863600279437,
+    "read_ms_p95": 92.22399109967226,
+    "tx2pc_ms_median": 180.43006849984522,
+    "tx2pc_ms_p95": 188.0516011537111,
+    "n": 40
+   },
+   "vf1": {
+    "read_ms_median": 205.16440200299257,
+    "read_ms_p95": 222.8468162509671,
+    "tx2pc_ms_median": 394.3935450006393,
+    "tx2pc_ms_p95": 428.3659551987512,
+    "n": 40
+   }
+  }
+ },
+ "K3_host_2pc_portforward": {
+  "ve1": {
+   "tx2pc_ms_median": 152.94304996496066,
+   "tx2pc_ms_p95": 182.12990001775324
+  },
+  "vf1": {
+   "tx2pc_ms_median": 381.07389997458085,
+   "tx2pc_ms_p95": 424.61779494187795
+  }
+ },
+ "K4_relocation": [
+  {
+   "to_tier": "fog",
+   "node": "desktop-worker5",
+   "node_tier": "fog",
+   "patch_to_new_announce_s": 3.924773931503296,
+   "grant_to_first_accepted_s": 0.1618645191192627,
+   "control_gap_s": 4.087636232376099,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 19,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "edge",
+   "node": "desktop-worker2",
+   "node_tier": "edge",
+   "patch_to_new_announce_s": 3.5550551414489746,
+   "grant_to_first_accepted_s": 0.1671919822692871,
+   "control_gap_s": 3.723047971725464,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 18,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "fog",
+   "node": "desktop-worker5",
+   "node_tier": "fog",
+   "patch_to_new_announce_s": 3.667292356491089,
+   "grant_to_first_accepted_s": 0.08947944641113281,
+   "control_gap_s": 3.757585287094116,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 18,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "edge",
+   "node": "desktop-worker2",
+   "node_tier": "edge",
+   "patch_to_new_announce_s": 3.6973965167999268,
+   "grant_to_first_accepted_s": 0.07945489883422852,
+   "control_gap_s": 3.777540922164917,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 18,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "fog",
+   "node": "desktop-worker5",
+   "node_tier": "fog",
+   "patch_to_new_announce_s": 4.018868684768677,
+   "grant_to_first_accepted_s": 0.19353938102722168,
+   "control_gap_s": 4.214256525039673,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 20,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "edge",
+   "node": "desktop-worker2",
+   "node_tier": "edge",
+   "patch_to_new_announce_s": 3.5847995281219482,
+   "grant_to_first_accepted_s": 0.16878914833068848,
+   "control_gap_s": 3.7543108463287354,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 18,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "fog",
+   "node": "desktop-worker5",
+   "node_tier": "fog",
+   "patch_to_new_announce_s": 3.395599126815796,
+   "grant_to_first_accepted_s": 0.16429591178894043,
+   "control_gap_s": 3.5607006549835205,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 17,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "edge",
+   "node": "desktop-worker2",
+   "node_tier": "edge",
+   "patch_to_new_announce_s": 3.3591418266296387,
+   "grant_to_first_accepted_s": 0.20287537574768066,
+   "control_gap_s": 3.562680244445801,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 17,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "fog",
+   "node": "desktop-worker5",
+   "node_tier": "fog",
+   "patch_to_new_announce_s": 3.352147340774536,
+   "grant_to_first_accepted_s": 0.19133377075195312,
+   "control_gap_s": 3.5441925525665283,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 17,
+   "fallback_steps_during": 1
+  },
+  {
+   "to_tier": "edge",
+   "node": "desktop-worker2",
+   "node_tier": "edge",
+   "patch_to_new_announce_s": 3.660616159439087,
+   "grant_to_first_accepted_s": 0.23684072494506836,
+   "control_gap_s": 3.8980743885040283,
+   "old_accepted_after_grant": 0,
+   "local_steps_during": 18,
+   "fallback_steps_during": 1
+  }
+ ],
+ "K5_failover_replicas2": [
+  {
+   "replicas": 2,
+   "detect_s": 3.749715805053711,
+   "kill_to_control_restored_s": 3.8579554557800293,
+   "local_or_fallback_steps": 5,
+   "killed_pod_accepted_after_regrant": 0
+  },
+  {
+   "replicas": 2,
+   "detect_s": 3.532802104949951,
+   "kill_to_control_restored_s": 3.643056631088257,
+   "local_or_fallback_steps": 4,
+   "killed_pod_accepted_after_regrant": 0
+  },
+  {
+   "replicas": 2,
+   "detect_s": 3.680997371673584,
+   "kill_to_control_restored_s": 3.8099939823150635,
+   "local_or_fallback_steps": 4,
+   "killed_pod_accepted_after_regrant": 0
+  },
+  {
+   "replicas": 2,
+   "detect_s": 3.618654727935791,
+   "kill_to_control_restored_s": 3.675304651260376,
+   "local_or_fallback_steps": 4,
+   "killed_pod_accepted_after_regrant": 0
+  },
+  {
+   "replicas": 2,
+   "detect_s": 3.4907634258270264,
+   "kill_to_control_restored_s": 3.606262445449829,
+   "local_or_fallback_steps": 4,
+   "killed_pod_accepted_after_regrant": 0
+  }
+ ],
+ "K5_failover_replicas1": [
+  {
+   "replicas": 1,
+   "detect_s": 3.7656099796295166,
+   "kill_to_control_restored_s": 4.253044366836548,
+   "local_or_fallback_steps": 7,
+   "killed_pod_accepted_after_regrant": 0
+  },
+  {
+   "replicas": 1,
+   "detect_s": 3.6425468921661377,
+   "kill_to_control_restored_s": 4.076034307479858,
+   "local_or_fallback_steps": 6,
+   "killed_pod_accepted_after_regrant": 0
+  },
+  {
+   "replicas": 1,
+   "detect_s": 3.3339972496032715,
+   "kill_to_control_restored_s": 3.642353057861328,
+   "local_or_fallback_steps": 4,
+   "killed_pod_accepted_after_regrant": 0
+  },
+  {
+   "replicas": 1,
+   "detect_s": 3.687277317047119,
+   "kill_to_control_restored_s": 4.053223609924316,
+   "local_or_fallback_steps": 6,
+   "killed_pod_accepted_after_regrant": 0
+  },
+  {
+   "replicas": 1,
+   "detect_s": 3.6189751625061035,
+   "kill_to_control_restored_s": 4.019587278366089,
+   "local_or_fallback_steps": 6,
+   "killed_pod_accepted_after_regrant": 0
+  }
+ ],
+ "finished": "2026-11-29 19:36:41"
+}

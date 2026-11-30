@@ -1,0 +1,140 @@
+{
+ "config": {
+  "objects": "(('tank1', 'water_tank'), ('tank2', 'water_tank'), ('motor1', 'dc_motor'), ('motor2', 'dc_motor'), ('proc1', 'thermal_process'), ('proc2', 'thermal_process'))",
+  "regime": "B",
+  "dist_mult": 2.0,
+  "duration": 600.0,
+  "dt": 0.05,
+  "t_epoch": 20.0,
+  "method": "static_vf",
+  "distributed": false,
+  "predictor": "P04",
+  "seed": 1,
+  "nodes": "(NodeSpec(node_id='ve1', tier='VE', rtt=0.02, capacity=(2.0, 2.5, 1.2), t_mig=3.0), NodeSpec(node_id='ve2', tier='VE', rtt=0.02, capacity=(2.0, 2.5, 1.2), t_mig=3.0), NodeSpec(node_id='vf1', tier='VF', rtt=0.25, capacity=(12.0, 16.0, 8.0), t_mig=10.0))",
+  "base_delay": 0.002,
+  "max_forecast_age": 30.0,
+  "r3": "R3Config(z=1.0, rho=0.0, h_max=0.5, rounds=10)",
+  "node_failure": "('vf1', 240.0)",
+  "piop": "PIOPConfig(alpha=0.4, beta=0.2, gamma=0.2, delta=0.2, kappa=0.5, combine='additive')"
+ },
+ "wall_seconds": 40.320118300034665,
+ "bus": {
+  "published": 33362,
+  "delivered": 34220,
+  "lost": 0,
+  "duplicated": 0,
+  "bytes": 25426026
+ },
+ "tier_share": {
+  "PE": 0.7931034482758621,
+  "VE": 0.0,
+  "VF": 0.20689655172413793
+ },
+ "epochs": 29,
+ "migrations": 4,
+ "emergency_fallbacks": 0,
+ "commit_failures": 0,
+ "exchanges": 0,
+ "violations_steps": 103,
+ "node_failures": 1,
+ "decision_ms_median": 0.6127000087872148,
+ "objects": {
+  "tank1": {
+   "system": "water_tank",
+   "fallback_steps": 0,
+   "safety_trips": 46,
+   "remote_steps": 210,
+   "local_steps": 390,
+   "energy_j": 62.10537799999942,
+   "violations": {
+    "h": false
+   },
+   "cmd_validation": {
+    "accepted": 210
+   },
+   "forecasts": 291,
+   "forecast_ms_median": 1.472200034186244
+  },
+  "tank2": {
+   "system": "water_tank",
+   "fallback_steps": 0,
+   "safety_trips": 157,
+   "remote_steps": 210,
+   "local_steps": 390,
+   "energy_j": 62.10473679999952,
+   "violations": {
+    "h": false
+   },
+   "cmd_validation": {
+    "accepted": 210
+   },
+   "forecasts": 291,
+   "forecast_ms_median": 0.9743999689817429
+  },
+  "motor1": {
+   "system": "dc_motor",
+   "fallback_steps": 0,
+   "safety_trips": 7371,
+   "remote_steps": 0,
+   "local_steps": 12000,
+   "energy_j": 72.9991833999984,
+   "violations": {
+    "T_w": false,
+    "i": false
+   },
+   "cmd_validation": {},
+   "forecasts": 591,
+   "forecast_ms_median": 1.240300014615059
+  },
+  "motor2": {
+   "system": "dc_motor",
+   "fallback_steps": 0,
+   "safety_trips": 3627,
+   "remote_steps": 0,
+   "local_steps": 12000,
+   "energy_j": 72.9960777999992,
+   "violations": {
+    "T_w": false,
+    "i": false
+   },
+   "cmd_validation": {},
+   "forecasts": 591,
+   "forecast_ms_median": 0.9627999970689416
+  },
+  "proc1": {
+   "system": "thermal_process",
+   "fallback_steps": 0,
+   "safety_trips": 0,
+   "remote_steps": 26,
+   "local_steps": 94,
+   "energy_j": 61.14167019999996,
+   "violations": {
+    "T": false
+   },
+   "cmd_validation": {
+    "accepted": 26
+   },
+   "forecasts": 51,
+   "forecast_ms_median": 0.9086000500246882
+  },
+  "proc2": {
+   "system": "thermal_process",
+   "fallback_steps": 0,
+   "safety_trips": 0,
+   "remote_steps": 26,
+   "local_steps": 94,
+   "energy_j": 61.14168839999996,
+   "violations": {
+    "T": false
+   },
+   "cmd_validation": {
+    "accepted": 26
+   },
+   "forecasts": 51,
+   "forecast_ms_median": 0.9073999244719744
+  }
+ },
+ "scenario": "node_failure",
+ "method": "static_vf",
+ "seed": 1
+}

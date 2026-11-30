@@ -1,0 +1,26 @@
+15:56:03 K1 {'apply_to_ready_s': 0.990687370300293, 'apply_to_announce_s': 2.6580467224121094, 'grant_to_first_accepted_s': 0.08904671669006348, 'pod': 'app-tank1-786c7549cc-hdk9d', 'node': 'desktop-worker', 'tier': 'edge'}
+15:57:40 K2 {'ve1': {'read_ms_median': 88.34212350120652, 'read_ms_p95': 95.80187419560389, 'tx2pc_ms_median': 183.89468849636614, 'tx2pc_ms_p95': 188.06561994642834, 'n': 40}, 've2': {'read_ms_median': 88.39535699735279, 'read_ms_p95': 95.05572270099947, 'tx2pc_ms_median': 181.06725300094695, 'tx2pc_ms_p95': 188.06215464574052, 'n': 40}, 'vf1': {'read_ms_median': 200.7256545002747, 'read_ms_p95': 219.6815082024841, 'tx2pc_ms_median': 400.606669998524, 'tx2pc_ms_p95': 429.8589554495265, 'n': 40}}
+15:58:12 K3 {'ve1': {'tx2pc_ms_median': 150.86455002892762, 'tx2pc_ms_p95': 181.22603492229246}, 'vf1': {'tx2pc_ms_median': 382.5944500276819, 'tx2pc_ms_p95': 413.0992400110699}}
+15:58:16 K4 relocation -> fog: gap 2.29s node desktop-worker5
+15:58:18 K4 relocation -> edge: gap 0.21s node desktop-worker5
+15:58:20 K4 relocation -> fog: gap 0.41s node desktop-worker
+15:58:22 K4 relocation -> edge: gap 0.19s node desktop-worker
+15:58:24 K4 relocation -> fog: gap 0.18s node desktop-worker4
+15:58:26 K4 relocation -> edge: gap 0.35s node desktop-worker3
+15:58:28 K4 relocation -> fog: gap 0.27s node desktop-worker5
+15:58:30 K4 relocation -> edge: gap 0.40s node desktop-worker
+15:58:32 K4 relocation -> fog: gap 0.32s node desktop-worker4
+15:58:34 K4 relocation -> edge: gap 0.27s node desktop-worker3
+Traceback (most recent call last):
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 349, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 333, in main
+    res["K5_failover_replicas2"] = k5_failover(h, 2)
+                                   ~~~~~~~~~~~^^^^^^
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 234, in k5_failover
+    h.wait(lambda: h.first_accept_from(owner, time.time() - 0.5), timeout=30)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\badre\Documents\PINN for IoT\ncp-osmosis\scripts\gate7fix_k8s.py", line 126, in wait
+    raise TimeoutError
+TimeoutError

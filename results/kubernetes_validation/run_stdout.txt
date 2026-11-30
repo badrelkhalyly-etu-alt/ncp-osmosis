@@ -1,0 +1,27 @@
+19:39:28 K1 {'apply_to_ready_s': 1.184133529663086, 'apply_to_announce_s': 3.842832326889038, 'grant_to_first_accepted_s': 0.26137590408325195, 'pod': 'app-tank1-786c7549cc-gzdhn', 'node': 'desktop-worker3', 'tier': 'edge'}
+19:41:06 K2 {'ve1': {'read_ms_median': 90.23501350020524, 'read_ms_p95': 94.10811939778796, 'tx2pc_ms_median': 181.0655674962618, 'tx2pc_ms_p95': 185.26247835325194, 'n': 40}, 've2': {'read_ms_median': 89.71827200366533, 'read_ms_p95': 92.16661420250603, 'tx2pc_ms_median': 180.53495099957217, 'tx2pc_ms_p95': 189.28527684729488, 'n': 40}, 'vf1': {'read_ms_median': 198.69652749912348, 'read_ms_p95': 220.95625010115327, 'tx2pc_ms_median': 402.452970000013, 'tx2pc_ms_p95': 433.73543299785524, 'n': 40}}
+19:41:38 K3 {'ve1': {'tx2pc_ms_median': 148.87224999256432, 'tx2pc_ms_p95': 176.46849001175724}, 'vf1': {'tx2pc_ms_median': 379.21855004969984, 'tx2pc_ms_p95': 409.9014950625133}}
+19:41:43 K4 relocation -> fog: gap 3.95s node desktop-worker5
+19:41:48 K4 relocation -> edge: gap 3.59s node desktop-worker3
+19:41:54 K4 relocation -> fog: gap 3.93s node desktop-worker5
+19:41:59 K4 relocation -> edge: gap 3.81s node desktop-worker3
+19:42:04 K4 relocation -> fog: gap 3.71s node desktop-worker5
+19:42:10 K4 relocation -> edge: gap 4.05s node desktop-worker3
+19:42:15 K4 relocation -> fog: gap 3.56s node desktop-worker5
+19:42:20 K4 relocation -> edge: gap 4.04s node desktop-worker3
+19:42:26 K4 relocation -> fog: gap 3.60s node desktop-worker5
+19:42:31 K4 relocation -> edge: gap 3.75s node desktop-worker3
+19:42:36 K5 replicas=2: restored 1.81s
+19:42:41 K5 replicas=2: restored 1.42s
+19:42:48 K5 replicas=2: restored 1.61s
+19:42:54 K5 replicas=2: restored 1.82s
+19:42:59 K5 replicas=2: restored 1.64s
+19:43:07 K5 replicas=1: restored 3.62s
+19:43:14 K5 replicas=1: restored 4.54s
+19:43:21 K5 replicas=1: restored 3.65s
+19:43:27 K5 replicas=1: restored 3.63s
+19:43:33 K5 replicas=1: restored 3.81s
+19:43:41 K6 vf1 ledger loss: reconciled after 4.20s ok=True
+19:43:47 K6 vf1 ledger loss: reconciled after 4.18s ok=True
+19:43:53 K6 vf1 ledger loss: reconciled after 4.19s ok=True
+19:44:01 K7 {'drained_node': 'desktop-worker3', 'pods_on_node': ['app-tank1-786c7549cc-2wbkm'], 'drain_rc': 0, 'drain_s': 2.3420727252960205, 'drain_to_control_restored_s': 3.8068337440490723, 'new_node': 'desktop-worker', 'new_node_tier': 'edge', 'uncordoned': True}

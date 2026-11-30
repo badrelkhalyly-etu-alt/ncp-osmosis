@@ -1,0 +1,94 @@
+# local-versus-remote control evaluation timing audit — generated tables (POST-HOC, read-only)
+
+## 1. Horizon selection (calibration, tuning seed 100, sigma_edge = 0 run, host measured)
+
+| system | N | p95 solve [ms] | sigma*p95 [ms] | budget 0.5*Tc [ms] | margin | feasible |
+|---|---|---|---|---|---|---|
+| water_tank | 5 | 1.28 | 64 | 500 | +87.2 % | yes |
+| water_tank | 10 | 3.33 | 166 | 500 | +66.7 % | yes |
+| water_tank | 20 | 9.74 | 487 | 500 | +2.6 % | yes |
+| water_tank | 40 | 21.55 | 1078 | 500 | -115.5 % | no |
+| water_tank | 60 | 33.97 | 1698 | 500 | -239.7 % | no |
+| water_tank | **selected N = 20** | per-call miss threshold = budget/sigma = 10 ms | | | | |
+| hvac | 6 | 3.25 | 163 | 150000 | +99.9 % | yes |
+| hvac | 12 | 4.05 | 202 | 150000 | +99.9 % | yes |
+| hvac | 24 | 7.12 | 356 | 150000 | +99.8 % | yes |
+| hvac | 48 | 9.39 | 469 | 150000 | +99.7 % | yes |
+| hvac | 96 | 25.40 | 1270 | 150000 | +99.2 % | yes |
+| hvac | 144 | 59.70 | 2985 | 150000 | +98.0 % | yes |
+| hvac | **selected N = 144** | per-call miss threshold = budget/sigma = 3e+03 ms | | | | |
+
+## 2. C03 (local MPC) deadline misses per run — enforcement uses the MEASURED per-call solve time x sigma
+
+| run | decisions | deadline misses | miss % | local median [ms] | local p95 [ms] | local max [ms] | IAE / comfort |
+|---|---|---|---|---|---|---|---|
+| hvac__disturbed__C03__local__s0 | 2880 | 0 | 0.0 | 32.14 | 47.10 | 71.83 | 0.7563 |
+| hvac__disturbed__C03__local__s1 | 2880 | 0 | 0.0 | 33.73 | 51.73 | 76.28 | 0.8103 |
+| hvac__disturbed__C03__local__s2 | 2880 | 0 | 0.0 | 32.98 | 55.43 | 86.34 | 0.581 |
+| hvac__disturbed__C03__local__s3 | 2880 | 0 | 0.0 | 33.00 | 54.80 | 81.15 | 0.7925 |
+| hvac__disturbed__C03__local__s4 | 2880 | 0 | 0.0 | 32.13 | 50.73 | 82.40 | 0.4839 |
+| hvac__disturbed__C03__miss0.3__s0 | 2880 | 0 | 0.0 | 31.68 | 51.79 | 83.13 | 0.8086 |
+| hvac__disturbed__C03__miss0.3__s1 | 2880 | 0 | 0.0 | 33.01 | 53.78 | 88.76 | 0.9538 |
+| hvac__disturbed__C03__miss0.3__s2 | 2880 | 0 | 0.0 | 33.18 | 53.21 | 82.77 | 0.5916 |
+| hvac__disturbed__C03__miss0.3__s3 | 2880 | 0 | 0.0 | 34.09 | 54.10 | 88.52 | 0.8825 |
+| hvac__disturbed__C03__miss0.3__s4 | 2880 | 0 | 0.0 | 32.24 | 49.42 | 68.51 | 0.4426 |
+| hvac__disturbed__C03__outage__s0 | 2880 | 0 | 0.0 | 33.15 | 47.83 | 66.00 | 0.7563 |
+| hvac__disturbed__C03__outage__s1 | 2880 | 0 | 0.0 | 32.54 | 50.09 | 82.02 | 0.8103 |
+| hvac__disturbed__C03__outage__s2 | 2880 | 0 | 0.0 | 32.00 | 50.36 | 85.06 | 0.581 |
+| hvac__disturbed__C03__outage__s3 | 2880 | 0 | 0.0 | 33.67 | 50.33 | 66.23 | 0.7925 |
+| hvac__disturbed__C03__outage__s4 | 2880 | 0 | 0.0 | 32.87 | 56.98 | 80.21 | 0.4839 |
+| hvac__nominal__C03__local__s0 | 2880 | 0 | 0.0 | 57.86 | 83.27 | 107.90 | 0.4158 |
+| hvac__nominal__C03__local__s1 | 2880 | 0 | 0.0 | 72.38 | 96.91 | 138.11 | 0.4224 |
+| hvac__nominal__C03__local__s2 | 2880 | 0 | 0.0 | 53.79 | 77.42 | 112.99 | 0.4485 |
+| hvac__nominal__C03__local__s3 | 2880 | 0 | 0.0 | 54.29 | 78.51 | 131.02 | 0.4387 |
+| hvac__nominal__C03__local__s4 | 2880 | 0 | 0.0 | 30.06 | 49.60 | 80.12 | 0.4309 |
+| water_tank__disturbed__C03__local__s0 | 1800 | 1188 | 66.0 | 11.56 | 20.91 | 39.69 | 216.9 |
+| water_tank__disturbed__C03__local__s1 | 1800 | 540 | 30.0 | 8.21 | 14.26 | 24.55 | 56.15 |
+| water_tank__disturbed__C03__local__s2 | 1800 | 603 | 33.5 | 8.40 | 16.04 | 109.31 | 170.1 |
+| water_tank__disturbed__C03__local__s3 | 1800 | 1327 | 73.7 | 15.00 | 36.36 | 143.83 | 272.6 |
+| water_tank__disturbed__C03__local__s4 | 1800 | 1235 | 68.6 | 12.05 | 27.30 | 85.76 | 105.3 |
+| water_tank__disturbed__C03__miss0.3__s0 | 1800 | 758 | 42.1 | 9.21 | 16.01 | 25.99 | 213.6 |
+| water_tank__disturbed__C03__miss0.3__s1 | 1800 | 625 | 34.7 | 8.41 | 14.89 | 24.55 | 59.62 |
+| water_tank__disturbed__C03__miss0.3__s2 | 1800 | 555 | 30.8 | 8.18 | 15.10 | 37.05 | 170.2 |
+| water_tank__disturbed__C03__miss0.3__s3 | 1800 | 519 | 28.8 | 8.13 | 14.26 | 27.81 | 252.2 |
+| water_tank__disturbed__C03__miss0.3__s4 | 1800 | 1153 | 64.1 | 11.34 | 20.03 | 35.84 | 104.4 |
+| water_tank__disturbed__C03__outage__s0 | 1800 | 830 | 46.1 | 9.63 | 17.93 | 42.31 | 211.1 |
+| water_tank__disturbed__C03__outage__s1 | 1800 | 579 | 32.2 | 8.27 | 15.44 | 33.17 | 58.22 |
+| water_tank__disturbed__C03__outage__s2 | 1800 | 595 | 33.1 | 8.37 | 15.10 | 23.98 | 166.2 |
+| water_tank__disturbed__C03__outage__s3 | 1800 | 622 | 34.6 | 8.35 | 15.54 | 34.85 | 245.5 |
+| water_tank__disturbed__C03__outage__s4 | 1800 | 560 | 31.1 | 8.12 | 15.37 | 35.49 | 97.25 |
+| water_tank__nominal__C03__local__s0 | 1800 | 492 | 27.3 | 7.30 | 14.62 | 34.66 | 51.78 |
+| water_tank__nominal__C03__local__s1 | 1800 | 82 | 4.6 | 5.26 | 9.66 | 24.12 | 51.82 |
+| water_tank__nominal__C03__local__s2 | 1800 | 60 | 3.3 | 4.38 | 8.12 | 24.77 | 52.21 |
+| water_tank__nominal__C03__local__s3 | 1800 | 132 | 7.3 | 4.62 | 11.40 | 26.46 | 51.72 |
+| water_tank__nominal__C03__local__s4 | 1800 | 926 | 51.4 | 10.16 | 17.68 | 34.44 | 56.77 |
+
+Tank, disturbed, C03 (5 seeds): **4893 / 9000 decisions were deadline misses (54.4 %)**; Pearson r(misses, IAE) across the 5 seeds = 0.61 (n = 5, descriptive only).
+
+## 3. Remote timing (C04/C05): measured per-call solve time added to message latency, NOT scaled
+
+| setting | remote median [ms] | remote p95 [ms] | remote max [ms] | share of max_cmd_age (3 s) at p95 |
+|---|---|---|---|---|
+| C04/d0.02_p0.0 | 35.3 | 79.2 | 195.9 | 2.6 % |
+| C04/d0.1_p0.0 | 37.8 | 77.4 | 253.8 | 2.6 % |
+| C05/d0.02_p0.0 | 42.3 | 83.6 | 220.5 | 2.8 % |
+| C05/d0.1_p0.0 | 37.2 | 69.4 | 217.7 | 2.3 % |
+
+## 4. Sensitivity: pre-specified criterion met metric with and without evaluation seed 0
+
+| system | comparison | seeds | mean reduction | per-seed | sign-consistent |
+|---|---|---|---|---|---|
+| tank (IAE) | C04 d=0.1 vs C03 | 0-4 | 13.7 % | 14.2, 10.0, 12.9, 12.7, 18.7 | 5/5 |
+| tank (IAE) | C04 d=0.1 vs C01 | 0-4 | 29.4 % | 24.7, 44.7, 31.7, 11.9, 34.0 | 5/5 |
+| tank (IAE) | C05 d=0.1 vs C03 | 0-4 | 13.6 % | 14.2, 9.8, 12.9, 12.6, 18.6 | 5/5 |
+| tank (IAE) | C05 d=0.1 vs C01 | 0-4 | 29.4 % | 24.7, 44.6, 31.7, 11.9, 34.0 | 5/5 |
+| hvac (energy) | C04 d=5 vs C03 | 0-4 | -0.11 % | comfort change +0.012 K·h/day | 0/5 |
+| hvac (energy) | C05 d=5 vs C03 | 0-4 | -0.10 % | comfort change +0.012 K·h/day | 0/5 |
+| tank (IAE) | C04 d=0.1 vs C03 | 1-4 | 13.6 % | 10.0, 12.9, 12.7, 18.7 | 4/4 |
+| tank (IAE) | C04 d=0.1 vs C01 | 1-4 | 30.6 % | 44.7, 31.7, 11.9, 34.0 | 4/4 |
+| tank (IAE) | C05 d=0.1 vs C03 | 1-4 | 13.5 % | 9.8, 12.9, 12.6, 18.6 | 4/4 |
+| tank (IAE) | C05 d=0.1 vs C01 | 1-4 | 30.5 % | 44.6, 31.7, 11.9, 34.0 | 4/4 |
+| hvac (energy) | C04 d=5 vs C03 | 1-4 | -0.12 % | comfort change +0.012 K·h/day | 0/4 |
+| hvac (energy) | C05 d=5 vs C03 | 1-4 | -0.11 % | comfort change +0.012 K·h/day | 0/4 |
+
+Threshold for criterion met: tank >= 20 % IAE reduction vs best local; HVAC >= 10 % energy at <= 0.2 K·h/day or >= 30 % comfort at <= 3 % energy.

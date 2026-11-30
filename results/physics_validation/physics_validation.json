@@ -1,0 +1,81 @@
+{
+  "failures": [],
+  "checks": {
+    "convergence/water_tank": {
+      "pass": true,
+      "err_rtol1e5": 0.00022252451382764375,
+      "err_rtol1e8": 5.770480392073166e-07
+    },
+    "convergence/dc_motor": {
+      "pass": true,
+      "err_rtol1e5": 1.2139522386004247e-06,
+      "err_rtol1e8": 7.428512924024688e-08
+    },
+    "convergence/hvac": {
+      "pass": true,
+      "err_rtol1e5": 7.336776511686256e-06,
+      "err_rtol1e8": 2.2595580958523334e-07
+    },
+    "convergence/thermal_process": {
+      "pass": true,
+      "err_rtol1e5": 7.501158837495202e-08,
+      "err_rtol1e8": 1.1789402855245076e-09
+    },
+    "analytic/water_tank_drain": {
+      "pass": true,
+      "max_abs_err_m": 1.0719509657697301e-07
+    },
+    "analytic/dc_motor_steady_state": {
+      "pass": true,
+      "rel_err": 1.2728779561870414e-10,
+      "T_ss_K": 307.7162740531646,
+      "sim_T_K": 307.7162740139961
+    },
+    "analytic/hvac_steady_state": {
+      "pass": true,
+      "abs_err_K": 8.368069643438503e-06,
+      "Ti_ss_K": 288.275
+    },
+    "analytic/thermal_process_steady_state": {
+      "pass": true,
+      "abs_err_K": 2.1174173525650986e-10,
+      "T_ss_K": 316.60136275516015
+    },
+    "rk4_crosscheck/water_tank": {
+      "pass": true,
+      "rel_err": 9.58174465149452e-09,
+      "rk4_step": 0.25
+    },
+    "rk4_crosscheck/dc_motor": {
+      "pass": true,
+      "rel_err": 4.466775238376055e-09,
+      "rk4_step": 0.0002
+    },
+    "rk4_crosscheck/hvac": {
+      "pass": true,
+      "rel_err": 4.798210388430191e-09,
+      "rk4_step": 15.0
+    },
+    "rk4_crosscheck/thermal_process": {
+      "pass": true,
+      "rel_err": 3.719783999203897e-09,
+      "rk4_step": 1.25
+    },
+    "step_independence/water_tank": {
+      "pass": true,
+      "rel_err": 1.4475652806111035e-09
+    },
+    "step_independence/dc_motor": {
+      "pass": true,
+      "rel_err": 1.9605591149914325e-09
+    },
+    "step_independence/hvac": {
+      "pass": true,
+      "rel_err": 1.5607149443171996e-08
+    },
+    "step_independence/thermal_process": {
+      "pass": true,
+      "rel_err": 3.6793534327252763e-09
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# GATE 8 — exploratory end-to-end closed-loop experiments (EXPLORATORY)
+
+6 objects (2 tanks, 2 DC motors, 2 thermal processes), 600 s simulated, epoch 20 s, P04 twins, synthetic VE/VF infrastructure. Mean over 3 seeds (sum over objects). No hypothesis tests.
+
+## nominal
+
+| method | n | violation_steps | violated_objects | safety_trips | fallback_share | remote_share | edge_energy_j | migrations | emergency_fallbacks | exchanges | rejected_cmds | commit_failures | decision_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| local | 3 | 0.0 | 0.0 | 7511.0 | 0.000 | 0.000 | 387.5 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1.4 |
+| static_ve | 3 | 0.0 | 0.0 | 7342.7 | 0.000 | 0.503 | 392.5 | 4.0 | 0.0 | 0.0 | 0.0 | 0.0 | 2.4 |
+| static_vf | 3 | 0.0 | 0.0 | 7511.0 | 0.000 | 0.052 | 403.0 | 4.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1.9 |
+| B01 | 3 | 0.0 | 0.0 | 7344.3 | 0.000 | 0.960 | 389.3 | 6.0 | 0.0 | 0.0 | 0.0 | 0.0 | 4.4 |
+| B03 | 3 | 0.0 | 0.0 | 7344.3 | 0.000 | 0.960 | 389.3 | 6.0 | 0.0 | 0.0 | 0.0 | 0.0 | 10.1 |
+| B05 | 3 | 0.0 | 0.0 | 7344.3 | 0.000 | 0.960 | 389.3 | 6.0 | 0.0 | 0.0 | 0.0 | 0.0 | 10.2 |
+| B07 | 3 | 0.0 | 0.0 | 7344.7 | 0.000 | 0.958 | 388.9 | 58.7 | 0.0 | 0.0 | 0.0 | 42.7 | 9.4 |
+
+## disturbed
+
+| method | n | violation_steps | violated_objects | safety_trips | fallback_share | remote_share | edge_energy_j | migrations | emergency_fallbacks | exchanges | rejected_cmds | commit_failures | decision_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| local | 3 | 164.7 | 0.0 | 11213.3 | 0.000 | 0.000 | 387.5 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1.4 |
+| static_ve | 3 | 164.3 | 0.0 | 11213.3 | 0.000 | 0.611 | 389.1 | 15.7 | 1.7 | 0.0 | 0.0 | 4.0 | 2.4 |
+| static_vf | 3 | 164.3 | 0.0 | 11213.7 | 0.000 | 0.044 | 401.5 | 6.0 | 2.0 | 0.0 | 0.0 | 0.0 | 1.7 |

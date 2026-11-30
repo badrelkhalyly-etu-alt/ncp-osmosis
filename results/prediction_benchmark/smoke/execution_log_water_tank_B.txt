@@ -1,0 +1,24 @@
+11:21:26 GATE3 start profile=smoke budget={'steps': 150, 'batch': 128, 'width': 64, 'depth': 2, 'val_every': 50, 'calib_steps': 30, 'members': 3, 'n_colloc': 4} python=3.14.10 torch=2.11.0+cpu threads=14 host=Windows-11-10.0.26200-SP0
+11:21:29 [water_tank/B] windows train=332 val=166 calib=166 test_id=166 test_ood=166
+11:21:29   fit P01 persistence: 0.0s
+11:21:30   fit P02 linear_ridge: 0.9s
+11:22:30   fit P03 mlp: 60.6s
+11:23:28   fit P04 gru: 57.4s
+11:23:28   fit P05 nominal_ode: 0.0s
+11:24:26   fit P06 calibrated_ode: 57.9s
+11:25:40   fit P07 ekf: 73.8s
+11:26:29   fit P08 grey_box: 49.4s
+11:26:40   fit P09 pinn: 10.6s
+11:26:57   fit P10 ensemble_pinn (+2 members): 17.4s
+11:26:57   P01  persistence                h=0.2028 cov90=0.84 rec=0.72 FAR=0.57
+11:26:57   P02  linear_ridge               h=0.1311 cov90=0.83 rec=0.88 FAR=0.38
+11:26:57   P03  mlp                        h=0.1196 cov90=0.87 rec=0.92 FAR=0.55
+11:26:57   P04  gru                        h=0.1162 cov90=0.86 rec=0.92 FAR=0.54
+11:27:09   P05  nominal_ode                h=0.2186 cov90=0.87 rec=0.92 FAR=0.96
+11:27:23   P06  calibrated_ode             h=0.2159 cov90=0.86 rec=0.68 FAR=0.59
+11:30:48   P07  ekf                        h=0.2215 cov90=0.87 rec=0.96 FAR=0.99
+11:31:08   P08  grey_box                   h=0.1897 cov90=0.85 rec=0.68 FAR=0.45
+11:31:25   P09  pinn                       h=0.1982 cov90=0.79 rec=0.60 FAR=0.18
+11:32:15   P10  ensemble_pinn              h=0.2001 cov90=0.80 rec=0.84 FAR=0.09
+11:32:16   P11  oracle_true_state_params   h=0.1919 cov90=0.87 rec=1.00 FAR=1.00
+11:32:16 GATE3 done

@@ -1,0 +1,15 @@
+Notebook execution record — 2026-11-30
+
+All eight notebooks in notebooks/ were executed end to end with
+    python -m nbconvert --to notebook --execute --ExecutePreprocessor.timeout=1200 <notebook>
+on a fresh copy of this repository, inside a Linux container:
+    Python 3.12.16, Linux (glibc 2.41), numpy 2.4.3, scipy 1.17.1, matplotlib 3.10.8 (requirements/colab.txt)
+Result: 8/8 notebooks completed without error; their outputs are stored in the committed .ipynb files.
+
+Scientific_Figures.ipynb runs scripts/reproduce_and_compare.py:
+    81/81 verified claims identical; 238/238 plotted numbers identical; 0.0 % raster difference for all 7 figures
+    (report: results/reproduction/reproduction_report_linux_container.json).
+
+The notebooks have NOT been executed on Google Colab. They contain no development-tool metadata
+(kernelspec and language_info only). The first notebook runs short demonstration simulations of the
+emulators (illustration only); all other notebooks analyse archived results and run no experiment.
