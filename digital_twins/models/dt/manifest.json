@@ -1,0 +1,77 @@
+{
+ "created": "2026-11-29 14:51:32",
+ "models": [
+  {
+   "system": "water_tank",
+   "code": "P04",
+   "regime": "B",
+   "file": "models\\dt\\water_tank_P04.pkl",
+   "sha256": "89b4f7fe5b1d57bb7d3c4b798607b01e07632f2e1db125c69b0ad006d53dc061",
+   "train_seconds": 117.33227825164795,
+   "test_id_rmse_window_pooled": 0.12003161541394049
+  },
+  {
+   "system": "water_tank",
+   "code": "P03",
+   "regime": "B",
+   "file": "models\\dt\\water_tank_P03.pkl",
+   "sha256": "f40ecd6b9722bda651228354404053a2727567693cc66bab2c92908e4069ffb4",
+   "train_seconds": 39.4121675491333,
+   "test_id_rmse_window_pooled": 0.11994038551594396
+  },
+  {
+   "system": "dc_motor",
+   "code": "P04",
+   "regime": "B",
+   "file": "models\\dt\\dc_motor_P04.pkl",
+   "sha256": "fd4777a6ad2647488cd222d3b776efaaf3615b0fb30666e1a2ff93cdc57e9bda",
+   "train_seconds": 122.10141134262085,
+   "test_id_rmse_window_pooled": 9.902387672726956
+  },
+  {
+   "system": "dc_motor",
+   "code": "P03",
+   "regime": "B",
+   "file": "models\\dt\\dc_motor_P03.pkl",
+   "sha256": "7cb63d7941cace005fbe719bf884bde8f5530e2c05eaa64969fd1d2f1be9c84a",
+   "train_seconds": 45.970024824142456,
+   "test_id_rmse_window_pooled": 9.88506298297094
+  },
+  {
+   "system": "hvac",
+   "code": "P04",
+   "regime": "B",
+   "file": "models\\dt\\hvac_P04.pkl",
+   "sha256": "d09c9d060f4d2f3ccec67da74c76cd18b2eefd05455e515a0d42591faa93e04a",
+   "train_seconds": 97.64525842666626,
+   "test_id_rmse_window_pooled": 0.4918719366481516
+  },
+  {
+   "system": "hvac",
+   "code": "P03",
+   "regime": "B",
+   "file": "models\\dt\\hvac_P03.pkl",
+   "sha256": "6f879d9994e1e36b84d910f54af414278d22b59882553295f33ab739fb76db8b",
+   "train_seconds": 29.532296180725098,
+   "test_id_rmse_window_pooled": 0.5008711542801276
+  },
+  {
+   "system": "thermal_process",
+   "code": "P04",
+   "regime": "B",
+   "file": "models\\dt\\thermal_process_P04.pkl",
+   "sha256": "8320df590a2f5659a20d39e1f6295bd72ad9488e390dd98fe9aa63dbfaca4ece",
+   "train_seconds": 80.767085313797,
+   "test_id_rmse_window_pooled": 1.7410119063965253
+  },
+  {
+   "system": "thermal_process",
+   "code": "P03",
+   "regime": "B",
+   "file": "models\\dt\\thermal_process_P03.pkl",
+   "sha256": "1d187f3fd7065cdeaf0c59b3bce3c7411978156b1860fb820fa7ff111f2620aa",
+   "train_seconds": 14.823688268661499,
+   "test_id_rmse_window_pooled": 1.766981995253259
+  }
+ ]
+}
