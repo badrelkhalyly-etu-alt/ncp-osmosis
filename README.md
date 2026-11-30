@@ -56,15 +56,20 @@ python scripts/reproduce_and_compare.py           # regenerate all verified numb
 ```
 For the full environment, the experiment commands, the Kubernetes set-up and the known limitations, see [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 
-Notebooks (open in Google Colab and set `REPO_URL` in the first cell; not yet executed on Colab):
-- `Physical_Process_Simulation`
-- `Physical_Prediction_Benchmark`
-- `Game_Theoretic_Placement`
-- `Distributed_Coordination`
-- `Closed_Loop_Evaluation`
-- `Local_Remote_Control_Comparison`
-- `Statistical_Analysis`
-- `Scientific_Figures`
+## Notebooks
+
+Each notebook opens directly in Google Colab. Use *Runtime → Run all*: the first cell clones this repository and installs the pinned environment (`requirements/colab.txt`). If Colab asks to restart the session after the installation, accept and run all cells again. The notebooks have been executed in a Linux container (`results/reproduction/notebook_execution_record.txt`); they have not yet been executed on Google Colab.
+
+| Notebook | Content | Open |
+|---|---|---|
+| `Physical_Process_Simulation` | Physical process simulation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/badrelkhalyly-etu-alt/ncp-osmosis/blob/main/notebooks/Physical_Process_Simulation.ipynb) |
+| `Physical_Prediction_Benchmark` | Physical prediction benchmark | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/badrelkhalyly-etu-alt/ncp-osmosis/blob/main/notebooks/Physical_Prediction_Benchmark.ipynb) |
+| `Game_Theoretic_Placement` | Risk-aware, game-theoretic placement | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/badrelkhalyly-etu-alt/ncp-osmosis/blob/main/notebooks/Game_Theoretic_Placement.ipynb) |
+| `Distributed_Coordination` | Distributed coordination and consensus | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/badrelkhalyly-etu-alt/ncp-osmosis/blob/main/notebooks/Distributed_Coordination.ipynb) |
+| `Closed_Loop_Evaluation` | Closed-loop evaluation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/badrelkhalyly-etu-alt/ncp-osmosis/blob/main/notebooks/Closed_Loop_Evaluation.ipynb) |
+| `Local_Remote_Control_Comparison` | Local versus remote control comparison | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/badrelkhalyly-etu-alt/ncp-osmosis/blob/main/notebooks/Local_Remote_Control_Comparison.ipynb) |
+| `Statistical_Analysis` | Statistical analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/badrelkhalyly-etu-alt/ncp-osmosis/blob/main/notebooks/Statistical_Analysis.ipynb) |
+| `Scientific_Figures` | Regenerates all figures and verified numbers and compares them with the committed ones | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/badrelkhalyly-etu-alt/ncp-osmosis/blob/main/notebooks/Scientific_Figures.ipynb) |
 
 ## Provenance
 This repository is a curated publication release derived from the private research repository in which the work was developed.
