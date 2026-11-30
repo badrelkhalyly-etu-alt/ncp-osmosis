@@ -1,0 +1,78 @@
+{
+ "generator": "scripts/make_figures.py",
+ "predictor_geomean_ratio": {
+  "P01": 1.8080082644760114,
+  "P02": 0.9828845278773596,
+  "P03": 0.7887782763842494,
+  "P04": 0.7882713200967685,
+  "P05": 1.5339778835400462,
+  "P06": 1.3686158388427496,
+  "P07": 0.9624719509598865,
+  "P08": 1.082331078034711,
+  "P09": 1.2936776920065025,
+  "P10": 1.294368724296034
+ },
+ "inputs_sha256_16": {
+  "fig_predictors": {
+   "n_files": 16,
+   "first": [
+    [
+     "results\\prediction_benchmark\\full\\dc_motor_A.json",
+     "cdd596faecc5c7da"
+    ],
+    [
+     "results\\prediction_benchmark\\full\\dc_motor_B.json",
+     "d1d3567d4ac987b9"
+    ]
+   ]
+  },
+  "fig_contention": {
+   "results\\mechanism_analysis\\shadow_summary.json": "93983801c771738d"
+  },
+  "fig_k8s": {
+   "results\\kubernetes_validation\\k8s_results.json": "97ce49839057d3e1"
+  },
+  "fig_tank_delay": {
+   "n_files": 230,
+   "first": [
+    [
+     "results\\control_evaluation\\pilot\\water_tank__disturbed__C01__local__s0.json",
+     "6bf432b2665192b8"
+    ],
+    [
+     "results\\control_evaluation\\pilot\\water_tank__disturbed__C01__local__s1.json",
+     "f08b0f62315e09c1"
+    ]
+   ]
+  },
+  "fig_hvac": {
+   "n_files": 190,
+   "first": [
+    [
+     "results\\control_evaluation\\pilot\\hvac__disturbed__C01__local__s0.json",
+     "df550db80b7cee1b"
+    ],
+    [
+     "results\\control_evaluation\\pilot\\hvac__disturbed__C01__local__s1.json",
+     "41c6979c7baa025d"
+    ]
+   ]
+  },
+  "fig_c03_timing_audit": {
+   "results\\control_evaluation\\timing_audit.json": "d2bbaf67cb28e727"
+  },
+  "fig_replication": {
+   "n_files": 160,
+   "first": [
+    [
+     "results\\timing_replication\\A\\C01__local__s10.json",
+     "d06b850135f5f51f"
+    ],
+    [
+     "results\\timing_replication\\A\\C01__local__s11.json",
+     "71e047e58008f5fd"
+    ]
+   ]
+  }
+ }
+}
