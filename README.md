@@ -56,7 +56,7 @@ cd ncp-osmosis
 python -m pip install -r requirements/colab.txt   # pinned analysis environment
 python scripts/reproduce_and_compare.py           # regenerate all verified numbers and figures, compare with committed
 ```
-For the full environment, the experiment commands, the Kubernetes set-up and the known limitations, see [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
+For the full environment, the experiment commands, the Kubernetes set-up and the known limitations, see [REPRODUCIBILITY.md](REPRODUCIBILITY.md) (also available as [REPRODUCIBILITY.pdf](REPRODUCIBILITY.pdf)).
 
 ## Notebooks
 
