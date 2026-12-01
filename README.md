@@ -51,6 +51,8 @@ Every mechanism is evaluated against strong, simple baselines. All results are *
 
 ## Quick start
 ```bash
+git clone https://github.com/badrelkhalyly-etu-alt/ncp-osmosis.git
+cd ncp-osmosis
 python -m pip install -r requirements/colab.txt   # pinned analysis environment
 python scripts/reproduce_and_compare.py           # regenerate all verified numbers and figures, compare with committed
 ```
