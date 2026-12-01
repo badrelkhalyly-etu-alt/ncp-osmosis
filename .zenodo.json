@@ -3,8 +3,37 @@
   "upload_type": "software",
   "version": "1.0.0",
   "description": "Source code, dataset generator, protocols (PDF), archived results and execution logs (including superseded and invalid attempts), Kubernetes manifests, analysis, claim-verification and figure-generation scripts, and analysis notebooks accompanying the article 'When Does Osmotic Computing Pay Off? A Reproducible Evaluation of Predictive Offloading, Game-Theoretic Coordination, and Digital Twin Orchestration in Cyber-Physical IoT Systems'. All results are exploratory; physical processes are software-emulated; network delay is simulated or injected; the edge slowdown factor is assumed, not measured. Large artefacts (prediction files, digital-twin checkpoints, container image) are deposited as a separate dataset record.",
-  "creators": [{"name": "[Surname], [Given name]", "affiliation": "[Institution]", "orcid": "0000-0000-0000-0000"}],
+  "creators": [
+    {
+      "name": "El Khalyly, Badr",
+      "affiliation": "Laboratory of Information Technologies and Modeling (LTIM), Hassan II University of Casablanca, Casablanca, Morocco"
+    },
+    {
+      "name": "Belkhadim, Ahmed",
+      "affiliation": "RITM – ESTC/CED, ENSEM, Hassan II University, Casablanca, Morocco"
+    },
+    {
+      "name": "Ibn Batouta, Zouhair",
+      "affiliation": "RITM – ESTC/CED, ENSEM, Hassan II University, Casablanca, Morocco"
+    },
+    {
+      "name": "Yalid, Amal",
+      "affiliation": "Information Processing Laboratory (LTI), Faculty of Sciences Ben M'Sik, Hassan II University of Casablanca, Casablanca, Morocco"
+    },
+    {
+      "name": "Safeh, Nisrine",
+      "affiliation": "Information Processing Laboratory (LTI), Faculty of Sciences Ben M'Sik, Hassan II University of Casablanca, Casablanca, Morocco"
+    }
+  ],
   "license": "Apache-2.0",
-  "keywords": ["osmotic computing", "edge-fog continuum", "microservice placement", "Kubernetes", "digital twin", "empirical evaluation", "negative results"],
+  "keywords": [
+    "osmotic computing",
+    "edge-fog continuum",
+    "microservice placement",
+    "Kubernetes",
+    "digital twin",
+    "empirical evaluation",
+    "negative results"
+  ],
   "related_identifiers": []
 }

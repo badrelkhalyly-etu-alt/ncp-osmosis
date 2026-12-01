@@ -6,10 +6,21 @@ date-released: 2026-11-30
 license: Apache-2.0
 repository-code: "https://github.com/badrelkhalyly-etu-alt/ncp-osmosis"
 authors:
-  - family-names: "[Surname]"     # to be completed by the authors
-    given-names: "[Given name]"
-    affiliation: "[Institution]"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "El Khalyly"
+    given-names: "Badr"
+    affiliation: "Laboratory of Information Technologies and Modeling (LTIM), Hassan II University of Casablanca, Casablanca, Morocco"
+  - family-names: "Belkhadim"
+    given-names: "Ahmed"
+    affiliation: "RITM – ESTC/CED, ENSEM, Hassan II University, Casablanca, Morocco"
+  - family-names: "Ibn Batouta"
+    given-names: "Zouhair"
+    affiliation: "RITM – ESTC/CED, ENSEM, Hassan II University, Casablanca, Morocco"
+  - family-names: "Yalid"
+    given-names: "Amal"
+    affiliation: "Information Processing Laboratory (LTI), Faculty of Sciences Ben M'Sik, Hassan II University of Casablanca, Casablanca, Morocco"
+  - family-names: "Safeh"
+    given-names: "Nisrine"
+    affiliation: "Information Processing Laboratory (LTI), Faculty of Sciences Ben M'Sik, Hassan II University of Casablanca, Casablanca, Morocco"
 keywords:
   - osmotic computing
   - edge-fog continuum
@@ -22,6 +33,14 @@ preferred-citation:
   title: "When Does Osmotic Computing Pay Off? A Reproducible Evaluation of Predictive Offloading, Game-Theoretic Coordination, and Digital Twin Orchestration in Cyber-Physical IoT Systems"
   journal: "Journal of Grid Computing (in preparation)"
   authors:
-    - family-names: "[Surname]"
-      given-names: "[Given name]"
+    - family-names: "El Khalyly"
+      given-names: "Badr"
+    - family-names: "Belkhadim"
+      given-names: "Ahmed"
+    - family-names: "Ibn Batouta"
+      given-names: "Zouhair"
+    - family-names: "Yalid"
+      given-names: "Amal"
+    - family-names: "Safeh"
+      given-names: "Nisrine"
   year: 2026
